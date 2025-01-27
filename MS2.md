@@ -1,8 +1,8 @@
 # Selected Problems
 
-1. adfasd
-2. adfadf
-3. adfadf
-4. adfadf
+1. University marketplace
+2. Clothes in Bogotá
+3. Recyclable and reusable materals at the university
+4. Los Andes Parking App
 
 # 
