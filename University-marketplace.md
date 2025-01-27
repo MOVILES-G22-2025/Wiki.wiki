@@ -1,7 +1,8 @@
-Interview Structure:
+# Interviews Structure
+
 
 |  Question | Purpose  |
-
+|-|-|
 |¿Usarías el Marketplace como cliente?| |
 
 |¿Usarías el Marketplace como vendedor?| |
