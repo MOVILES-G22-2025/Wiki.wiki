@@ -11,7 +11,7 @@
 |-|-|
 | Sara Benavides Mora | [Interview Clothes in Bogotá](https://github.com/MOVILES-G22-2025/Wiki/wiki/Interview-Clothes-in-Bogot%C3%A1) |
 | Luisa Hernández Pérez | [Interview University marketplace](https://github.com/MOVILES-G22-2025/Wiki/wiki/University-marketplace) |
-| | |
+| Nicolas Murillo| [Interview University marketplace](https://github.com/MOVILES-G22-2025/Wiki/wiki/University-marketplace)|
 | | |
 | | |
 | | |
