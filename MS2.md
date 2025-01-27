@@ -9,7 +9,7 @@
 
 |Member|Link to interview|
 |-|-|
-| Sara Benavides Mora | Clothes in Bogotá |
+| Sara Benavides Mora | Clothes in Bogotá[Interview Clothes in Bogotá](https://github.com/MOVILES-G22-2025/Wiki/wiki/Interview-Clothes-in-Bogot%C3%A1) |
 | Luisa Hernández Pérez | University marketplace |
 | | |
 | | |
