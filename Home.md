@@ -6,6 +6,7 @@ Welcome to the Wiki of our group!
 | - | - | - | - |
 | Sara Benavides Mora | 202022464 | s.benavidesm@uniandes.edu.co | sarabemora | 
 | Luisa Hernández Pérez | 202114093 | lg.hernandezp1@uniandes.edu.co | lghernandezp1 | 
+| Mateo Calderón Rincón | 202213589| m.calderonr@uniandes.edu.co | MateoCr816|
 |  | 202022464 | s.benavidesm@uniandes.edu.co | sarabemora | 
 
 # Content
