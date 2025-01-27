@@ -2,9 +2,9 @@ Interview Structure:
 
 |  Question | Purpose  |
 
-|¿Usarías el Marketplace como cliente?|
+|¿Usarías el Marketplace como cliente?| |
 
-|¿Usarías el Marketplace como vendedor?|
+|¿Usarías el Marketplace como vendedor?| |
 
 |¿Te interesaría, al menos, descargar la app para mirar las publicaciones?|
 |¿Preferirías que la app funcione como intermediario en la transacción?¿O que solo tenga funcionalidades para facilitar el contacto entre compradores y vendedores?|
