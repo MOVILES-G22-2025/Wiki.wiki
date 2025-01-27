@@ -10,7 +10,7 @@
 |Member|Link to interview|
 |-|-|
 | Sara Benavides Mora | Clothes in Bogotá |
-| | |
+| Luisa Hernández Pérez | University marketplace |
 | | |
 | | |
 | | |
