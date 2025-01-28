@@ -2,7 +2,7 @@
 
 1. University marketplace
 2. Clothes in Bogotá
-3. Recyclable and reusable materals at the university
+3. Encuentros App
 4. Los Andes Parking App
 
 # Interviews and Insights
