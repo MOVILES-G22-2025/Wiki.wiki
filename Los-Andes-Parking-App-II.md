@@ -12,3 +12,17 @@
 | 7 | What additional features or information would you like to have available about the parking lot? | Gather ideas for additional features or improvements that might be beneficial. |
 | 8 | How ​​important is it for you to have information about the average waiting time in line for parking spots? | Understand the value that users place on knowing the approximate wait time and its impact on decision making. |
 | 9 | What would be your main concerns if a parking reservation system were to be implemented? | Identify potential challenges or reservations that users may have about adopting a parking reservation system. |
+
+
+
+### Why this questions?
+
+### Insights Using the What? How? Why? Who? Method
+
+|  What? | How?  | Why? | Who? |
+|-|-| -| -|
+|-|-| -| -|# ## 
+
+### Summary
+
+### Complete Interview
