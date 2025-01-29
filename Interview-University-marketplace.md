@@ -1,4 +1,4 @@
-# Interviews Structure
+### Interviews Structure
 
 
 |  Question | Purpose  |
@@ -13,3 +13,16 @@
 |How often do you borrow/rent materials such as calculators, coats, and other laboratory equipment?| |
 |When you need materials for your academic work, in what percentage do you usually buy new, used, borrowed and rented materials?| |
 |What platforms do you use to buy these materials or contact people who can sell/lend/rent them to you?| |
+
+
+### Why this questions?
+
+### Insights Using the What? How? Why? Who? Method
+
+|  What? | How?  | Why? | Who? |
+|-|-| -| -|
+|-|-| -| -|# ## 
+
+### Summary
+
+### Complete Interview
