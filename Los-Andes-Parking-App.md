@@ -1,8 +1,8 @@
 ### Interviews Questions
 
-|  Question | Purpose  |
-|-|-|
-| | |
+| No.|  Question | Purpose  |
+| -|-|-|
+| 1| | |
 
 ### Why this questions?
 
