@@ -2,15 +2,15 @@
 
 | No.|  Question | Purpose  |
 | -|-|-|
-| 1| How is your experience parking near the Universidad de los Andes? | |
-| 2| What problems have you experienced? | |
-| 3| Have you had to wait in line to enter a parking lot? | |
-| 4| Have you had to sacrifice time or money to choose a parking space? | |
-| 5| How long have you had to wait from the time you arrive at the University until you can park? | |
-| 6| Why do you think there are lines to enter some parking lots? | |
-| 7| How do you feel as a driver when parking at the University? | |
-| 8| Do you think there are enough parking spaces for all the cars of the University's users? | |
-| 9| Have you ever had to choose a parking lot that you didn't want just because it had spaces? | |
+| 1| How would you describe your typical experience when parking near the Universidad de los Andes? | |
+| 2| What specific problems have you encountered while trying to park? | |
+| 3| Have you ever had to wait in line to enter a parking lot? If so, how long was the wait on average? | |
+| 4| Have you ever had to change your schedule, route, or budget due to parking difficulties? | |
+| 5| On average, how long does it take you from arriving at the university to find a parking space? | |
+| 6| What do you think are the main reasons for parking lot congestion? | |
+| 7| How does parking at the university affect your mood or stress levels? | |
+| 8| Do you think the current parking supply meets the demand of university users? Why or why not? | |
+| 9| Have you ever had to park in a place you didn’t prefer just because the other lots were full? If so, how often does this happen? | |
 
 ### Why this questions?
 
