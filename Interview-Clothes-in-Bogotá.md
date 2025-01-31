@@ -2,19 +2,23 @@
 
 | No.|  Question | Purpose  |
 | -|-|-|
-| 1 | Can you tell me about your experience with clothing donations? | Understand if the person has ever donated clothes and their general perception of the process. |
-| 2 | Have you ever thrown away clothes that could have been donated? Why? | Identify the main reasons why people dispose of clothes instead of donating them. |
-| 3 | Do you know of any specific organizations in Bogotá that accept clothing donations? | Understand how people discover donation options (social media, word of mouth, etc.). |
-| 4 | Would you donate more often if it were easier to find donation locations? | Confirm if accessibility is a limiting factor. |
-| 5 | What challenges have you faced when donating clothes? |  Identify pain points in the donation process. | 
-| 6 | Would you prefer a pickup service for clothing donations instead of having to drop them off? Explain | Assess the appeal of a more convenient donation option. |
-| 7 | How much time are you willing to spend on donating clothes? | Understand if time constraints affect donation behavior. | 
-| 8 | What do you expect organizations to do with the clothes you donate? | Identify assumptions about how donated clothes should be used. | 
-| 9 | Would you be more willing to donate if you received confirmation that your clothes reached people in need? | Determine if transparency and trust impact donation willingness. |
-| 10 | Did you know that old or damaged clothes can be recycled instead of thrown away? | Validate awareness of textile recycling as an alternative to disposal. |
-| 11 | Would you be interested in recycling your worn-out clothes if there were an easy way to do so? | Assess the potential interest in a clothing recycling program. |
-| 12 | What improvements do you think could make clothing donation easier and more accessible? | Gather user-driven ideas for potential solutions. |
-| 13 | Would you be willing to use an app or platform that connects donors with charities and provides donation information? | Test interest in a tech-based solution. |
+| 1 | Can you describe what you usually do with clothes you no longer wear? | Understand common behaviors regarding unwanted clothing. |
+| 2 | Can you recall a time when you wanted to donate clothes but didn’t? What happened? | Identify barriers that prevent people from donating. |
+| 3 | What factors influence your decision to donate clothes instead of throwing them away? | Discover key motivations and deterrents in donation behavior. |
+| 4 | How do you usually find information about where to donate clothes? | Understand how people currently discover donation opportunities and whether they struggle with accessibility. |
+| 5 | What challenges have you faced when trying to find a place to donate your clothes? | Identify gaps in public awareness or logistical difficulties. | 
+| 6 | What do you think would make it easier for you and others to donate clothes more frequently? | Gather insights into potential improvements in accessibility and convenience. |
+| 7 | Can you walk me through the last time you donated clothes? How was the experience? | Gain detailed insights into a real-life donation experience and its pain points. | 
+| 8 | What aspects of the donation process do you find most frustrating or time-consuming? | Pinpoint specific barriers that make people hesitant to donate. | 
+| 9 | If you could design your ideal donation process, what would it look like? | Encourage participants to propose user-friendly solutions. |
+| 10 | What do you know about what happens to donated clothes once they reach an organization? | Assess awareness of the donation process and potential trust issues. |
+| 11 | How do you feel about donating clothes without knowing exactly who receives them? | Understand concerns about transparency and trust. |
+| 12 | What kind of information would make you feel more confident about donating your clothes? |  Identify key factors that would increase trust in donation systems. |
+| 13 | What do you do with clothes that are too damaged to be donated? | Understand behaviors regarding textile waste and disposal. |
+| 14 | What do you think happens to clothes that end up in landfills? | Assess knowledge about the environmental impact of discarded clothing. |
+| 15 | What would encourage you to recycle or repurpose clothing instead of throwing it away? | Identify incentives for increasing textile recycling participation. |
+| 16 | What changes do you think could help more people donate or recycle their clothes instead of throwing them away? | Gather creative solutions and perspectives from users. |
+| 17 | If a platform existed to help connect donors with charities and provide detailed information about donations, how do you think it should work to be most effective? | Validate potential interest in a tech-based solution and gather user expectations. | 
  
 ### Why this questions?
 
