@@ -27,8 +27,11 @@ The chosen questions help us understand how people handle unwanted clothes, why 
 ### Insights Using the What? How? Why? Who? Method
 
 |  What? | How?  | Why? | Who? |
-|-|-| -| -|
-|-|-| -| -|# ## 
+| - | - | - | - |
+| The interviewee takes clothes she no longer likes or wears and puts them in a drawer, forgetting about them. | She does it passively, without urgency, simply leaving them stored and out of sight. | She lacks a defined plan for dealing with unused clothes and might not see an immediate need to dispose of them. | Juliana, a 21-year-old master's student from Bucaramanga, living in Bogotá. |
+| She has a box of clothes she wants to donate or sell but doesn’t know where, how, or when to do it. | She expresses frustration and uncertainty, as she wants the clothes to have a second life but doesn’t know how to proceed. | There is a lack of information and accessible donation points, making the process unclear. | Juliana, a student who cares about sustainability but lacks guidance on donation options. |
+| When trying to donate items like costumes and books, she found that organizations often don’t accept them or don’t have the resources to sort them. | She feels disappointed and helpless, as she wants to contribute but finds the process difficult. | Many organizations lack the personnel or infrastructure to properly classify and distribute donations. | Juliana and her mother, who both attempted to donate but faced rejection. |
+| She explains that if something takes too much time or effort, she will likely postpone it, leading to clothes accumulating in drawers. | She sees donation as something that should be quick and accessible, preferably through an app or website. | People, especially younger generations, tend to avoid complicated tasks, so a streamlined system is necessary to encourage participation. | Juliana, reflecting on common behaviors among her peers. |
 
 ### Summary
 
