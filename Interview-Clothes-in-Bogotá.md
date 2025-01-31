@@ -35,6 +35,8 @@ The chosen questions help us understand how people handle unwanted clothes, why 
 
 ### Summary
 
+https://github.com/user-attachments/assets/c78a767c-c810-4b3a-9d9d-d19e92614390
+
 ### Complete Interview
 
 https://github.com/user-attachments/assets/7637200e-355b-4f9e-ba78-06e8485e1ff0
