@@ -22,6 +22,8 @@
  
 ### Why this questions?
 
+The chosen questions help us understand how people handle unwanted clothes, why they donate or throw them away, and what challenges they face when trying to donate. They also explore how easy or difficult it is to find donation options and what would make the process better. Some questions focus on trust and transparency to see if people feel confident about where their donations go. Others address awareness of textile waste and recycling. Finally, the interview asks for ideas on improving donations and whether a platform could help connect donors with charities. This structure ensures we gather useful insights to create a better solution.
+
 ### Insights Using the What? How? Why? Who? Method
 
 |  What? | How?  | Why? | Who? |
