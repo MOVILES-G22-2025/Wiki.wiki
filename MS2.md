@@ -22,5 +22,6 @@
 
 # Brainstorming Process
 
+[Brainstorming detail](https://github.com/MOVILES-G22-2025/Wiki/wiki/Brainstorming-Process)
 
 # Solution Prototype
