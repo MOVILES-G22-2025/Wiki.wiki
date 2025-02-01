@@ -24,6 +24,7 @@ These questions aim to understand student interaction with a university marketpl
 | He keeps the books he bought for college on a forgotten shelf.  | He feels a little frustrated because he thinks he is wasting | He doesn't know who to sell the books to | Jose, a student who has bought books throughout his academic life |
 | He would like the meeting places to be at the university|That makes you feel secure and confident. | Because it is a space to which only the Uniandino community has access, it makes him feel safe. | Jose, a student who is very cautious and does not trust people very much |
 | He would like to have the app even if he doesn't buy just to see what the students are selling|He seems to be very curious, that idea caught his attention. | He likes to be informed and know what is fashionable or what is moving in the world of sales. | Jose, a student who likes to be informed about his surroundings|
+| He would like to find second hand things | This excites him a lot, it seems that it is an idea that he likes | He can save money as long as the items are in good condition | Jose, a student who wants to save a little on university materials |
 
 
 ### Summary
