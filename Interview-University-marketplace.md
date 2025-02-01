@@ -25,7 +25,7 @@ This questions are oriented to test the posibility to get enough students that c
 |-|-| -| -|
 | He prefers to buy academic materials online | Using online shops that deliver the product directly in the client's house | It is handy and easier for him| Alexander, 22 years old, History of Art student |
 |The interviewee never sells academic materials | He keep the materials that doesn´t need without using it | There is the posibility to get in troubles if the used product didn't satisfied the customer | Alexander, 22 years old, History of Art student|
-|In the past semesters, he usually bought many academic materials | using stationery and other stores| History of art is a career where the students needs to have many academic material (books, artistic tools, etc)| Alexander, 22 years old, History of Art student|
+|In the past semesters, he usually bought many academic materials | Using stationery and other stores| History of art is a career where the students needs to have many academic material (books, artistic tools, etc)| Alexander, 22 years old, History of Art student|
 | The interviewee always buy his academic materials in new conditions|Using only online and, sometimes, physical stores |He feels more conftable and is faster for him| Alexander, 22 years old, History of Art student |
 ### Summary
 
