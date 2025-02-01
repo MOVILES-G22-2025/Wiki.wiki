@@ -30,4 +30,5 @@ For better quality download the next pdf [Customer Jorney Map University Marketp
 [Brainstorming detail](https://github.com/MOVILES-G22-2025/Wiki/wiki/Brainstorming-Process)
 
 # Solution Prototype
+
 [Solution Video](https://youtu.be/PP3HWxEVu5c)
