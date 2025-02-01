@@ -23,8 +23,10 @@ At the same time, they aim to understand how this issue affects drivers who are 
 
 |  What? | How?  | Why? | Who? |
 |-|-| -| -|
-| She chooses to get up early to arrive early and be able to park her car in the usual parking lot. | She is eager to arrive early, since she knows that if she is late she may lose her parking space. | Most parking spaces usually fill up before 8:00 AM so arriving around that time represents a risk to get a free space. | María Angelica estudiante de la Universidad de los Andes que suele desplazarse desde Funza hasta el campus. |
-
+| She chooses to get up early to arrive early and be able to park her car in the usual parking lot. | She is eager to arrive early, since she knows that if she is late she may lose her parking space. | Most parking spaces usually fill up before 8:00 AM so arriving around that time represents a risk to get a free space. | María Angélica estudiante de la Universidad de los Andes que suele desplazarse desde Funza hasta el campus. |
+| María looks for other parking spaces when the one she uses most is full. | She is struggling to find a parking lot where she can leave her car; she is worried about not finding a reliable place to park it. | Her favorite parking lot was full and she preferred to look for another one instead of standing in line, but she doesn't know if she will find a safe and reliable one. | María Angélica, a student who suffers when she is forced to look for another parking space. |
+| | | | |
+| | | | |
 
 ### Summary
 
