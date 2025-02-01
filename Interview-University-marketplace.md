@@ -10,8 +10,8 @@
 | 5|How often do you buy materials for your career?| Is very useful to see if the user have the needs that we are going to solve |
 | 6|How often do you borrow/rent materials such as calculators, coats, and other laboratory equipment?| Evaluate if the user uses alternatives to solve the problem|
 | 7|How often do you try to sell products to other students?| Evaluate if the user is a potential seller|
-| 9|When you need materials for your academic work, in what percentage do you usually buy new, used, borrowed and rented materials?| Evaluate if the user is interested in circular economy applied to this theme |
-| 10|What platforms do you use to buy these materials or contact people who can sell/lend/rent them to you? you think that is easy to use it?| Is useful for knowing alternatives that people use|
+| 8|When you need materials for your academic work, in what percentage do you usually buy new, used, borrowed and rented materials?| Evaluate if the user is interested in circular economy applied to this theme |
+| 9|What platforms do you use to buy these materials or contact people who can sell/lend/rent them to you? you think that is easy to use it?| Is useful for knowing alternatives that people use|
 
 
 ### Why this questions?
