@@ -19,8 +19,10 @@
 
 # Journey Maps
 
+For better quality download the next pdf [Customer Jorney Map.pdf](https://github.com/user-attachments/files/18627539/Customer.Jorney.Map.pdf)
 ![Customer Jorney Map (1)](https://github.com/user-attachments/assets/e15a93a4-1830-4d58-bcd2-b7c4e710a314)
 
+For better quality download the next pdf [Customer Jorney Map.pdf](https://github.com/user-attachments/files/18627612/Customer.Jorney.Map.pdf)
 ![Customer Jorney Map](https://github.com/user-attachments/assets/1d178fc7-e42b-4ee1-932b-58abd963e522)
 
 # Brainstorming Process
