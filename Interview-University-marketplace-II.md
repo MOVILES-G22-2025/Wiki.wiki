@@ -20,10 +20,11 @@ The rating system question is important for building trust among users, while as
 ### Insights Using the What? How? Why? Who? Method
 
 |  What? | How?  | Why? | Who? |
-|He doesn't know where to find a student he bought something from again.|That makes him sad, because he likes the cookies that the boy sells.| He did not ask for the student's number and his name is not known.| Jose, a government and public affairs student at the University of Los Andes|
-|He keeps the books he bought for college on a forgotten shelf.|He feels a little frustrated because he thinks he is wasting| He doesn't know who to sell the books to.| Jose, a student who has bought books throughout his academic life|
-|He would like the meeting places to be at the university|That makes you feel secure and confident.| Because it is a space to which only the Uniandino community has access, it makes him feel safe.| Jose, a student who is very cautious and does not trust people very much|
-|He would like to have the app even if he doesn't buy just to see what the students are selling|He seems to be very curious, that idea caught his attention.| He likes to be informed and know what is fashionable or what is moving in the world of sales.| Jose, a student who likes to be informed about his surroundings|
+| - | - | - | - |
+| He doesn't know where to find a student he bought something from again. | That makes him sad, because he likes the cookies that the boy sells. | He did not ask for the student's number and his name is not known. | Jose, a government and public affairs student at the University of Los Andes|
+| He keeps the books he bought for college on a forgotten shelf.  | He feels a little frustrated because he thinks he is wasting | He doesn't know who to sell the books to | Jose, a student who has bought books throughout his academic life |
+| He would like the meeting places to be at the university|That makes you feel secure and confident. | Because it is a space to which only the Uniandino community has access, it makes him feel safe. | Jose, a student who is very cautious and does not trust people very much |
+| He would like to have the app even if he doesn't buy just to see what the students are selling|He seems to be very curious, that idea caught his attention. | He likes to be informed and know what is fashionable or what is moving in the world of sales. | Jose, a student who likes to be informed about his surroundings|
 
 
 ### Summary
