@@ -22,7 +22,7 @@
  
 ### Why this questions?
 
-The chosen questions help us understand how people handle unwanted clothes, why they donate or throw them away, and what challenges they face when trying to donate. They also explore how easy or difficult it is to find donation options and what would make the process better. Some questions focus on trust and transparency to see if people feel confident about where their donations go. Others address awareness of textile waste and recycling. Finally, the interview asks for ideas on improving donations and whether a platform could help connect donors with charities. This structure ensures we gather useful insights to create a better solution.
+These questions aim to understand student interaction with a university marketplace and identify key features for its success. They assess potential user engagement, preferred product categories, and payment methods. Questions about a rating system help build trust, while usage frequency indicates marketplace activity. Additionally, insights into existing platforms used by students highlight competition and necessary improvements. Overall, the goal is to design a marketplace that meets student needs effectively.
 
 ### Insights Using the What? How? Why? Who? Method
 
