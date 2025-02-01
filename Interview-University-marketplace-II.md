@@ -27,6 +27,6 @@ The rating system question is important for building trust among users, while as
 
 ### Complete Interview
 
-https://github.com/user-attachments/assets/80abee2c-0038-4b1c-9857-8394fd136d23
+https://github.com/user-attachments/assets/faf7c669-72ee-4371-8279-a0004359fb24
 
 
