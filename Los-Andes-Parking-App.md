@@ -15,11 +15,15 @@
 
 ### Why this questions?
 
+These questions will help validate the hypothesis of the problem for a person who has to deal with this every day. The questions are focused on understanding their daily experience, gathering important information such as time spent, peak hours, and other relevant details accessible to the user. Additionally, these questions help identify the changes users have to make in their routine and budget to access a parking lot.
+At the same time, they aim to understand how this issue affects drivers who are students and have to deal with this problem even before starting their classes. Ultimately, all these questions are designed to capture the user's voice and better understand their situation.
+
+
 ### Insights Using the What? How? Why? Who? Method
 
 |  What? | How?  | Why? | Who? |
 |-|-| -| -|
-|-|-| -| -|# ## 
+| She chooses to get up early to arrive early and be able to park her car in the usual parking lot. | She is eager to arrive early, since she knows that if she is late she may lose her parking space. | Most parking spaces usually fill up before 8:00 AM so arriving around that time represents a risk to get a free space. | María Angelica estudiante de la Universidad de los Andes que suele desplazarse desde Funza hasta el campus. |
 
 
 ### Summary
