@@ -25,4 +25,9 @@
 
 ### Summary
 
+https://github.com/user-attachments/assets/e82bb521-285f-4037-8488-08a8393fdf85
+
 ### Complete Interview
+
+https://github.com/user-attachments/assets/524db8c9-01fe-4b6c-ae04-1240ae099981
+
