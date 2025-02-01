@@ -19,7 +19,7 @@
 ### Insights Using the What? How? Why? Who? Method
 
 |  What? | How?  | Why? | Who? |
-|-|-| -| -|
+| The students use ineffective ways to buy and sell academic materials or another products betwen them, wich usually doesn´t give enough visibility to the sellers and is difficult to serach if someone is selling something that another student want| They post on social media such as whatsapp groups or instagram pages to sell academic material, and to buy they ask in the same groups or pages like confesandess if there is someone that is selling something they want | They are the few and most common methods to contact another students, doesn't exist a specific physical or digital place to sell and buy things in the university| Students of Los Andes University, between 15-25 yars old, specifically in careers where a lot of materials are needed (such as electrical and electronic engeneering, arts, etc.)|
 |-|-| -| -|# ## 
 
 ### Summary
