@@ -19,6 +19,7 @@
 
 # Journey Maps
 
+[Journey Map Los Andes Parking](https://github.com/MOVILES-G22-2025/Wiki/wiki/Journey-Map-Los-Andes-Parking)
 
 # Brainstorming Process
 
