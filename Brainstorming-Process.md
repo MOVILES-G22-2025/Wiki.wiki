@@ -28,7 +28,8 @@ Here we will describe the performed brainstorming process and the solution that 
 
 * When the timer stopped our Professor started a new timer to put a emoji on the most important post-its and to select those ideas that are the rational choice, the most likely to delight, the darling and the long shot. (Look image 1 to see the final board).
 
-![image](https://github.com/user-attachments/assets/c21f54bd-fa19-46fb-9334-81045bca7f59) 
+
+![Untitled_2025-02-01_00-02-06](https://github.com/user-attachments/assets/467279c6-d806-42f9-828d-88387bca4ab2)
 
 ## 6. Search similar apps
 
