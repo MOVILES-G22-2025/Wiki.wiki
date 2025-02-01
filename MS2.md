@@ -19,7 +19,8 @@
 
 # Journey Maps
 
-[Journey Map Los Andes Parking](https://github.com/MOVILES-G22-2025/Wiki/wiki/Journey-Map-Los-Andes-Parking)
+![Customer Jorney Map (1)](https://github.com/user-attachments/assets/e15a93a4-1830-4d58-bcd2-b7c4e710a314)
+
 ![Customer Jorney Map](https://github.com/user-attachments/assets/1d178fc7-e42b-4ee1-932b-58abd963e522)
 
 # Brainstorming Process
