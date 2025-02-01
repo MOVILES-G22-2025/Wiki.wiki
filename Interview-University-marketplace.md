@@ -7,12 +7,11 @@
 | 2|Would you use the Marketplace as a seller?| Evaluate how many people are going to use the app as sellers |
 | 3|Would you be interested in at least downloading the app to look at the posts?| Evaluate how many people are going to use the app as potential customers |
 | 4|Would you prefer that the app function as an intermediary in the transaction? Or that it only have functionalities to facilitate contact between buyers and sellers?| Evaluate if transaction control is neccesary for give security to the customers|
-| 5|How often do you buy materials for your career?| |
-| 6|How often do you lend/rent materials such as calculators, coats, and other laboratory equipment?| |
-| 7|How often do you try to sell products to other students?| |
-| 8|How often do you borrow/rent materials such as calculators, coats, and other laboratory equipment?| |
-| 9|When you need materials for your academic work, in what percentage do you usually buy new, used, borrowed and rented materials?| |
-| 10|What platforms do you use to buy these materials or contact people who can sell/lend/rent them to you?| |
+| 5|How often do you buy materials for your career?| Is very useful to see if the user have the needs that we are going to solve |
+| 6|How often do you borrow/rent materials such as calculators, coats, and other laboratory equipment?| Evaluate if the user uses alternatives to solve the problem|
+| 7|How often do you try to sell products to other students?| Evaluate if the user is a potential seller|
+| 9|When you need materials for your academic work, in what percentage do you usually buy new, used, borrowed and rented materials?| Evaluate if the user is interested in circular economy applied to this theme |
+| 10|What platforms do you use to buy these materials or contact people who can sell/lend/rent them to you? you think that is easy to use it?| Is useful for knowing alternatives that people use|
 
 
 ### Why this questions?
