@@ -12,6 +12,7 @@
 | 8| Do you think the current parking supply meets the demand of university users? Why or why not? | Analyze users perceptions of parking system capacity compared to actual demand, identifying gaps and potential improvements. |
 | 9| At what time do you find it most difficult to find parking at the university? | Identify peak times and analyze whether the problem is constant or depends on the time of day. |
 | 10 | Have you ever had a hard time finding information about parking availability before you get to college? |  Explore whether a lack of information contributes to frustration and queues. |
+| 11 | What is the time when you experience the most problems parking? | Know the rush hour and where students have the most problems finding a parking space. |
 
 ### Why this questions?
 
