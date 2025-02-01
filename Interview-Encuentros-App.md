@@ -33,6 +33,9 @@ These questions help understand how students get information from the university
 
 ### Summary
 
+https://github.com/user-attachments/assets/ccae5694-92e6-439c-80d6-9805e0ca3e6d
+
+
 ### Complete Interview
 
 https://github.com/user-attachments/assets/93a4c672-2a1c-42bf-bcf0-3674372db2bf
