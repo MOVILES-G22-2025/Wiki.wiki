@@ -20,9 +20,8 @@
 | 15|What would you like to find on such a platform?| To gather insights into the features students would expect from a networking platform.
 | 16|What focus would you prefer for the platform (academic, hobbies, etc.)?| To understand whether students prioritize academic, social, or extracurricular networking in a university platform.
 
-
 ### Why this questions?
-
+These questions help understand how students get information from the university and if they miss important events because of bad communication. They also explore how students meet others outside their program and if they find it easy or difficult. Some questions focus on teamwork and if students would like to work with people from different programs. Finally, the last questions ask if a platform could help students connect and what features they would like in it.
 ### Insights Using the What? How? Why? Who? Method
 
 |  What? | How?  | Why? | Who? |
