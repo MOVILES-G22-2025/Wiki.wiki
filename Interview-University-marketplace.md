@@ -6,7 +6,7 @@
 | 1|Would you use the Marketplace as a customer?| Evaluate how many people are going to use the app as customers|
 | 2|Would you use the Marketplace as a seller?| Evaluate how many people are going to use the app as sellers |
 | 3|Would you be interested in at least downloading the app to look at the posts?| Evaluate how many people are going to use the app as potential customers |
-| 4|Would you prefer that the app function as an intermediary in the transaction? Or that it only have functionalities to facilitate contact between buyers and sellers?| Evaluate if transaction control is neccesary for give security to the customers|
+| 4|In case you would use the app, would you prefer that the app would serve as a transaction intermediary, so you can pay directly in the app? Or would you prefer that the app would work by only allowing contact between buyers and sellers, without managing any payments?| Evaluate if transaction control is neccesary for give security to the customers|
 | 5|How often do you buy materials for your career?| Is very useful to see if the user have the needs that we are going to solve |
 | 6|How often do you borrow/rent materials such as calculators, coats, and other laboratory equipment?| Evaluate if the user uses alternatives to solve the problem|
 | 7|How often do you try to sell products to other students?| Evaluate if the user is a potential seller|
