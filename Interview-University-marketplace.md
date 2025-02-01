@@ -26,7 +26,7 @@ This questions are oriented to test the posibility to get enough students that c
 | It exist a waste of academic resources and the students use ineffective ways to buy and sell academic materials or another products betwen them, wich usually doesn´t give enough visibility to the sellers and is difficult to serach if someone is selling something that another student want| They post on social media such as whatsapp groups or instagram pages to sell academic material, and to buy they ask in the same groups or pages like confesandess if there is someone that is selling something they want | They are the few and most common methods to contact another students, doesn't exist a specific physical or digital place to sell and buy things in the university| Students of Los Andes University, between 15-25 yars old, specifically in careers where a lot of materials are needed (such as electrical and electronic engeneering, arts, etc.)|
 | The interviewee always buy his academic materials in new conditions|Using only online and physical stores |He feels more conftable and is faster for him| Alexander, 22 years old, History of Art student |
 |The interviewee never sells academic materials | He keep the materials that doesn´t need without using it | There is the posibility to get in troubles if the used product didn't satisfied the customer | Alexander, 22 years old, History of Art student|
-|- | -| -|- |
+|In the past semesters, he usually bought many academic materials | using stationery and other stores| History of art is a career where the students needs to have many academic material (books, artistic tools, etc)| Alexander, 22 years old, History of Art student|
 
 ### Summary
 
