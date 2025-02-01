@@ -14,7 +14,8 @@
 
 ### Why this questions?
 
-These questions are meant to understand how students would interact with a university marketplace and what features would make it successful. The first few focus on how many people would use the app as buyers or sellers, as well as how many would at least check it out, which helps estimate overall engagement. Questions about product categories and payment methods help figure out what should be offered and how transactions should work. The rating system question is important for building trust among users, while asking about usage frequency gives an idea of how active the marketplace would be. Finally, knowing what platforms students already use for buying and selling helps see what the competition is and what features might need to be improved or added. Overall, these questions help shape a marketplace that students would actually want to use.
+These questions are meant to understand how students would interact with a university marketplace and what features would make it successful. The first few focus on how many people would use the app as buyers or sellers, as well as how many would at least check it out, which helps estimate overall engagement. Questions about product categories and payment methods help figure out what should be offered and how transactions should work. 
+The rating system question is important for building trust among users, while asking about usage frequency gives an idea of how active the marketplace would be. Finally, knowing what platforms students already use for buying and selling helps see what the competition is and what features might need to be improved or added. Overall, these questions help shape a marketplace that students would actually want to use.
 
 ### Insights Using the What? How? Why? Who? Method
 
