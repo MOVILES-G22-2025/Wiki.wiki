@@ -2,7 +2,13 @@
 (Include evidence)
 # Problem descriptions and the decision
 # Solution description
-# XY empathy maps 
+# Empathy maps 
+EM by Sara Benavides Mora
+EM by Luisa Hernández Pérez
+EM by Mateo Calderón Rincón
+EM by Juan Jose Cediel Borrero
+EM by Nicolás Miguel Murillo Cristancho
+EM by Daniela Castillon Castro
 (6 en total)
-# YX personas
+# Personas
 (Mínimo 3)
