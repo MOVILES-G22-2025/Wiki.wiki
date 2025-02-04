@@ -4,9 +4,9 @@
 # Solution description
 # Empathy maps
 
-**EM by Daniela Castillon Castro**
+**EM by Daniela Castrillón**
 
-![Empathy Map Daniela Castrillón](https://github.com/user-attachments/assets/224866fb-463a-424d-9c21-80b64a7eccc0)
+![Empathy Map Daniela Castrillón](https://github.com/user-attachments/assets/fbc6aa1d-bac0-4b4b-b04e-ad349e84bb8c)
 
 **EM by Mateo Calderón Rincón**
 
