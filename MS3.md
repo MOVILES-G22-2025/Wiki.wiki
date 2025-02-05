@@ -15,8 +15,7 @@
 ![Empathy Map Sara Benavides](https://github.com/user-attachments/assets/06d2a82a-e601-4703-ac1e-f7412f1d4ef1)
 
 **EM by Juan Jose Cediel**
-![image](https://github.com/user-attachments/assets/6449eb1a-065e-4cd2-9cc6-0f1399fd58ca)
-
+![image](https://github.com/user-attachments/assets/7e972ee4-1fd8-44d0-8b63-f02cdbd66a5c)
 **EM by Nicolás Murillo**
 
 ![Emphaty map Nicolas Murillo](https://github.com/user-attachments/assets/e92b6903-e5ec-42ac-b202-cd6089e11000)
