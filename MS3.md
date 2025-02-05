@@ -18,6 +18,8 @@
 
 **EM by Nicolás Murillo**
 
+![Emphaty map Nicolas Murillo](https://github.com/user-attachments/assets/e92b6903-e5ec-42ac-b202-cd6089e11000)
+
 **EM by Luisa Hernández**
 
 # Personas
