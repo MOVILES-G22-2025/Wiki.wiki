@@ -29,7 +29,10 @@
 # Personas
 
 **Persona 1**
+
+
 **Persona 2**
 ![Persona drawio](https://github.com/user-attachments/assets/2c210093-608c-43f9-94bc-11670f6faaff)
 
 **Persona 3**
+![Persona](https://github.com/user-attachments/assets/3d2c42c1-fdb2-44bc-ba7b-3a0a300f2bdf)
