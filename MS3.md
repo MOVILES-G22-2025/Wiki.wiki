@@ -27,4 +27,7 @@
 **EM by Luisa Hernández**
 
 # Personas
-(Mínimo 3)
+
+**Persona 1**
+**Persona 2**
+**Persona 3**
