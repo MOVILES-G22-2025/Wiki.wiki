@@ -22,7 +22,7 @@
 
 **EM by Nicolás Murillo**
 
-![Emphaty map Nicolas Murillo](https://github.com/user-attachments/assets/e92b6903-e5ec-42ac-b202-cd6089e11000)
+![Empathy map Template_2025-02-07_14-16-13](https://github.com/user-attachments/assets/832b56d7-7ac0-4a8f-b574-9430bc78269d)
 
 **EM by Luisa Hernández**
 
