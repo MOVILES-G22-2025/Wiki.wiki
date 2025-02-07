@@ -26,6 +26,8 @@
 
 **EM by Luisa Hernández**
 
+![Empathy map Template_2025-02-07_18-49-21](https://github.com/user-attachments/assets/5a32b06f-e0a5-4ea9-ae96-9e48296a2438)
+
 # Personas
 
 **Persona 1**
