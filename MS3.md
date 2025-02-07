@@ -32,6 +32,7 @@
 
 **Persona 1**
 
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/54b5dcba-a8b7-412b-a546-4f6a7b522efb)
 
 **Persona 2**
 ![Persona drawio](https://github.com/user-attachments/assets/2c210093-608c-43f9-94bc-11670f6faaff)
