@@ -9,7 +9,8 @@
 ![Empathy Map Daniela Castrillón](https://github.com/user-attachments/assets/fbc6aa1d-bac0-4b4b-b04e-ad349e84bb8c)
 
 **EM by Mateo Calderón**
-![Empathy map Mateo Calderón](https://github.com/user-attachments/assets/2940006d-4dbe-49ac-b818-2040038576f1)
+![Empathy map Mateo Calderón_2025-02-07_03-59-49](https://github.com/user-attachments/assets/de306ad1-7a67-4c1d-91c0-75e8d4ade40f)
+
 
 **EM by Sara Benavides**
 
