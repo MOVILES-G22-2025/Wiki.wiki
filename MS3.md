@@ -1,5 +1,7 @@
 # Brainstorming process 
-(Include evidence)
+### Evidence of class work to create the persona
+![WhatsApp Image 2025-02-07 at 2 34 38 PM](https://github.com/user-attachments/assets/c07a6635-dd8a-4190-aa1e-44a3e991a389)
+
 # Problem descriptions and the decision
 # Solution description
 # Empathy maps
