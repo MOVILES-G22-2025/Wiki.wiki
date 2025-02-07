@@ -1,6 +1,7 @@
 # Brainstorming process 
 ### Evidence of class work to create the persona
-![WhatsApp Image 2025-02-07 at 2 34 38 PM](https://github.com/user-attachments/assets/c07a6635-dd8a-4190-aa1e-44a3e991a389)
+![WhatsApp Image 2025-02-07 at 2 41 45 PM](https://github.com/user-attachments/assets/4a0d0b33-ee84-46c4-8e5c-1407ccf00854)
+
 
 # Problem descriptions and the decision
 # Solution description
