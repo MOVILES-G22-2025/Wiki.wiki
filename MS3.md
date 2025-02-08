@@ -7,16 +7,16 @@ After our initial brainstorming session, we revisited the mural from last week (
 # Decision process
 For this section, we used the decision-making technique called **"The four lenses framework"**. This approach helped us categorize ideas based on different perspectives and criteria to ensure a well-rounded solution.
 
-* **The Rational Choice: Applying filters based on the price and ranking for each category**
+* **The Rational Choice: Applying filters based on the price and ranking for each category ->**
 This idea is categorized as the Rational Choice because it's the most straightforward and achievable option given the current resources and conditions. Students often have limited budgets, so filtering by price allows them to find materials within their financial means quickly. Additionally, ranking-based filters help users identify the most reliable and high-quality items, reducing uncertainty when purchasing second-hand materials.
 
-* **The Most Likely to Delight: Including e-pay, a “Follow Seller” button with notifications for new products, and a comment section for each product**
+* **The Most Likely to Delight: Including e-pay, a “Follow Seller” button with notifications for new products, and a comment section for each product ->**
 This ideas are likely to delight users because they offer a more personalized and engaging experience. E-payment integration enhances convenience and security by allowing seamless transactions without requiring cash exchanges. The ability to follow a seller and receive notifications ensures that users stay updated on new listings from trusted sources, helping them secure materials before others. The comment section adds transparency, allowing buyers to ask questions and see feedback from previous purchasers.
 
-* **The Darling: Hiding unavailable products, enabling a chat feature for buyers and sellers to arrange meetups, and restricting access to university members via institutional email verification**
+* **The Darling: Hiding unavailable products, enabling a chat feature for buyers and sellers to arrange meetups, and restricting access to university members via institutional email verification ->**
 This ideas are our team's favorites because they align with personal preferences and possibly the values of the team (e.g., be a trustfull app for our users). Automatically removing unavailable items prevents users from wasting time on listings that are no longer relevant. The in-app chat feature simplifies the negotiation and coordination process, making transactions smoother. Restricting access to university members ensures a trusted and secure environment, reducing the risk of scams and fostering a community-driven marketplace.
 
-* **The Long Shot: Encouraging students, teachers, administrative staff, and university workers to buy and sell through the platform**
+* **The Long Shot: Encouraging students, teachers, administrative staff, and university workers to buy and sell through the platform ->**
 This idea is placed in the Long Shot category because it involves significant complexity and risk. Even though expanding the user base beyond students increases the availability and variety of items, sellers and customers, creating a user-friendly platform that effectively caters to such diverse personas—each with different needs, behaviors, and levels of tech proficiency—would be extremely difficult. Balancing accessibility, usability, and relevance for all these groups adds a layer of complexity that makes this idea ambitious but challenging to implement successfully.
 
 # Solution description
@@ -37,43 +37,27 @@ By addressing financial constraints and sustainability concerns, this marketplac
 
 # Empathy maps
 
-**EM by Daniela Castrillón**
-
 ![Empathy Map Daniela Castrillón](https://github.com/user-attachments/assets/fbc6aa1d-bac0-4b4b-b04e-ad349e84bb8c)
 
-**EM by Mateo Calderón**
 ![Empathy map Mateo Calderón_2025-02-07_03-59-49](https://github.com/user-attachments/assets/de306ad1-7a67-4c1d-91c0-75e8d4ade40f)
-
-
-**EM by Sara Benavides**
 
 ![Empathy Map Sara Benavides](https://github.com/user-attachments/assets/06d2a82a-e601-4703-ac1e-f7412f1d4ef1)
 
-**EM by Juan Jose Cediel**
 ![empathymapofi](https://github.com/user-attachments/assets/b5fa4bbc-907d-4102-af23-ddfb36e28b8f)
 
-
-**EM by Nicolás Murillo**
-
 ![Empathy map Template_2025-02-07_14-16-13](https://github.com/user-attachments/assets/832b56d7-7ac0-4a8f-b574-9430bc78269d)
-
-**EM by Luisa Hernández**
 
 ![Empathy map Template_2025-02-07_18-49-21](https://github.com/user-attachments/assets/5a32b06f-e0a5-4ea9-ae96-9e48296a2438)
 
 # Personas
 
-**Persona 1**
-
 ![Diagrama fondo blanco](https://github.com/user-attachments/assets/6e454b92-16d1-4f78-8d6d-e70ac9d41f7d)
 
-
-**Persona 2**
 ![Persona drawio](https://github.com/user-attachments/assets/2c210093-608c-43f9-94bc-11670f6faaff)
 
-**Persona 3**
 ![Persona](https://github.com/user-attachments/assets/3d2c42c1-fdb2-44bc-ba7b-3a0a300f2bdf)
 
-### Evidence
-As an additional evidence of class work, we include the image of the creation of the last persone on class.
+# Evidence
+As additional evidence of our classwork, we have included an image showcasing the creation of the latest persona during our session.
+
 ![WhatsApp Image 2025-02-07 at 2 41 45 PM](https://github.com/user-attachments/assets/4a0d0b33-ee84-46c4-8e5c-1407ccf00854)
