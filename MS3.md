@@ -6,6 +6,15 @@
 # [Problem descriptions and the decision](https://github.com/MOVILES-G22-2025/Wiki/wiki/Problem-descriptions-and-the-decision)
 
 # Solution description
+
+In order to encourage the circular economy, reduce environmental impact, and solve the purchasing needs of many students, a marketplace will be developed focused on the sale and purchase of academic materials. This project will serve the niche of the University of the Andes, giving great added value in terms of security compared to other marketplaces focused on second-hand sales. It will also serve as support to all those students who need to save on their study expenses and/or generate extra income.
+
+The problem would be solved through a mobile app. The students will be able to sign up, and with the same account, they will be able to use the two main features: search products in the marketplace and post their own products.
+
+When looking at the available products, all students will be able to see names, descriptions, photos, and the contact of the person, which could be an email and phone number/WhatsApp. At the same time, students will be able to search a product by name, career, and category.
+
+For the metrics report, also buyers and sellers could confirm the transaction and then delete the product from the visible list to other students.
+
 # Empathy maps
 
 **EM by Daniela Castrillón**
