@@ -19,13 +19,19 @@ This idea is placed in the Long Shot category because it involves significant co
 
 # Solution description
 
-In order to encourage the circular economy, reduce environmental impact, and solve the purchasing needs of many students, a marketplace will be developed focused on the sale and purchase of academic materials. This project will serve the niche of the University of the Andes, giving great added value in terms of security compared to other marketplaces focused on second-hand sales. It will also serve as support to all those students who need to save on their study expenses and/or generate extra income.
+To promote a circular economy, reduce environmental impact, and meet students' financial needs, we propose a dedicated university marketplace for buying and selling academic materials. Unlike general second-hand marketplaces, this platform would provide a secure, university-exclusive environment, ensuring trust among buyers and sellers. The marketplace will be especially beneficial for students looking to save on study expenses or generate extra income by reselling materials they no longer need.
 
-The problem would be solved through a mobile app. The students will be able to sign up, and with the same account, they will be able to use the two main features: search products in the marketplace and post their own products.
+The solution will take the form of a mobile app, allowing students to easily create an account and access two main functionalities: browsing available products and listing their own materials for sale.
 
-When looking at the available products, all students will be able to see names, descriptions, photos, and the contact of the person, which could be an email and phone number/WhatsApp. At the same time, students will be able to search a product by name, career, and category.
+**Key Features & Functionality**
+* **Secure University-Only Access:** A standout feature of the app is its exclusive access, requiring a Uniandes email for registration. This measure enhances security and ensures all users are verified members of the university community, increasing trust in transactions.
 
-For the metrics report, also buyers and sellers could confirm the transaction and then delete the product from the visible list to other students.
+* **Comprehensive Product Listings:** Students can view product names, descriptions, images, and seller contact information (email and optional phone/WhatsApp).
+Efficient Search & Filtering: Users can find academic materials by searching through keywords, filtering by program, category, or course, making it easier to locate specific items.
+
+* **Transaction Confirmation & Inventory Management:** Once a sale is completed, both buyers and sellers can confirm the transaction, removing the item from the marketplace to keep listings up to date.
+
+By addressing financial constraints and sustainability concerns, this marketplace will provide a reliable, cost-effective, and environmentally friendly alternative for academic material exchange within the Uniandes community.
 
 # Empathy maps
 
