@@ -3,7 +3,8 @@
 ![WhatsApp Image 2025-02-07 at 2 41 45 PM](https://github.com/user-attachments/assets/4a0d0b33-ee84-46c4-8e5c-1407ccf00854)
 
 
-# Problem descriptions and the decision
+# [Problem descriptions and the decision](https://github.com/MOVILES-G22-2025/Wiki/wiki/Problem-descriptions-and-the-decision)
+
 # Solution description
 # Empathy maps
 
