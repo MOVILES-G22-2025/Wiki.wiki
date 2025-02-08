@@ -1,5 +1,8 @@
 # Brainstorming process 
 
+After our initial brainstorming session, we revisited the mural from last week ([Brainstorming detail MS2](https://github.com/MOVILES-G22-2025/Wiki/wiki/Brainstorming-Process)) to refine our ideas. With a few days of perspective, we noticed that some concepts could be reorganized and that certain ideas were repeated. As a result, we made slight adjustments to the structure and introduced the red boxes seen in the next image to highlight the features that best define and encapsulate each section. This process provided us with a clearer and more structured vision of how we want our solution to evolve.
+
+![Teammates Ideas_2025-02-08_05-25-44](https://github.com/user-attachments/assets/ec7db9f5-8518-4a73-8b9e-4474af7997f8)
 
 # Decision process
 For this section, we used the decision-making technique called **"The four lenses framework"**. This approach helped us categorize ideas based on different perspectives and criteria to ensure a well-rounded solution.
