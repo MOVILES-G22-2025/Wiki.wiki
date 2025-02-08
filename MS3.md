@@ -1,6 +1,5 @@
 # Brainstorming process 
-### Evidence of class work to create the persona
-![WhatsApp Image 2025-02-07 at 2 41 45 PM](https://github.com/user-attachments/assets/4a0d0b33-ee84-46c4-8e5c-1407ccf00854)
+
 
 # Decision process
 For this section, we used the decision-making technique called **"The four lenses framework"**. This approach helped us categorize ideas based on different perspectives and criteria to ensure a well-rounded solution.
@@ -71,3 +70,7 @@ By addressing financial constraints and sustainability concerns, this marketplac
 
 **Persona 3**
 ![Persona](https://github.com/user-attachments/assets/3d2c42c1-fdb2-44bc-ba7b-3a0a300f2bdf)
+
+### Evidence
+As an additional evidence of class work, we include the image of the creation of the last persone on class.
+![WhatsApp Image 2025-02-07 at 2 41 45 PM](https://github.com/user-attachments/assets/4a0d0b33-ee84-46c4-8e5c-1407ccf00854)
