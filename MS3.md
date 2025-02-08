@@ -2,8 +2,20 @@
 ### Evidence of class work to create the persona
 ![WhatsApp Image 2025-02-07 at 2 41 45 PM](https://github.com/user-attachments/assets/4a0d0b33-ee84-46c4-8e5c-1407ccf00854)
 
+# Decision process
+For this section, we used the decision-making technique called **"The four lenses framework"**. This approach helped us categorize ideas based on different perspectives and criteria to ensure a well-rounded solution.
 
-# [Problem descriptions and the decision](https://github.com/MOVILES-G22-2025/Wiki/wiki/Problem-descriptions-and-the-decision)
+* **The Rational Choice: Applying filters based on the price and ranking for each category**
+This idea is categorized as the Rational Choice because it's the most straightforward and achievable option given the current resources and conditions. Students often have limited budgets, so filtering by price allows them to find materials within their financial means quickly. Additionally, ranking-based filters help users identify the most reliable and high-quality items, reducing uncertainty when purchasing second-hand materials.
+
+* **The Most Likely to Delight: Including e-pay, a “Follow Seller” button with notifications for new products, and a comment section for each product**
+This ideas are likely to delight users because they offer a more personalized and engaging experience. E-payment integration enhances convenience and security by allowing seamless transactions without requiring cash exchanges. The ability to follow a seller and receive notifications ensures that users stay updated on new listings from trusted sources, helping them secure materials before others. The comment section adds transparency, allowing buyers to ask questions and see feedback from previous purchasers.
+
+* **The Darling: Hiding unavailable products, enabling a chat feature for buyers and sellers to arrange meetups, and restricting access to university members via institutional email verification**
+This ideas are our team's favorites because they align with personal preferences and possibly the values of the team (e.g., be a trustfull app for our users). Automatically removing unavailable items prevents users from wasting time on listings that are no longer relevant. The in-app chat feature simplifies the negotiation and coordination process, making transactions smoother. Restricting access to university members ensures a trusted and secure environment, reducing the risk of scams and fostering a community-driven marketplace.
+
+* **The Long Shot: Encouraging students, teachers, administrative staff, and university workers to buy and sell through the platform**
+This idea is placed in the Long Shot category because it involves significant complexity and risk. Even though expanding the user base beyond students increases the availability and variety of items, sellers and customers, creating a user-friendly platform that effectively caters to such diverse personas—each with different needs, behaviors, and levels of tech proficiency—would be extremely difficult. Balancing accessibility, usability, and relevance for all these groups adds a layer of complexity that makes this idea ambitious but challenging to implement successfully.
 
 # Solution description
 
