@@ -1,6 +1,6 @@
 # Description of the problems and the proposed solution (MUST)
 # Personas 
-1 extra persona
+![Persona extra](https://github.com/user-attachments/assets/5d8c8710-6f12-447b-908b-5fcce3b5fdd5)
 # Problem Alternative Solutions (PAS)
 | No. |  Problem | ALternative | Solution |
 | - | - | - | - |
