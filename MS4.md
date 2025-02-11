@@ -18,7 +18,7 @@
 | 12 | - | - | - |
 # Context Canvas 
 # Business questions 
-Type 1 
+### Type 1 
 
 | No. |  Question | Purpose |
 | - | - | - |
