@@ -40,6 +40,7 @@ This idea is placed in the Long Shot category because it involves significant co
 ![Persona drawio](https://github.com/user-attachments/assets/2c210093-608c-43f9-94bc-11670f6faaff)
 
 ![Persona](https://github.com/user-attachments/assets/3d2c42c1-fdb2-44bc-ba7b-3a0a300f2bdf)
+![Persona extra](https://github.com/user-attachments/assets/5d8c8710-6f12-447b-908b-5fcce3b5fdd5)
 
 # Evidence
 
