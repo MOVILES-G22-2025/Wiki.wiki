@@ -27,19 +27,19 @@
 
 ### Type 1 
 
-| No. |  Question | Purpose |
-| - | - | - |
-|  1| How many users download the application per week? | Tracks app growth and marketing effectiveness | 
-|  2| what are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions | 
+| No. |  Question | Purpose |Type justification |
+| - | - | - | - |
+|  1| How many users download the application per week? | Tracks app growth and marketing effectiveness |  - |
+|  2| what are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions |  - |
 
 ### Type 2 
 
-| No. |  Question | Purpose |
-| - | - | - |
-| 1 |How long does it take for a user to decide to buy a product? | Identify potential UX bottlenecks in the purchase funnel|
-| 2 | What are the most used filters? |Highlights valuable filtering criteria and suggests areas for filter improvement or expansion|
-| 3 | What are the most used features of the Marketplace? | Focuses development and design resources on what matters most to users |
-| 4 | What are the most common reasons for product returns or refunds? | Reveal areas for improvement in product descriptions, seller policies, or the return process itself|
+| No. |  Question | Purpose | Type justification |
+| - | - | - | - |
+| 1 |How long does it take for a user to decide to buy a product? | Identify potential UX bottlenecks in the purchase funnel| - |
+| 2 | What are the most used filters? |Highlights valuable filtering criteria and suggests areas for filter improvement or expansion| - |
+| 3 | What are the most used features of the Marketplace? | Focuses development and design resources on what matters most to users | - |
+| 4 | What are the most common reasons for product returns or refunds? | Reveal areas for improvement in product descriptions, seller policies, or the return process itself| - |
 
 
 ### Type 3 
