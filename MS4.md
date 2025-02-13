@@ -2,6 +2,7 @@
 
 # Personas 
 
+![Persona](https://github.com/user-attachments/assets/7afd1ab4-937a-44cb-ac6e-6d0c8c1af7a9)
 
 # Problem Alternative Solutions (PAS)
 
