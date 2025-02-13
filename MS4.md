@@ -50,20 +50,20 @@
 | 1 |-How often sellers use the "piggy bank" feature? |Evaluate how important it is for sellers their earnings|
 | 2 | What are the most searched categories? |Evaluate which categories to prioritize, potentially creating new browsing experiences or specialized marketplaces|
 | 3 | How many products are posted per week? | Understanding posting volume helps plan for scaling and feature development for sellers|
-| 4 | - | - |
+| 4 | What are the most common payment methods used by the users? | Ensure the marketplace supports preferred payment options|
 
 ### Type 4 
 
 | No. |  Question | Purpose |
 | - | - | - |
-| 1 | - | - |
-| 2 | - | - |
+| 1 | How many sellers achieve their goals? | Measures marketplace effectiveness for sellers and informs strategies to improve seller success|
+| 2 | How many buyers ended up buying the product they were interested in? | Tracks conversion rates and identifies friction points in the buyer journey|
 
 ### Type 5 
 
 | No. |  Question | Purpose | 
 | - | - | - |
-| 1 | - | - |
-| 2 | - | - |
+| 1 |What are the purchasing patterns of users according to the category of their purchased products? | Combines Type 1 and Type 4 to understand product trends, inform marketing strategies, and potentially optimize inventory|
+| 2 | How do the amounts of each purchase behave depending on the categories?  | Combines Type 1 and Type 4 to analyze pricing strategies and product profitability across categories|
 
 # VD Map
