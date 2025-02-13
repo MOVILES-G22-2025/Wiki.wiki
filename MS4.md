@@ -29,25 +29,27 @@
 
 | No. |  Question | Purpose |
 | - | - | - |
-|  1| - | - | 
-|  2| - | - | 
+|  1| How many users download the application per week? | Tracks app growth and marketing effectiveness | 
+|  2| what are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions.
+ | 
 
 ### Type 2 
 
 | No. |  Question | Purpose |
 | - | - | - |
-| 1 | - | - |
-| 2 | - | - |
-| 3 | - | - |
-| 4 | - | - |
+| 1 |How long does it take for a user to decide to buy a product? | Identify potential UX bottlenecks in the purchase funnel|
+| 2 | What are the most used filters? |Highlights valuable filtering criteria and suggests areas for filter improvement or expansion|
+| 3 | What are the most used features of the Marketplace? | Focuses development and design resources on what matters most to users |
+| 4 | What are the most common reasons for product returns or refunds? | Reveal areas for improvement in product descriptions, seller policies, or the return process itself|
+
 
 ### Type 3 
 
 | No. |  Question | Purpose |
 | - | - | - |
-| 1 | - | - |
-| 2 | - | - | 
-| 3 | - | - | 
+| 1 |-How often sellers use the "piggy bank" feature? |Evaluate how important it is for sellers their earnings|
+| 2 | What are the most searched categories? |Evaluate which categories to prioritize, potentially creating new browsing experiences or specialized marketplaces|
+| 3 | How many products are posted per week? | Understanding posting volume helps plan for scaling and feature development for sellers|
 | 4 | - | - |
 
 ### Type 4 
