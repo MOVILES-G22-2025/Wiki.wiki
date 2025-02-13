@@ -30,8 +30,7 @@
 | No. |  Question | Purpose |
 | - | - | - |
 |  1| How many users download the application per week? | Tracks app growth and marketing effectiveness | 
-|  2| what are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions.
- | 
+|  2| what are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions | 
 
 ### Type 2 
 
