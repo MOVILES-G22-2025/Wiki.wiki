@@ -15,8 +15,8 @@
 | 5 | Sellers students often face difficulty reaching potential buyers efficiently. | They can post on social media or message people directly, but these methods lack visibility and structure. | A centralized platform/application where sellers can list items with descriptions, images, and direct communication options. |
 | 6 | Students effort to compare prices and quality when buying second-hand materials. | They can ask multiple sellers individually, but this is time-consuming and inefficient. | A platform/application where users can compare multiple listings of the same material, including prices, seller ratings, and product conditions. |
 | 7 | Buyers worry about the condition of second-hand materials before purchasing. | They can ask sellers for more pictures or details, but this is inconvenient and may still be unreliable. | The platform/application will include standardized condition tags (e.g., "Like New," "Used with Notes") and allow buyers to leave reviews. |
-| 8 | - | - | - |
-| 9 | - | - | - |
+| 8 | Many students want to sell their products but do not know how to do it or where they can offer them. | Some student profiles on social networks such as Instagram and Facebook give the opportunity to offer products for sale, but it is difficult for them to find a buyer at the time the publication lasts. | A platform where sellers can find buyers in an easier way, without worrying about the information on the sale of their products disappearing after 24 hours or remaining after many publications. |
+| 9 | Many students do not have enough resources to cover their expenses. | They can have a space to sell their products on the tables set up by the university, but they cannot be present all the time, causing their sales to be lower and not being able to obtain the money they need. | An application that allows them to have a catalog of their products and sell them without having to be in a physical place 100% of the time, so they can get the money to solve their needs. |
 | 10 | - | - | - |
 | 11 | - | - | - |
 | 12 | - | - | - |
