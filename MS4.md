@@ -31,40 +31,41 @@
 
 | No. |  Question | Purpose |Type justification |
 | - | - | - | - |
-|  1| How many users download the application per week? | Tracks app growth and marketing effectiveness |  - |
-|  2| what are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions |  - |
+|  1| How many users download the application per week? | Tracks app growth and marketing effectiveness |  This is pure telemetry data, as it tracks app installations over time. It helps measure marketing reach and adoption trends without direct user feedback or behavior analysis. |
+|  2| what are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions |  
+ This relies on system logs and usage analytics to determine peak activity. It helps optimize server performance, staffing, and scheduling of promotions based on actual usage patterns. |
 
 ### Type 2 
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 |How long does it take for a user to decide to buy a product? | Identify potential UX bottlenecks in the purchase funnel| - |
-| 2 | What are the most used filters? |Highlights valuable filtering criteria and suggests areas for filter improvement or expansion| - |
-| 3 | What are the most used features of the Marketplace? | Focuses development and design resources on what matters most to users | - |
-| 4 | What are the most common reasons for product returns or refunds? | Reveal areas for improvement in product descriptions, seller policies, or the return process itself| - |
+| 1 |How long does it take for a user to decide to buy a product? | Identify potential UX bottlenecks in the purchase funnel| Identifies UX bottlenecks in the purchase process to improve decision-making speed. |
+| 2 | What are the most used filters? |Highlights valuable filtering criteria and suggests areas for filter improvement or expansion| Helps optimize filtering options to enhance user search efficiency. |
+| 3 | What are the most used features of the Marketplace? | Focuses development and design resources on what matters most to users | Prioritizes feature development based on user engagement and needs. |
+| 4 | What are the most common reasons for product returns or refunds? | Reveal areas for improvement in product descriptions, seller policies, or the return process itself| Improves product descriptions and policies to reduce dissatisfaction. |
 
 
 ### Type 3 
 
-| No. |  Question | Purpose |
-| - | - | - |
-| 1 |-How often sellers use the "piggy bank" feature? |Evaluate how important it is for sellers their earnings|
-| 2 | What are the most searched categories? |Evaluate which categories to prioritize, potentially creating new browsing experiences or specialized marketplaces|
-| 3 | How many products are posted per week? | Understanding posting volume helps plan for scaling and feature development for sellers|
-| 4 | What are the most common payment methods used by the users? | Ensure the marketplace supports preferred payment options|
+| No. |  Question | Purpose | Type justification |
+| - | - | - | - |
+| 1 |-How often sellers use the "piggy bank" feature? |Evaluate how important it is for sellers their earnings| Determines whether to enhance, maintain, or remove the feature based on seller engagement. |
+| 2 | What are the most searched categories? |Evaluate which categories to prioritize, potentially creating new browsing experiences or specialized marketplaces| Guides new category creation and browsing improvements based on demand. |
+| 3 | How many products are posted per week? | Understanding posting volume helps plan for scaling and feature development for sellers| Assesses marketplace growth and informs scalability strategies. |
+| 4 | What are the most common payment methods used by the users? | Ensure the marketplace supports preferred payment options| Ensures marketplace supports preferred payment methods to maximize transactions. |
 
 ### Type 4 
 
-| No. |  Question | Purpose |
-| - | - | - |
-| 1 | How many sellers achieve their goals? | Measures marketplace effectiveness for sellers and informs strategies to improve seller success|
-| 2 | How many buyers ended up buying the product they were interested in? | Tracks conversion rates and identifies friction points in the buyer journey|
+| No. |  Question | Purpose | Type justification
+| - | - | - | - |
+| 1 | How many sellers achieve their goals? | Measures marketplace effectiveness for sellers and informs strategies to improve seller success| Measures seller success and identifies areas for business growth. |
+| 2 | How many buyers ended up buying the product they were interested in? | Tracks conversion rates and identifies friction points in the buyer journey| Tracks conversion rates to reduce drop-offs in the purchasing journey. |
 
 ### Type 5 
 
-| No. |  Question | Purpose | 
-| - | - | - |
-| 1 |What are the purchasing patterns of users according to the category of their purchased products? | Combines Type 1 and Type 4 to understand product trends, inform marketing strategies, and potentially optimize inventory|
-| 2 | How do the amounts of each purchase behave depending on the categories?  | Combines Type 1 and Type 4 to analyze pricing strategies and product profitability across categories|
+| No. |  Question | Purpose | Type justification |
+| - | - | - | - |
+| 1 |What are the purchasing patterns of users according to the category of their purchased products? | Combines Type 1 and Type 4 to understand product trends, inform marketing strategies, and potentially optimize inventory| Uses telemetry and data insights to optimize inventory and marketing strategies. |
+| 2 | How do the amounts of each purchase behave depending on the categories?  | Combines Type 1 and Type 4 to analyze pricing strategies and product profitability across categories| Analyzes transaction trends to refine pricing strategies and category profitability. |
 
 # VD Map
