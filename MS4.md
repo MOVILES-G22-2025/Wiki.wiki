@@ -32,8 +32,7 @@
 | No. |  Question | Purpose |Type justification |
 | - | - | - | - |
 |  1| How many users download the application per week? | Tracks app growth and marketing effectiveness |  This is pure telemetry data, as it tracks app installations over time. It helps measure marketing reach and adoption trends without direct user feedback or behavior analysis. |
-|  2| what are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions |  
- This relies on system logs and usage analytics to determine peak activity. It helps optimize server performance, staffing, and scheduling of promotions based on actual usage patterns. |
+|  2| What are the busy hours for the marketplace usage? | Informs server scaling, customer support staffing, and potentially targeted promotions | This relies on system logs and usage analytics to determine peak activity. It helps optimize server performance, staffing, and scheduling of promotions based on actual usage patterns. |
 
 ### Type 2 
 
