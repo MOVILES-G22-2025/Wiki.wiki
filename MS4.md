@@ -1,6 +1,6 @@
 # Description of the problems and the proposed solution 
 
-# Personas 
+# Analytics Persona 
 
 ![Persona](https://github.com/user-attachments/assets/7afd1ab4-937a-44cb-ac6e-6d0c8c1af7a9)
 
@@ -22,6 +22,8 @@
 | 12 | - | - | - |
 
 # Context Canvas 
+
+![Context Canvas Marketplace](https://github.com/user-attachments/assets/cf1c955a-2f06-4af0-903f-42cea81e12e2)
 
 # Business questions 
 
