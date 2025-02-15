@@ -23,7 +23,7 @@
 
 # Context Canvas 
 
-![ContextCanvasSeneMarket](https://github.com/user-attachments/assets/07b03ba5-9563-4ecc-9aaf-e42b15166b74)
+![ContextCanvas](https://github.com/user-attachments/assets/96a472b2-e4fb-4623-9b3e-8a29d8189e04)
 
 # Business questions 
 
