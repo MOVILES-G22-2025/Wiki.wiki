@@ -55,10 +55,9 @@ By integrating AI-driven recommendations and context-aware features, this market
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 |How long does it take for a user to decide to buy a product? | Identify potential UX bottlenecks in the purchase funnel| Identifies UX bottlenecks in the purchase process to improve decision-making speed. |
-| 2 | What are the most used filters? |Highlights valuable filtering criteria and suggests areas for filter improvement or expansion| Helps optimize filtering options to enhance user search efficiency. |
-| 3 | What are the most used features of the Marketplace? | Focuses development and design resources on what matters most to users | Prioritizes feature development based on user engagement and needs. |
-| 4 | What are the most common reasons for product returns or refunds? | Reveal areas for improvement in product descriptions, seller policies, or the return process itself| Improves product descriptions and policies to reduce dissatisfaction. |
+| 1 | What are the most used filters? |Highlights valuable filtering criteria and suggests areas for filter improvement or expansion| Helps optimize filtering options to enhance user search efficiency. |
+| 2  | What are the most used features of the Marketplace? | Focuses development and design resources on what matters most to users | Prioritizes feature development based on user engagement and needs. |
+| 3  | What are the most common reasons for product returns or refunds? | Reveal areas for improvement in product descriptions, seller policies, or the return process itself| Improves product descriptions and policies to reduce dissatisfaction. |
 
 
 ### Type 3 
