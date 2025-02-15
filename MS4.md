@@ -19,7 +19,7 @@
 | 9 | Many students do not have enough resources to cover their expenses. | They can have a space to sell their products on the tables set up by the university, but they cannot be present all the time, causing their sales to be lower and not being able to obtain the money they need. | An application that allows them to have a catalog of their products and sell them without having to be in a physical place 100% of the time, so they can get the money to solve their needs. |
 | 10 | During exam weeks, students may forget to buy essential materials like exam sheets, leading to last-minute stress. | They can check stationery stores nearby or ask classmates, but this is unreliable and time-consuming. | A platform that prioritizes and highlights products tagged as “Exam Materials” during exam weeks, making them more visible and accessible. |
 | 11 | Some students sell perishable products (e.g., food), and it is difficult for them to advertise their availability at the right time. | They can post on social media or send messages, but potential buyers might not see them in time. | A platform that dynamically promotes food sellers during peak hours (e.g., lunchtime) to increase visibility and sales. |
-| 12 | - | - | - |
+| 12 | Students often need temporary access to specialized academic tools (e.g., graphing calculators, lab equipment, art supplies) but cannot justify buying them for short-term use. | Borrowing from friends, renting from off-campus stores (if available), or skipping the task entirely—all of which are unreliable, costly, or limit academic performance. | A rental system within the app for short-term borrowing of specialized tools (e.g., lab equipment) with reservation features and campus pickup/drop-off points. |
 
 # Context Canvas 
 
