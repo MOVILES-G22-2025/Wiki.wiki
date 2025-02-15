@@ -64,7 +64,7 @@ By integrating AI-driven recommendations and context-aware features, this market
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 |-How often sellers use the "piggy bank" feature? |Evaluate how important it is for sellers their earnings| Determines whether to enhance, maintain, or remove the feature based on seller engagement. |
+| 1 |How often sellers use the "piggy bank" feature? |Evaluate how important it is for sellers their earnings| Determines whether to enhance, maintain, or remove the feature based on seller engagement. |
 | 2 | What are the most searched categories? |Evaluate which categories to prioritize, potentially creating new browsing experiences or specialized marketplaces| Guides new category creation and browsing improvements based on demand. |
 | 3 | How many products are posted per week? | Understanding posting volume helps plan for scaling and feature development for sellers| Assesses marketplace growth and informs scalability strategies. |
 | 4 | What are the most common payment methods used by the users? | Ensure the marketplace supports preferred payment options| Ensures marketplace supports preferred payment methods to maximize transactions. |
