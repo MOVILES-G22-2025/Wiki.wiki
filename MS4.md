@@ -85,3 +85,4 @@ By integrating AI-driven recommendations and context-aware features, this market
 
 # VD Map
 ![VD-map SeneMarket](https://github.com/user-attachments/assets/ea093c6c-06bc-4413-9798-e9ae10d94d38)
+* [VD- map link](https://drive.google.com/file/d/1F1aXe5NV9N9RSVK1OsUmZJn4VfZQgsbn/view?usp=sharing)
