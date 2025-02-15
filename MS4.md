@@ -1,4 +1,21 @@
-# Description of the problems and the proposed solution 
+# Description of the problem and the proposed solution 
+
+University students often struggle to find affordable academic materials, as new items can be expensive, and second-hand options are disorganized and unreliable. Many materials go to waste after a semester, while students in need face difficulties affording and locating them. Additionally, during high-demand periods like exams, last-minute purchases create stress and delays. Existing platforms lack smart features to efficiently connect buyers and sellers within the university community.
+
+To promote a circular economy, reduce environmental impact, and help students manage their academic expenses, we propose a smart university marketplace tailored for buying and selling academic materials within the university community. This mobile app will leverage context-aware smart features to enhance usability and efficiency:
+
+1. The app will detect exam periods and highlight essential materials (e.g., exam sheets, lab supplies) at the top of search results.
+2. Users will see materials classified for exam weeks on top of everything during those critical weeks, ensuring they purchase necessary materials easy and in advance.
+
+Core Features & Functionality
+
+* Secure University-Only Access: Ensures trust by requiring a Uniandes email for registration.
+* Comprehensive Product Listings: Displays product names, descriptions, images, and seller contact details.
+* Efficient Search & Smart Filtering: Filters materials by course, category, or program with AI-driven recommendations.
+* Transaction Confirmation & Inventory Management: Removes sold items automatically for accurate availability.
+* Context-Aware Urgent Materials Alerts: Detects and promotes essential academic supplies during key periods.
+
+By integrating AI-driven recommendations and context-aware features, this marketplace will go beyond traditional second-hand platforms, offering a smarter, more reliable, and highly efficient solution for academic material exchange within the Uniandes community.
 
 # Analytics Persona 
 
