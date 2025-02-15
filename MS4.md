@@ -84,6 +84,7 @@ By integrating AI-driven recommendations and context-aware features, this market
 | 2 | How do the amounts of each purchase behave depending on the categories?  | Combines Type 1 and Type 4 to analyze pricing strategies and product profitability across categories| Analyzes transaction trends to refine pricing strategies and category profitability. |
 
 # VD Map
-![VD-map SeneMarket (1)](https://github.com/user-attachments/assets/0490f575-8b2d-4671-b112-18863ef96e03)
+
+![VD-map SeneMarket (2)](https://github.com/user-attachments/assets/3da3c01b-65b5-41ce-937f-2e30b0b0bfd4)
 
 * [VD- map link](https://drive.google.com/file/d/1F1aXe5NV9N9RSVK1OsUmZJn4VfZQgsbn/view?usp=sharing)
