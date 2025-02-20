@@ -23,7 +23,11 @@ By integrating AI-driven recommendations and context-aware features, this market
 
 ### Revenue Model
 
+
+
 ### Value Proposal
+
+
 
 # PAS
 
@@ -50,11 +54,15 @@ By integrating AI-driven recommendations and context-aware features, this market
 
 ### Prospective
 
+
+
 ### Analytics
 
 ![Persona](https://github.com/user-attachments/assets/7afd1ab4-937a-44cb-ac6e-6d0c8c1af7a9)
 
 # Empathy Maps
+
+
 
 # Bussines Questions
 
@@ -105,6 +113,11 @@ By integrating AI-driven recommendations and context-aware features, this market
 
 # Functional Scenarios
 
+
+
 # Quality Scenarios
 
+
+
 # Ethics Video
+
