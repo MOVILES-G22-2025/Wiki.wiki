@@ -23,7 +23,7 @@ By integrating AI-driven recommendations and context-aware features, this market
 
 ### Revenue Model
 
-
+SeneMarket's revenue model will be based on three main streams: in-app advertisements, voluntary donations, and premium visibility options for sellers. The platform will feature non-intrusive ads from relevant brands, generating steady income while maintaining a smooth user experience. Additionally, users who wish to support the platform can contribute through voluntary donations, helping sustain and improve the service. Lastly, sellers will have the option to pay for enhanced product visibility, such as featuring their listings at the top of search results or highlighting them in special sections, increasing their chances of making a sale. This diversified approach ensures financial sustainability while keeping the core functionality of the marketplace free and accessible to all students.
 
 ### Value Proposal
 
