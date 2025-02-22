@@ -143,6 +143,12 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 7. As a student selling homemade brownies, I want to promote my listings, so that more people see my products. It's the beginning of the week, and I want to attract more customers for my brownie business. I pay to use the "Boost" feature on SeneMarket, which makes my listing appear at the top of the food section. Within minutes, I recieve multiple messages from students interested in placing orders.
 
+8. As a buyer, I want to leave a review after a purchase, so that I can help other students decide who to buy from. I just bought a second-hand backpack from another student, and I'm really happy with my purchase. After the exchange, SeneMarket prompts me to leave a review. I rate the seller five stars and write a short comment about their reliability. This helps build trust in the marketplace.
+
+9. As a seller, I want my sold items to be automatically removed from the marketplace, so that I don't receive unnecessary messages. I just sold my Bluetooth headphones through SeneMarket. After the buyer confirms the transactions, my listing is automatically marked as "Sold", so other users no longer see it in search results. This saves me from having to manually remove it.
+
+10. As a student looking for study materials, I want to search by course code, so that I can easily find what I need. I need a lab manual for my biology class. Instead of scrolling through all academic materials, I type "MBIO1100" into the search bar. SeneMarket filters the results and shows me listings tagged for the course. I quickly find what I need and contact the seller to arrange pickup.
+
 # Quality Scenarios
 
 
