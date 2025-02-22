@@ -139,6 +139,9 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 5. As a buyer, I want to pay securely through the app, so that I can complete my purchase with confidence. I found a law textbook I need for next semester. I select the in-app payment option, enter my payment details, and complete the purchase. SeneMarket immediately confirms my order and the seller also receives a notification. We arrange a meeting to complete the transaction.
 
+6. As a seller, I want to set a pickup location on campus, so that buyers can easily find me. I just sold a mechanical pencil to another student. To make the exchange simple, I can message the seller from the app and setup a meeting point. I walk to the arrange location and we complete the transaction.
+
+7. As a student selling homemade brownies, I want to promote my listings, so that more people see my products. It's the beginning of the week, and I want to attract more customers for my brownie business. I pay to use the "Boost" feature on SeneMarket, which makes my listing appear at the top of the food section. Within minutes, I recieve multiple messages from students interested in placing orders.
 
 # Quality Scenarios
 
