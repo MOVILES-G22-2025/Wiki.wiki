@@ -180,8 +180,7 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 | Quality attributes | Scalability, availability, performance |
 | App status and context | The end of the semester is approaching and many students are buying and selling books and notes. The server experiences a spike in requests |
 | Changes in the context | Traffic volume doubles or triples compared to normal usage |
-| System reaction | Real-time updates are temporarily limited, as well
-A “high demand” message and an estimated response time are displayed if the system is at its limit |
+| System reaction | Real-time updates are temporarily limited, as well a “high demand” message and an estimated response time are displayed if the system is at its limit |
 
 ### QS 4
 
@@ -203,30 +202,32 @@ A “high demand” message and an estimated response time are displayed if the 
 
 ### QS 6
 
-| Scenario Name | |
+| Scenario Name | Blocking third party API to process payments |
 | --- | --- |
-| Quality attributes |  |
-| App status and context | |
-| Changes in the context | |
-| System reaction |  |
+| Quality attributes | Availability, resilience, security |
+| App status and context | The app depends on a third-party service (payment gateway) to process transactions. Several students are making purchases simultaneously |
+| Changes in the context | The external payments API crashes or is temporarily blocked due to unscheduled maintenance |
+| System reaction | The application detects the error and displays a message to the user indicating that the payment service is temporarily offline.
+Offers the option to save the transaction on hold to complete it later |
 
 ### QS 7
 
-| Scenario Name | |
+| Scenario Name | Data synchronization failure with the cloud |
 | --- | --- |
-| Quality attributes |  |
-| App status and context | |
-| Changes in the context | |
-| System reaction |  |
+| Quality attributes | Eventual connectivity, resilience, data integrity |
+| App status and context | A buyer entered the app to see the products that are for sale and the app must synchronize with the database in the cloud. The device has an unstable Wi-Fi connection |
+| Changes in the context | During synchronization, the connection is disconnected and the products are not displayed |
+| System reaction | When the connection is reestablished, the app automatically retries to sync. If the sync fails repeatedly, a message is displayed to the user to retry or verify the connection |
 
 ### QS 8
 
-| Scenario Name | |
+| Scenario Name | Simultaneous users during peak hours |
 | --- | --- |
-| Quality attributes |  |
-| App status and context | |
-| Changes in the context | |
-| System reaction |  |
+| Quality attributes | Scalability, availability, performance |
+| App status and context | Final exam dates are coming and many students are looking for notes, guides and materials in the app at the same time.
+The number of simultaneous active users multiples |
+| Changes in the context | The load on the servers and database increases exponentially during a specific time slot |
+| System reaction | Queues or caching mechanisms are implemented to avoid service outages. The application continues to respond in a reasonable time, even if the load is high |
 
 ### QS 9
 
