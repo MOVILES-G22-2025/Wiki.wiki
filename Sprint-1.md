@@ -155,6 +155,13 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 # Quality Scenarios
 
+### QS 1
+
+| Scenario Name |  |
+| Quality attributes | |
+| App status and context | |
+| Changes in the context |  |
+| System reaction | |
 
 
 # Ethics Video
