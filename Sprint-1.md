@@ -118,8 +118,8 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 |  |  |  |
-| 2 |   |  |  |
+| 1 | What app sections have the highest user engagement, and do these align with high-value ad placements? | Identify the most visited parts of the app to optimize ad placements while ensuring they don’t disrupt the user experience. | Combines app telemetry (Type 1) to track engagement and data monetization (Type 4) to sell premium ad spaces to advertisers. |
+| 2 | What are the top 3 points in the user journey where users drop-off, and what factors contribute to disengagement? | Identify key pain points where users abandon the app or tasks, allowing for targeted UI/UX improvements to increase retention and conversion rates. | Combines app telemetry (Type 1) to track drop-off locations and user experience improvement (Type 2) to refine navigation, reduce friction, and improve usability. |
 
 # VD Map
 
