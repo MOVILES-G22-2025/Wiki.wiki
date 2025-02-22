@@ -48,7 +48,7 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 # Context Canvas
 
-![ContextCanvas](https://github.com/user-attachments/assets/96a472b2-e4fb-4623-9b3e-8a29d8189e04)
+![ContextCanvasCorregido drawio](https://github.com/user-attachments/assets/caa04f85-8c26-48ef-8f38-a753a219275b)
 
 # Personas
 
