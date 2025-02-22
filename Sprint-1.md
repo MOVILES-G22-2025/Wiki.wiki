@@ -118,8 +118,8 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 |What are the purchasing patterns of users according to the category of their purchased products? | Combines Type 1 and Type 4 to understand product trends, inform marketing strategies, and potentially optimize inventory| Uses telemetry and data insights to optimize inventory and marketing strategies. |
-| 2 | How do the amounts of each purchase behave depending on the categories?  | Combines Type 1 and Type 4 to analyze pricing strategies and product profitability across categories| Analyzes transaction trends to refine pricing strategies and category profitability. |
+| 1 | What is the average app crash rate during peak usage hours?  | This questions helps to understand how stable the app is when there is a higher number of active users. | It helps assess the app's stability during high-traffic periods. By monitoring crash rates, the development team can identify performance bottlenecks and improve reliability without requiring external data. |
+| 2 | How long does it take to load the list of available items after opening the app, and does this time vary significantly by device?  | This question relates to the app’s performance and how it may vary depending on the device, a crucial aspect for ensuring a smooth user experience. | It focuses on the app’s performance across different devices. Measuring load times ensures a smooth user experience and helps developers optimize resource usage, all based on internal data. |
 
 # VD Map
 
