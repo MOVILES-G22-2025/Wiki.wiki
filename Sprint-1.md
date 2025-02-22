@@ -102,10 +102,10 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
+| 1 | Which features are used less than twice a month on average? | Identifies underused features to determine if they should be improved, redesigned, or removed to optimize the app’s usability and focus on what users find valuable. | Helps the business decide whether to remove or update low-usage features, ensuring the app remains relevant and user-friendly. |
+| 2 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Identify which categories drive the most activity to optimize browsing experiences and inform potential category expansions. | Guides improvements to navigation, potential specialization of marketplaces, or the introduction of new categories based on user demand. |
+| 3 | What percentage of users enable push notifications, and do they interact with them? | Assesses the effectiveness of notifications in engaging users and driving app activity. | If notifications have low interaction rates, the business may need to adjust their frequency, content, or opt-in strategy to make them more useful. |
+| 4 | How frequently do users use the in-app messaging feature, and does it impact transaction completion rates? | Evaluate if direct communication between buyers and sellers improves transaction success. | Helps decide if the feature should be optimized, redesigned, or integrated differently. |
 
 ### Type 4 
 
