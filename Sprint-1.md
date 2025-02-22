@@ -133,7 +133,11 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 2. As a student preparing for finals, I want to quickly find study materials, so that I can focus on preparing for my exams. It's the week before finals, and I need past exams and exam sheets for my calculus class. When I open SeneMarket, I immediately see highlighted listings for notes, textbooks, and exam materials because the app prioritizes academic materials during exam periods. I find a set of notes from a senior student, message them, and arrange a pickup for tomorrow.
 
-3. 
+3. As a hungry student between classes, I want to find food vendors as fast as possible, so that I can quickly buy a snack or lunch. It's 12:30 p.m., and I have a short break before my next lecture. I open SeneMarket, and the app prioritizes food-related listings since it's lunchtime. I see that a student vendor is selling homemade sandwiches. I message them to confirm availability, walk over to their location, and pick up my order within minutes.
+
+4. As a student looking to sell my used books, I want to list them on SeneMarket, so that I can quickly find a buyer. It's the end of the semester, and I no longer need my economics textbook. I open SeneMarket, take a few photos, set a price, and select "Academic Materials" as the category. Within an hour, I get a message from a student interested in buying it. We arrange to meet at the library to complete the sale.
+
+5. As a buyer, I want to pay securely through the app, so that I can complete my purchase with confidence. I found a law textbook I need for next semester. I select the in-app payment option, enter my payment details, and complete the purchase. SeneMarket immediately confirms my order and the seller also receives a notification. We arrange a meeting to complete the transaction.
 
 
 # Quality Scenarios
