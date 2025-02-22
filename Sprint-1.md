@@ -157,11 +157,11 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 ### QS 1
 
-| Scenario Name |  |
-| Quality attributes | |
-| App status and context | |
-| Changes in the context |  |
-| System reaction | |
+| Scenario Name | Connection loss during purchase |
+| Quality attributes | Eventual connectivity, resilience, availability |
+| App status and context | A student is finalizing the purchase of a used book within the app. The device has a stable Internet connection at that moment |
+| Changes in the context | Before completing the payment, the student moves to an area with poor network coverage and loses the connection |
+| System reaction | The application detects the network interruption and puts the transaction on hold. Displays a message to the user indicating that the purchase has not been completed. |
 
 
 # Ethics Video
