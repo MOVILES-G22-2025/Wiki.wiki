@@ -93,10 +93,10 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 |  |  |  |
-| 2  |  |  |  |
-| 3  |  |  |  |
-
+| 1 | Which filters should be suggested to the user based on their past searches? | Improves search efficiency by dynamically suggesting relevant filters based on the user’s previous interactions. This makes it easier for users to find what they need quickly. | This question enhances the individual user’s experience by providing personalized filter recommendations directly within the app, making searches more efficient and user-friendly. |
+| 2 | Does this product have a high return rate, and should we warn the buyer before purchase? | Helps prevent dissatisfaction by alerting users if a product has a history of frequent returns. This allows users to make more informed purchasing decisions. | The information is shown directly to the user at the moment of purchase, improving transparency and reducing frustration, which enhances the overall user experience. |
+| 3 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | To notify users when an item they’re interested in becomes more affordable or available, increasing engagement and likelihood of purchase. | It provides real-time, personalized updates, improving the shopping experience by making it easier for users to act on desired deals. |
+| 4 | Are there new messages or updates on an active listing? | To notify users when a potential buyer or seller has responded, ensuring timely communication and faster transactions. | It improves the user experience by keeping them informed about interactions that require their attention, reducing delays in transactions. |
 
 ### Type 3 
 
