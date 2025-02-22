@@ -231,39 +231,43 @@ The number of simultaneous active users multiples |
 
 ### QS 9
 
-| Scenario Name | |
+| Scenario Name | Forced App Update |
 | --- | --- |
-| Quality attributes |  |
-| App status and context | |
-| Changes in the context | |
-| System reaction |  |
+| Quality attributes | Maintainability, availability, security |
+| App status and context | The user tries to make a purchase, but is running an outdated version of the app. The marketplace has critical updates that must be installed to ensure secure transactions |
+| Changes in the context | The user attempts to proceed with the older version that is no longer compatible or secure. The system detects the outdated version when the user accesses certain features |
+| System reaction | The application displays a prompt indicating that an update is required to continue, the user is redirected to the app store to download the latest version. Until the update is completed, the user cannot finalize the transaction or access core features |
 
 ### QS 10
 
-| Scenario Name | |
+| Scenario Name | Cloud Storage Constraints |
 | --- | --- |
-| Quality attributes |  |
-| App status and context | |
-| Changes in the context | |
-| System reaction |  |
+| Quality attributes | Scalability, availability, performance  |
+| App status and context | The app stores images and listing data in a cloud-based service.
+End-of-semester surge leads to a significant increase in uploaded photos (notes, books, etc.) |
+| Changes in the context | The allocated cloud storage reaches its limit due to the high volume of images and data.
+New uploads begin to fail or slow down significantly |
+| System reaction | The system notifies the app that storage capacity is nearly full. Administrators receive an alert to increase the cloud storage quota or optimize existing data |
 
 ### QS 11
 
-| Scenario Name | |
+| Scenario Name | Data Conflict Across Multiple Devices |
 | --- | --- |
-| Quality attributes |  |
-| App status and context | |
-| Changes in the context | |
-| System reaction |  |
+| Quality attributes | Data integrity, consistency, resilience |
+| App status and context | A student is logged into the marketplace on both an iPad and a smartphone. They edit or create listings simultaneously on each device |
+| Changes in the context | The user updates a product price on the iPad while, at the same time, changing the product description on the smartphone.
+Conflicting information is sent to the server from different sessions |
+| System reaction | The system detects the conflict and prompts the user to resolve the discrepancies.
+The user is notified about the conflict and both sessions are closed |
 
 ### QS 12
 
-| Scenario Name | |
+| Scenario Name | Scheduled Server Maintenance |
 | --- | --- |
-| Quality attributes |  |
-| App status and context | |
-| Changes in the context | |
-| System reaction |  |
+| Quality attributes | Availability, reliability, maintainability |
+| App status and context | The marketplace server is scheduled for maintenance during low-traffic hours, users are notified beforehand about the downtime window |
+| Changes in the context | As the maintenance window starts, the server goes into an offline mode to apply updates. Any ongoing transactions or uploads must be paused or finalized before the downtime |
+| System reaction | The app displays a maintenance message and prevents new transactions from being initiated. Users trying to access the marketplace see a scheduled maintenance notification and estimated time of service restoration. Once maintenance is completed, the system resumes normal operations |
 
 # Ethics Video
 
