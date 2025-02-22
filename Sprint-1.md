@@ -129,6 +129,11 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 # Functional Scenarios
 
+1. As a new student at the university, I want to register on SeneMarket using my university email so that I can access the marketplace and buy or sell items. It's the first week of classes, and I just heard about SeneMarket from a friend. I download the app, enter my university email, and receive a verification code. After confirming my account, I complete my profile by selecting my interests, like academic materials, food, and accessories. Now, I'm ready to start browsing and selling items.
+
+2. As a student preparing for finals, I want to quickly find study materials, so that I can focus on preparing for my exams. It's the week before finals, and I need past exams and exam sheets for my calculus class. When I open SeneMarket, I immediately see highlighted listings for notes, textbooks, and exam materials because the app prioritizes academic materials during exam periods. I find a set of notes from a senior student, message them, and arrange a pickup for tomorrow.
+
+3. 
 
 
 # Quality Scenarios
