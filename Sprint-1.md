@@ -207,8 +207,7 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 | Quality attributes | Availability, resilience, security |
 | App status and context | The app depends on a third-party service (payment gateway) to process transactions. Several students are making purchases simultaneously |
 | Changes in the context | The external payments API crashes or is temporarily blocked due to unscheduled maintenance |
-| System reaction | The application detects the error and displays a message to the user indicating that the payment service is temporarily offline.
-Offers the option to save the transaction on hold to complete it later |
+| System reaction | The application detects the error and displays a message to the user indicating that the payment service is temporarily offline |
 
 ### QS 7
 
@@ -224,8 +223,7 @@ Offers the option to save the transaction on hold to complete it later |
 | Scenario Name | Simultaneous users during peak hours |
 | --- | --- |
 | Quality attributes | Scalability, availability, performance |
-| App status and context | Final exam dates are coming and many students are looking for notes, guides and materials in the app at the same time.
-The number of simultaneous active users multiples |
+| App status and context | Final exam dates are coming and many students are looking for notes, guides and materials in the app at the same time. The number of simultaneous active users multiples |
 | Changes in the context | The load on the servers and database increases exponentially during a specific time slot |
 | System reaction | Queues or caching mechanisms are implemented to avoid service outages. The application continues to respond in a reasonable time, even if the load is high |
 
@@ -243,10 +241,8 @@ The number of simultaneous active users multiples |
 | Scenario Name | Cloud Storage Constraints |
 | --- | --- |
 | Quality attributes | Scalability, availability, performance  |
-| App status and context | The app stores images and listing data in a cloud-based service.
-End-of-semester surge leads to a significant increase in uploaded photos (notes, books, etc.) |
-| Changes in the context | The allocated cloud storage reaches its limit due to the high volume of images and data.
-New uploads begin to fail or slow down significantly |
+| App status and context | The app stores images and listing data in a cloud-based service. End-of-semester surge leads to a significant increase in uploaded photos (notes, books, etc.) |
+| Changes in the context | The allocated cloud storage reaches its limit due to the high volume of images and data. New uploads begin to fail or slow down significantly |
 | System reaction | The system notifies the app that storage capacity is nearly full. Administrators receive an alert to increase the cloud storage quota or optimize existing data |
 
 ### QS 11
@@ -255,10 +251,8 @@ New uploads begin to fail or slow down significantly |
 | --- | --- |
 | Quality attributes | Data integrity, consistency, resilience |
 | App status and context | A student is logged into the marketplace on both an iPad and a smartphone. They edit or create listings simultaneously on each device |
-| Changes in the context | The user updates a product price on the iPad while, at the same time, changing the product description on the smartphone.
-Conflicting information is sent to the server from different sessions |
-| System reaction | The system detects the conflict and prompts the user to resolve the discrepancies.
-The user is notified about the conflict and both sessions are closed |
+| Changes in the context | The user updates a product price on the iPad while, at the same time, changing the product description on the smartphone. Conflicting information is sent to the server from different sessions |
+| System reaction | The system detects the conflict and prompts the user to resolve the discrepancies. The user is notified about the conflict and both sessions are closed |
 
 ### QS 12
 
