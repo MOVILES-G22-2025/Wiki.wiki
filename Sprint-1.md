@@ -160,10 +160,109 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 | Scenario Name | Connection loss during purchase |
 | --- | --- |
 | Quality attributes | Eventual connectivity, resilience, availability |
-| App status and context | A student is finalizing the purchase of a used book within the app. The device has a stable Internet connection at that moment |
+| App status and context | A student is finalizing the purchase of a product within the app. The device has a stable Internet connection at that moment |
 | Changes in the context | Before completing the payment, the student moves to an area with poor network coverage and loses the connection |
-| System reaction | The application detects the network interruption and puts the transaction on hold. Displays a message to the user indicating that the purchase has not been completed. |
+| System reaction | The application detects the network interruption and puts the transaction on hold. Displays a message to the user indicating that the purchase has not been completed |
 
+### QS 2
+
+| Scenario Name | Lack of memory on the device |
+| --- | --- |
+| Quality attributes | Performance, resource management, resilience |
+| App status and context | The user is uploading several high-resolution photos to post a product and their phone's memory is almost full |
+| Changes in the context | While the app processes and compresses the images, the operating system issues low memory alerts |
+| System reaction | The application saves the post as a draft and the user is notified that it needs to free up space before retrying |
+
+### QS 3
+
+| Scenario Name | Server overload in high season |
+| --- | --- |
+| Quality attributes | Scalability, availability, performance |
+| App status and context | The end of the semester is approaching and many students are buying and selling books and notes. The server experiences a spike in requests |
+| Changes in the context | Traffic volume doubles or triples compared to normal usage |
+| System reaction | Real-time updates are temporarily limited, as well
+A “high demand” message and an estimated response time are displayed if the system is at its limit |
+
+### QS 4
+
+| Scenario Name | Low battery during a transaction |
+| --- | --- |
+| Quality attributes | Availability, resilience, usability |
+| App status and context | The user is in the middle of a purchase and must complete the process. The phone shows 5% battery remaining |
+| Changes in the context | The user receives a notification that the battery is about to run out right when they are in the shopping cart |
+| System reaction | If the battery runs out before finishing the process, the app saves the status of the transaction to continue automatically when the device turns on and regains connection |
+
+### QS 5
+
+| Scenario Name | Network slowness when uploading multiple images |
+| --- | --- |
+| Quality attributes | Performance, eventual connectivity |
+| App status and context | A student wants to publish a product with several photos. The data network is saturated or very slow |
+| Changes in the context | The upload speed drops drastically and the process of uploading images becomes very slow |
+| System reaction | If the upload fails, the app automatically retries and notifies the user if the task cannot be completed |
+
+### QS 6
+
+| Scenario Name | |
+| --- | --- |
+| Quality attributes |  |
+| App status and context | |
+| Changes in the context | |
+| System reaction |  |
+
+### QS 7
+
+| Scenario Name | |
+| --- | --- |
+| Quality attributes |  |
+| App status and context | |
+| Changes in the context | |
+| System reaction |  |
+
+### QS 8
+
+| Scenario Name | |
+| --- | --- |
+| Quality attributes |  |
+| App status and context | |
+| Changes in the context | |
+| System reaction |  |
+
+### QS 9
+
+| Scenario Name | |
+| --- | --- |
+| Quality attributes |  |
+| App status and context | |
+| Changes in the context | |
+| System reaction |  |
+
+### QS 10
+
+| Scenario Name | |
+| --- | --- |
+| Quality attributes |  |
+| App status and context | |
+| Changes in the context | |
+| System reaction |  |
+
+### QS 11
+
+| Scenario Name | |
+| --- | --- |
+| Quality attributes |  |
+| App status and context | |
+| Changes in the context | |
+| System reaction |  |
+
+### QS 12
+
+| Scenario Name | |
+| --- | --- |
+| Quality attributes |  |
+| App status and context | |
+| Changes in the context | |
+| System reaction |  |
 
 # Ethics Video
 
