@@ -149,6 +149,10 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 10. As a student looking for study materials, I want to search by course code, so that I can easily find what I need. I need a lab manual for my biology class. Instead of scrolling through all academic materials, I type "MBIO1100" into the search bar. SeneMarket filters the results and shows me listings tagged for the course. I quickly find what I need and contact the seller to arrange pickup.
 
+11. As a student looking for a used laptop, I want to receive notifications when a new listing matches my search, so that I don't miss a good deal. I've been searching for a second-hand MacBook on SeneMarket, but haven't found one in my price range. I enable notifications for "MacBook" in the electronics category. A few days later, I get a notifications: "New MackBook listed for COP 1'900.000". I immediately check the listing, message the sellet, and arrange a meeting to buy it before someone else does.
+
+12. As a student on a budget, I want to save interesting listings, so that I can decide later whether to buy them. While browsing SeneMarket, I see a high-quality backpack listed for COP 100.000. I don't have the money right now, so I tap "Save for Later". A few days later, I checl my saved items, see the backpack is still available, and buy it before someone else does.
+
 # Quality Scenarios
 
 
