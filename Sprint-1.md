@@ -93,33 +93,33 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 | What are the most used filters? |Highlights valuable filtering criteria and suggests areas for filter improvement or expansion| Helps optimize filtering options to enhance user search efficiency. |
-| 2  | What are the most used features of the Marketplace? | Focuses development and design resources on what matters most to users | Prioritizes feature development based on user engagement and needs. |
-| 3  | What are the most common reasons for product returns or refunds? | Reveal areas for improvement in product descriptions, seller policies, or the return process itself| Improves product descriptions and policies to reduce dissatisfaction. |
+| 1 |  |  |  |
+| 2  |  |  |  |
+| 3  |  |  |  |
 
 
 ### Type 3 
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 |How often sellers use the "piggy bank" feature? |Evaluate how important it is for sellers their earnings| Determines whether to enhance, maintain, or remove the feature based on seller engagement. |
-| 2 | What are the most searched categories? |Evaluate which categories to prioritize, potentially creating new browsing experiences or specialized marketplaces| Guides new category creation and browsing improvements based on demand. |
-| 3 | How many products are posted per week? | Understanding posting volume helps plan for scaling and feature development for sellers| Assesses marketplace growth and informs scalability strategies. |
-| 4 | What are the most common payment methods used by the users? | Ensure the marketplace supports preferred payment options| Ensures marketplace supports preferred payment methods to maximize transactions. |
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 3 |  |  |  |
+| 4 |  |  |  |
 
 ### Type 4 
 
 | No. |  Question | Purpose | Type justification
 | - | - | - | - |
-| 1 | How many sellers achieve their goals? | Measures marketplace effectiveness for sellers and informs strategies to improve seller success| Measures seller success and identifies areas for business growth. |
-| 2 | How many buyers ended up buying the product they were interested in? | Tracks conversion rates and identifies friction points in the buyer journey| Tracks conversion rates to reduce drop-offs in the purchasing journey. |
+| 1 |  |  |  |
+| 2 |  |  |  |
 
 ### Type 5 
 
 | No. |  Question | Purpose | Type justification |
 | - | - | - | - |
-| 1 | What is the average app crash rate during peak usage hours?  | This questions helps to understand how stable the app is when there is a higher number of active users. | It helps assess the app's stability during high-traffic periods. By monitoring crash rates, the development team can identify performance bottlenecks and improve reliability without requiring external data. |
-| 2 | How long does it take to load the list of available items after opening the app, and does this time vary significantly by device?  | This question relates to the app’s performance and how it may vary depending on the device, a crucial aspect for ensuring a smooth user experience. | It focuses on the app’s performance across different devices. Measuring load times ensures a smooth user experience and helps developers optimize resource usage, all based on internal data. |
+| 1 |  |  |  |
+| 2 |   |  |  |
 
 # VD Map
 
