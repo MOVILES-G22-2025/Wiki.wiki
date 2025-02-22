@@ -111,8 +111,8 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 | No. |  Question | Purpose | Type justification
 | - | - | - | - |
-| 1 |  |  |  |
-| 2 |  |  |  |
+| 1 | What product categories have the highest search-to-purchase drop-off rates? | Identify gaps between user interest and actual purchases to determine valuable insights for external retailers or manufacturers. | The marketplace can sell insights to brands or suppliers, helping them adjust pricing, marketing, or inventory. |
+| 2 | Which times of the semester see the highest demand for second-hand academic materials? | Understand seasonal buying trends to help publishers, bookstores, or educational institutions optimize their sales strategies. | This data could be sold to publishers or educational institutions to inform better product launches, promotions, or book buyback programs. |
 
 ### Type 5 
 
