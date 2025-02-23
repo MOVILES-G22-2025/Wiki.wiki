@@ -123,8 +123,8 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 # VD Map
 
-![VD-map SeneMarket-Página-2](https://github.com/user-attachments/assets/7b9598f8-9ff7-45f5-941b-7ce88980978f)
 
+![VD-map SeneMarket-Página-2](https://github.com/user-attachments/assets/697e7ae1-37b9-4702-a218-8a1a9b1d8adb)
 
 * [VD- map link](https://app.diagrams.net/#G1F1aXe5NV9N9RSVK1OsUmZJn4VfZQgsbn#%7B%22pageId%22%3A%22YulO_ZCZHP6xlhEtnZR9%22%7D)
 
