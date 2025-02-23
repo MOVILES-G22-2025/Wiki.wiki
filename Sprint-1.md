@@ -266,3 +266,4 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 # Ethics Video
 
+[Ethics Video S1 G22 ](https://www.youtube.com/watch?v=FfwA95DWitg)
