@@ -19,4 +19,7 @@ Welcome to the Wiki of our group!
 * [Micro Sprint 3](https://github.com/MOVILES-G22-2025/Wiki/wiki/MS3)
 * [Micro Sprint 4](https://github.com/MOVILES-G22-2025/Wiki/wiki/MS4)
 * [Sprint 1](https://github.com/MOVILES-G22-2025/Wiki/wiki/Sprint-1)
+
+## Sprint 2
+
 * [Micro Sprint 6](https://github.com/MOVILES-G22-2025/Wiki/wiki/MS6)
