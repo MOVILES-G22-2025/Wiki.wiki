@@ -23,3 +23,4 @@ Welcome to the Wiki of our group!
 ## Sprint 2
 
 * [Micro Sprint 6](https://github.com/MOVILES-G22-2025/Wiki/wiki/MS6)
+* [Micro Sprint 7](https://github.com/MOVILES-G22-2025/Wiki/wiki/MS7)
