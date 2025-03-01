@@ -58,8 +58,12 @@ https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?page-id=61796%3A17
 ### 5. Navigational patterns
 
 ![image](https://github.com/user-attachments/assets/69d2924f-23b1-4c07-8186-6a5a40f080d7)
+![image](https://github.com/user-attachments/assets/19e86452-bdd9-4c9f-adeb-fbdbb87fffd3)
 
-The navegation for SeneMarket is designed with simplicity and user experience in mind. By placing key actions at the bottom of the app screen, the navegation remains easily accessible, specially for one-handed use, which is critical for mobile users.
+
+The navegation for SeneMarket uses a flat design as main pattern, however, sub patterns can be identificated like Hierarchical for profile settings and content-driven for favorites section.
+
+The navigation is designed with simplicity and user experience in mind. By placing key actions at the bottom of the app screen, the navegation remains easily accessible, specially for one-handed use, which is critical for mobile users.
 
 **1. Home Button**
 
