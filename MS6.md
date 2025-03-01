@@ -11,7 +11,7 @@ The app enhances user trust and convenience by requiring a verified university e
 
 We chose this color palette to create a cohesive and dynamic look that resonates with both the university’s identity and the marketplace functionality. The bold yellows reference Uniandes’ iconic color, making the app instantly recognizable and aligned with the institution’s brand. Meanwhile, the darker tones (black, brown, and grays) provide a strong neutral foundation that highlights the brighter accents, ensuring important elements—like product listings and calls to action—stand out. This balance of vibrant and neutral shades not only reinforces brand consistency but also delivers clarity, readability, and visual hierarchy, which are crucial for an engaging user experience in a student-focused marketplace.
 ### 2. Fonts
-## Cabin
+#### Cabin
 <img width="567" alt="image" src="https://github.com/user-attachments/assets/a68a4756-5c8f-406d-b8f2-23d413ac6b07" />
 
 We chose the Cabin typeface for its modern yet approachable design, which aligns well with our student-centered marketplace. Its clean, balanced letterforms ensure clear readability on mobile interfaces, supporting a seamless user experience. Moreover, Cabin’s friendly aesthetic complements our brand’s vibrant color palette and reinforces a sense of openness and reliability. As an open-source font, Cabin is also cost-effective and easy to implement, ensuring consistent typography across different platforms.
@@ -26,9 +26,9 @@ We chose these icons because they are part of a trusted design system. Many othe
 
 Using these icons also saves time. They are ready-made and do not need extra design work. This lets us focus on other parts of our app. In the end, our icons make the app easy to use, attractive, and modern. Which is SeneMarket.
 ### 4. UI prototype
-## Test:
+#### Test:
 https://drive.google.com/file/d/1hbwOO-dmYXLho9_29VSzpFL_8f7jDSB0/view?usp=sharing
 
-## Figma:
+#### Figma:
 https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?page-id=61796%3A1786&node-id=61891-3252&viewport=57%2C468%2C0.51&t=B1Z7e2rMynYhdNS7-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=61891%3A3252
 ### 5. Navigational patterns
