@@ -2,14 +2,14 @@
 
 SeneMarket provides a secure, intelligent, and student-focused marketplace designed to facilitate the exchange of academic materials and student-sold products within the university community. By leveraging context-aware smart features, the platform adapts to the academic calendar, prioritizing essential materials during exam periods while also optimizing product visibility based on daily campus routines. This ensures that students can quickly and affordably access what they need, whether it’s textbooks, lab supplies, or snacks between classes.  
 
-The app enhances user trust and convenience by requiring a verified university email for registration, offering AI-driven recommendations, and automatically updating product availability. By promoting a circular economy, SeneMarket reduces waste and supports student entrepreneurs, allowing them to gain visibility and grow their businesses within a structured, university-exclusive platform. Additionally, its flexible revenue model, which includes premium listing options, in-app ads, and voluntary donations, ensures financial sustainability while keeping the marketplace accessible to all. SeneMarket is not just a marketplace—it’s a smart, sustainable, and cost-effective solution tailored to the real-time needs of the university community.
+The app enhances user trust and convenience by requiring a verified university email for registration, offering AI-driven recommendations, and automatically updating product availability. By promoting a circular economy, SeneMarket reduces waste and supports student entrepreneurs, allowing them to gain visibility and grow their businesses within a structured, university-exclusive platform. Additionally, its flexible revenue model, which includes premium listing options, in-app ads, and voluntary donations, ensures financial sustainability while keeping the marketplace accessible to all. SeneMarket is not just a marketplace; it’s a smart, sustainable, and cost-effective solution tailored to the real-time needs of the university community.
 
 # UI/UX design 
 ### 1. Colour palette and its rationale
 <img width="598" alt="image" src="https://github.com/user-attachments/assets/8406b5ad-7f78-4afb-9f85-4b5259d91930" />
 
 
-We chose this color palette to create a cohesive and dynamic look that resonates with both the university’s identity and the marketplace functionality. The bold yellows reference Uniandes’ iconic color, making the app instantly recognizable and aligned with the institution’s brand. Meanwhile, the darker tones (black, brown, and grays) provide a strong neutral foundation that highlights the brighter accents, ensuring important elements—like product listings and calls to action—stand out. This balance of vibrant and neutral shades not only reinforces brand consistency but also delivers clarity, readability, and visual hierarchy, which are crucial for an engaging user experience in a student-focused marketplace.
+We chose this color palette to create a cohesive and dynamic look that resonates with both the university’s identity and the marketplace functionality. The bold yellows reference Uniandes’ iconic color, making the app instantly recognizable and aligned with the institution’s brand. Meanwhile, the darker tones (black, brown, and grays) provide a strong neutral foundation that highlights the brighter accents, ensuring important elements like product listings and calls to action stand out. This balance of vibrant and neutral shades not only reinforces brand consistency but also delivers clarity, readability, and visual hierarchy, which are crucial for an engaging user experience in a student-focused marketplace.
 ### 2. Fonts
 #### Cabin
 <img width="567" alt="image" src="https://github.com/user-attachments/assets/a68a4756-5c8f-406d-b8f2-23d413ac6b07" />
@@ -34,7 +34,7 @@ Using these icons also saves time. They are ready-made and do not need extra des
 The SeneMarket logo merges the essence of the marketplace concept with the identity of the university. The design features:
 
 **1. Purse Icon (Marketplace Symbol)**
-The purse represents the core functionality of SeneMarket — a platform for buying and selling products within the university community. Its yellow color aligns with the university’s official palette, reinforcing a strong visual connection to the institution and evoking warmth, optimism, and economic activity.
+The purse represents the core functionality of SeneMarket a platform for buying and selling products within the university community. Its yellow color aligns with the university’s official palette, reinforcing a strong visual connection to the institution and evoking warmth, optimism, and economic activity.
 
 **2. Goat Horns (University Symbol)**
 The horns are a nod to the university's mascot, symbolizing the community and belongingness among students. This subtle but powerful element ties the app directly to the university’s identity, making the platform feel familiar and exclusive to its users.
@@ -71,11 +71,11 @@ The chats button provides users with direct access to conversations between buye
 
 **3. Sell Button**
 
-The sell button is strategically placed at the center of the navigation bar to emphasize the app's main functionality — allowing users to list items for sale. This central position draws attention and encourages user engagement. The button feature a distinct design (such as a larger size and different color) to further highlight its significance and promote quick access to the selling flow.
+The sell button is strategically placed at the center of the navigation bar to emphasize the app's main functionality allowing users to list items for sale. This central position draws attention and encourages user engagement. The button feature a distinct design (such as a larger size and different color) to further highlight its significance and promote quick access to the selling flow.
 
 **4. Favorites Button**
 
-The favorites button allows users to access a personalized list of products they have marked as interesting. This feature supports decision-making by enabling users to compare products and return to items they are considering. Placing this button in the fourth position aligns with its role as a secondary action, providing quick access without cluttering the primary navigation flow.
+The favorites button allows users to access a personalized list of products they have marked as interesting. This feature supports decision making by enabling users to compare products and return to items they are considering. Placing this button in the fourth position aligns with its role as a secondary action, providing quick access without cluttering the primary navigation flow.
 
 **5. Profile Button**
 
