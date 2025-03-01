@@ -14,7 +14,7 @@ We chose this color palette to create a cohesive and dynamic look that resonates
 ## Cabin
 <img width="567" alt="image" src="https://github.com/user-attachments/assets/a68a4756-5c8f-406d-b8f2-23d413ac6b07" />
 
-We chose the Cabin typeface for its modern yet approachable design, which aligns well with our student-centered marketplace. Its clean, balanced letterforms ensure clear readability on both mobile and desktop interfaces, supporting a seamless user experience. Moreover, Cabin’s friendly aesthetic complements our brand’s vibrant color palette and reinforces a sense of openness and reliability. As an open-source font, Cabin is also cost-effective and easy to implement, ensuring consistent typography across different platforms.
+We chose the Cabin typeface for its modern yet approachable design, which aligns well with our student-centered marketplace. Its clean, balanced letterforms ensure clear readability on mobile interfaces, supporting a seamless user experience. Moreover, Cabin’s friendly aesthetic complements our brand’s vibrant color palette and reinforces a sense of openness and reliability. As an open-source font, Cabin is also cost-effective and easy to implement, ensuring consistent typography across different platforms.
 ### 3. Icons and images
 <img width="451" alt="image" src="https://github.com/user-attachments/assets/99fe9781-3835-4b3b-bc95-a9b250243abc" />
 
@@ -24,7 +24,7 @@ Our icons are easy to see and understand. They have a clean look that fits well 
 
 We chose these icons because they are part of a trusted design system. Many other apps use Material 3 Symbols because they work well on different screens. This means that our app looks good on phones, tablets, and computers.
 
-Using these icons also saves time. They are ready-made and do not need extra design work. This lets us focus on other parts of our app. In the end, our icons make the app easy to use, attractive, and modern for SeneMarket.
+Using these icons also saves time. They are ready-made and do not need extra design work. This lets us focus on other parts of our app. In the end, our icons make the app easy to use, attractive, and modern. Which is SeneMarket.
 ### 4. UI prototype
 ## Test:
 https://drive.google.com/file/d/1hbwOO-dmYXLho9_29VSzpFL_8f7jDSB0/view?usp=sharing
