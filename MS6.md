@@ -25,9 +25,14 @@ Our icons are easy to see and understand. They have a clean look that fits well 
 We chose these icons because they are part of a trusted design system. Many other apps use Material 3 Symbols because they work well on different screens. This means that our app looks good on phones, tablets, and computers.
 
 Using these icons also saves time. They are ready-made and do not need extra design work. This lets us focus on other parts of our app. In the end, our icons make the app easy to use, attractive, and modern. Which is SeneMarket.
+
 ### 4. UI prototype
+
 #### Test
+
 https://drive.google.com/file/d/1hbwOO-dmYXLho9_29VSzpFL_8f7jDSB0/view?usp=sharing
+
+https://github.com/user-attachments/assets/8d379e0b-8e3c-45c6-bedb-5f5b658ca80f
 
 #### Figma
 https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?page-id=61796%3A1786&node-id=61891-3252&viewport=57%2C468%2C0.51&t=B1Z7e2rMynYhdNS7-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=61891%3A3252
