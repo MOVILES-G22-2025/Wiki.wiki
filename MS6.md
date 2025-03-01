@@ -31,4 +31,31 @@ https://drive.google.com/file/d/1hbwOO-dmYXLho9_29VSzpFL_8f7jDSB0/view?usp=shari
 
 #### Figma
 https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?page-id=61796%3A1786&node-id=61891-3252&viewport=57%2C468%2C0.51&t=B1Z7e2rMynYhdNS7-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=61891%3A3252
+
 ### 5. Navigational patterns
+
+![image](https://github.com/user-attachments/assets/69d2924f-23b1-4c07-8186-6a5a40f080d7)
+
+The navegation for SeneMarket is designed with simplicity and user experience in mind. By placing key actions at the bottom of the app screen, the navegation remains easily accessible, specially for one-handed use, which is critical for mobile users.
+
+**1. Home Button**
+
+The home button takes users to the main dashboard, where they can quickly view available item offers and some ads. Having the home button consistently available ensures users can easily return to the central hub, reinforcing a sense of control and ease. This button is placed on the left side, following natural reading patterns and prioritizing the most frequent user action: browsing products.
+
+**2. Chats Button**
+
+The chats button provides users with direct access to conversations between buyers and sellers. Since communication is a core part of the marketplace experience, having this button readily accessible ensures that users can quickly respond to messages, negotiate prices, and finalize transactions. The second position on the navigation bar highlights its importance without overshadowing the primary action of browsing and selling.
+
+**3. Sell Button**
+
+The sell button is strategically placed at the center of the navigation bar to emphasize the app's main functionality — allowing users to list items for sale. This central position draws attention and encourages user engagement. The button feature a distinct design (such as a larger size and different color) to further highlight its significance and promote quick access to the selling flow.
+
+**4. Favorites Button**
+
+The favorites button allows users to access a personalized list of products they have marked as interesting. This feature supports decision-making by enabling users to compare products and return to items they are considering. Placing this button in the fourth position aligns with its role as a secondary action, providing quick access without cluttering the primary navigation flow.
+
+**5. Profile Button**
+
+The profile button allows users to manage their personal information, preferences, notifications, and payment methods. Placing this in the bottom navigation provides consistent access to personalized features without adding unnecessary complexity to the interface. By making the profile easily accessible, the app supports customization and user-centric experiences, encouraging long-term engagement by allowing users to modify settings to better suit their needs.
+
+This bottom navigation pattern ensures a logical, streamlined flow through the app. It balances accessibility, familiarity, and efficiency, enhancing the overall usability and engagement of the app. The combination of clear visual hierarchy, ergonomic placement, and consistent access to key features contributes to an intuitive and satisfying user experience.
