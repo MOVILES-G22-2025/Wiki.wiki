@@ -55,6 +55,14 @@ https://github.com/user-attachments/assets/8d379e0b-8e3c-45c6-bedb-5f5b658ca80f
 #### Figma
 https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?page-id=61796%3A1786&node-id=61891-3252&viewport=57%2C468%2C0.51&t=B1Z7e2rMynYhdNS7-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=61891%3A3252
 
+![image](https://github.com/user-attachments/assets/f8cad7d0-74ed-4c82-b40a-8f7c16c38733)
+![image](https://github.com/user-attachments/assets/e4b01d1f-c95c-4ee2-8046-bbb93feb04ec)
+![image](https://github.com/user-attachments/assets/1dc7336f-590a-4bd0-90fb-05f30d77cf34)
+![image](https://github.com/user-attachments/assets/f9c71c7d-6859-4b2f-8c30-8fdfd68a148b)
+![image](https://github.com/user-attachments/assets/1e1fab3b-09a6-4a25-831b-d6c116103555)
+![image](https://github.com/user-attachments/assets/0cb308cc-fd3e-404e-96e7-1f1c2a8ceb65)
+
+
 ### 5. Navigational patterns
 
 ![image](https://github.com/user-attachments/assets/69d2924f-23b1-4c07-8186-6a5a40f080d7)
