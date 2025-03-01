@@ -15,7 +15,9 @@ We chose this color palette to create a cohesive and dynamic look that resonates
 <img width="567" alt="image" src="https://github.com/user-attachments/assets/a68a4756-5c8f-406d-b8f2-23d413ac6b07" />
 
 We chose the Cabin typeface for its modern yet approachable design, which aligns well with our student-centered marketplace. Its clean, balanced letterforms ensure clear readability on mobile interfaces, supporting a seamless user experience. Moreover, Cabin’s friendly aesthetic complements our brand’s vibrant color palette and reinforces a sense of openness and reliability. As an open-source font, Cabin is also cost-effective and easy to implement, ensuring consistent typography across different platforms.
+
 ### 3. Icons and images
+
 <img width="451" alt="image" src="https://github.com/user-attachments/assets/99fe9781-3835-4b3b-bc95-a9b250243abc" />
 
 We use icons from the Material 3 Symbols library. These icons are simple and clear. They show things like "Home", "Chats", "Sell", "Favorites", and "Profile". Each icon helps the user understand what each button does.
@@ -25,6 +27,22 @@ Our icons are easy to see and understand. They have a clean look that fits well 
 We chose these icons because they are part of a trusted design system. Many other apps use Material 3 Symbols because they work well on different screens. This means that our app looks good on phones, tablets, and computers.
 
 Using these icons also saves time. They are ready-made and do not need extra design work. This lets us focus on other parts of our app. In the end, our icons make the app easy to use, attractive, and modern. Which is SeneMarket.
+
+#### Logo 
+![image](https://github.com/user-attachments/assets/650e56da-070d-44c9-8b33-3ae822aa4378)
+
+The SeneMarket logo merges the essence of the marketplace concept with the identity of the university. The design features:
+
+**1. Purse Icon (Marketplace Symbol)**
+The purse represents the core functionality of SeneMarket — a platform for buying and selling products within the university community. Its yellow color aligns with the university’s official palette, reinforcing a strong visual connection to the institution and evoking warmth, optimism, and economic activity.
+
+**2. Goat Horns (University Symbol)**
+The horns are a nod to the university's mascot, symbolizing the community and belongingness among students. This subtle but powerful element ties the app directly to the university’s identity, making the platform feel familiar and exclusive to its users.
+
+**3. Modern, Minimalist Style**
+The combination of the two elements in a simple and clean design enhances recognition and adaptability across different platforms, whether in-app icons, promotional materials, or digital communications.
+
+The logo reflects SeneMarket’s commitment to creating a user-centric platform that empowers students to engage in a secure, sustainable, and community-driven marketplace.
 
 ### 4. UI prototype
 
