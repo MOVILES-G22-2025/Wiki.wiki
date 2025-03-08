@@ -89,6 +89,7 @@ https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?node-id=62238-3366
 <img src="https://github.com/user-attachments/assets/dd3ce42c-9648-4289-98c6-e189a096f481" width="300">
 <img src="https://github.com/user-attachments/assets/6acd422a-9e9e-4e85-b8d8-098254898b1b" width="300">
 <img src="https://github.com/user-attachments/assets/dee946b3-7b54-4987-b8fe-2762ff578c52" width="300">
+<img src="https://github.com/user-attachments/assets/973bd307-0fcc-49b9-9ce6-906d28df4926" width="300">
 
 
 
