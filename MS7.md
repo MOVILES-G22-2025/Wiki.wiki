@@ -79,7 +79,6 @@ The logo reflects SeneMarket’s commitment to creating a user-centric platform 
 https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?node-id=62238-3366&p=f&t=ggBFBxxti96Pu4j7-1&scaling=min-zoom&content-scaling=fixed&page-id=62238%3A3099&starting-point-node-id=62238%3A3366
 
 <img src="https://github.com/user-attachments/assets/239c3ffb-e9a2-4d84-af77-2f981c8b1c63" width="300">
-<img src="https://github.com/user-attachments/assets/d62c9fd4-2d66-490a-9930-e2e6fa94866e" width="300">
 <img src="https://github.com/user-attachments/assets/a2b39d66-4d9c-42b8-a940-c9558df5de7f" width="300">
 <img src="https://github.com/user-attachments/assets/f0772b49-9f02-40ab-94c9-57f1b3cf0046" width="300">
 <img src="https://github.com/user-attachments/assets/6f2b7a2b-b273-487b-b600-32d1f9167396" width="300">
