@@ -78,17 +78,19 @@ The logo reflects SeneMarket’s commitment to creating a user-centric platform 
 #### Figma
 https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?node-id=62238-3366&p=f&t=ggBFBxxti96Pu4j7-1&scaling=min-zoom&content-scaling=fixed&page-id=62238%3A3099&starting-point-node-id=62238%3A3366
 
-![image](https://github.com/user-attachments/assets/d62c9fd4-2d66-490a-9930-e2e6fa94866e)
-![image](https://github.com/user-attachments/assets/a2b39d66-4d9c-42b8-a940-c9558df5de7f)
-![image](https://github.com/user-attachments/assets/f0772b49-9f02-40ab-94c9-57f1b3cf0046)
-![image](https://github.com/user-attachments/assets/6f2b7a2b-b273-487b-b600-32d1f9167396)
-![image](https://github.com/user-attachments/assets/2efe906c-b234-45d6-ba15-5b4735e32bf3)
-![image](https://github.com/user-attachments/assets/15637abc-656f-43be-b810-e27c7115a800)
-![image](https://github.com/user-attachments/assets/99d509af-1e78-4e15-9131-bee206fe97d7)
-![image](https://github.com/user-attachments/assets/ab705971-81a9-47a6-954e-f4acbad3dc18)
-![image](https://github.com/user-attachments/assets/dd3ce42c-9648-4289-98c6-e189a096f481)
-![image](https://github.com/user-attachments/assets/6acd422a-9e9e-4e85-b8d8-098254898b1b)
-![image](https://github.com/user-attachments/assets/dee946b3-7b54-4987-b8fe-2762ff578c52)
+<img src="https://github.com/user-attachments/assets/239c3ffb-e9a2-4d84-af77-2f981c8b1c63" width="300">
+<img src="https://github.com/user-attachments/assets/d62c9fd4-2d66-490a-9930-e2e6fa94866e" width="300">
+<img src="https://github.com/user-attachments/assets/a2b39d66-4d9c-42b8-a940-c9558df5de7f" width="300">
+<img src="https://github.com/user-attachments/assets/f0772b49-9f02-40ab-94c9-57f1b3cf0046" width="300">
+<img src="https://github.com/user-attachments/assets/6f2b7a2b-b273-487b-b600-32d1f9167396" width="300">
+<img src="https://github.com/user-attachments/assets/2efe906c-b234-45d6-ba15-5b4735e32bf3" width="300">
+<img src="https://github.com/user-attachments/assets/15637abc-656f-43be-b810-e27c7115a800" width="300">
+<img src="https://github.com/user-attachments/assets/99d509af-1e78-4e15-9131-bee206fe97d7" width="300">
+<img src="https://github.com/user-attachments/assets/ab705971-81a9-47a6-954e-f4acbad3dc18" width="300">
+<img src="https://github.com/user-attachments/assets/dd3ce42c-9648-4289-98c6-e189a096f481" width="300">
+<img src="https://github.com/user-attachments/assets/6acd422a-9e9e-4e85-b8d8-098254898b1b" width="300">
+<img src="https://github.com/user-attachments/assets/dee946b3-7b54-4987-b8fe-2762ff578c52" width="300">
+
 
 
 
