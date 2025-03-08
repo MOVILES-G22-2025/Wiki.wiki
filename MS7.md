@@ -55,6 +55,7 @@ Using these icons also saves time. They are ready-made and do not need extra des
 ### Images and illustrations
 
 **Logo**
+
 ![image](https://github.com/user-attachments/assets/650e56da-070d-44c9-8b33-3ae822aa4378)
 
 The SeneMarket logo merges the essence of the marketplace concept with the identity of the university. The design features:
