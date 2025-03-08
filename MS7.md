@@ -41,8 +41,8 @@ We chose this color palette to create a cohesive and dynamic look that resonates
 We chose the Cabin typeface for its modern yet approachable design, which aligns well with our student-centered marketplace. Its clean, balanced letterforms ensure clear readability on mobile interfaces, supporting a seamless user experience. Moreover, Cabin’s friendly aesthetic complements our brand’s vibrant color palette and reinforces a sense of openness and reliability. As an open-source font, Cabin is also cost-effective and easy to implement, ensuring consistent typography across different platforms.
 
 ### Icons
+<img width="687" alt="image" src="https://github.com/user-attachments/assets/cfe5ae2e-094e-451a-815b-5b252fee1774" />
 
-<img width="451" alt="image" src="https://github.com/user-attachments/assets/99fe9781-3835-4b3b-bc95-a9b250243abc" />
 
 We use icons from the Material 3 Symbols library. These icons are simple and clear. They show things like "Home", "Chats", "Sell", "Favorites", and "Profile". Each icon helps the user understand what each button does.
 
@@ -74,7 +74,9 @@ The logo reflects SeneMarket’s commitment to creating a user-centric platform 
 ### UI prototype
 
 #### Test
+https://github.com/user-attachments/assets/dd1b887c-2b56-4529-8aed-1ed27ac4563e
 
+The video quality isn’t the best due to GitHub restrictions, but its main purpose is to showcase SeneMarket's navigation.
 #### Figma
 https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?node-id=62238-3366&p=f&t=ggBFBxxti96Pu4j7-1&scaling=min-zoom&content-scaling=fixed&page-id=62238%3A3099&starting-point-node-id=62238%3A3366
 
@@ -95,10 +97,11 @@ https://www.figma.com/proto/6U9A8tzMQG7j9ntibaD9Ky/SeneMarket?node-id=62238-3366
 
 
 
+
+
 ### Navigational patterns
 
-![image](https://github.com/user-attachments/assets/69d2924f-23b1-4c07-8186-6a5a40f080d7)
-![image](https://github.com/user-attachments/assets/19e86452-bdd9-4c9f-adeb-fbdbb87fffd3)
+![image](https://github.com/user-attachments/assets/0657d30e-764d-4d1c-9c95-e3f06af31f06)![image](https://github.com/user-attachments/assets/19e86452-bdd9-4c9f-adeb-fbdbb87fffd3)
 
 
 The navegation for SeneMarket uses a flat design as main pattern, however, sub patterns can be identificated like Hierarchical for profile settings and content-driven for favorites section.
