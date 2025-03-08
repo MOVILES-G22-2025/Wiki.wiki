@@ -25,8 +25,20 @@ SeneMarket provides a secure, intelligent, and student-focused marketplace desig
 The app enhances user trust and convenience by requiring a verified university email for registration, offering AI-driven recommendations, and automatically updating product availability. By promoting a circular economy, SeneMarket reduces waste and supports student entrepreneurs, allowing them to gain visibility and grow their businesses within a structured, university-exclusive platform. Additionally, its flexible revenue model, which includes premium listing options, in-app ads, and voluntary donations, ensures financial sustainability while keeping the marketplace accessible to all. SeneMarket is not just a marketplace; it’s a smart, sustainable, and cost-effective solution tailored to the real-time needs of the university community.
 
 # Important aspects of UI/UX
+
 ### Colour  palette  and  its  rationale
+
+<img width="598" alt="image" src="https://github.com/user-attachments/assets/8406b5ad-7f78-4afb-9f85-4b5259d91930" />
+
+We chose this color palette to create a cohesive and dynamic look that resonates with both the university’s identity and the marketplace functionality. The bold yellows reference Uniandes’ iconic color, making the app instantly recognizable and aligned with the institution’s brand. Meanwhile, the darker tones (black, brown, and grays) provide a strong neutral foundation that highlights the brighter accents, ensuring important elements like product listings and calls to action stand out. This balance of vibrant and neutral shades not only reinforces brand consistency but also delivers clarity, readability, and visual hierarchy, which are crucial for an engaging user experience in a student-focused marketplace.
+
 ### Fonts
+
+**Cabin**
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/a68a4756-5c8f-406d-b8f2-23d413ac6b07" />
+
+We chose the Cabin typeface for its modern yet approachable design, which aligns well with our student-centered marketplace. Its clean, balanced letterforms ensure clear readability on mobile interfaces, supporting a seamless user experience. Moreover, Cabin’s friendly aesthetic complements our brand’s vibrant color palette and reinforces a sense of openness and reliability. As an open-source font, Cabin is also cost-effective and easy to implement, ensuring consistent typography across different platforms.
+
 ### Icons
 ### Images  and illustrations
 ### UI prototype
