@@ -14,7 +14,7 @@ SeneMarket provides a secure, intelligent, and student-focused marketplace desig
 
 * **Transaction Confirmation & Inventory Management:** Automatically removes sold items from listings to ensure accurate availability, reducing frustration from outdated offers.
 
-* **Smart In-App Ads:** Utilizes an advanced algorithm that assigns a weight to both organic search results and sponsored products, balancing these factors to determine the final order of listed products. This ensures a fair user experience while optimizing visibility for entrepreneurs who invest in promotion.
+* **Smart In-App Ads:** Combine both organic search results and sponsored products to define the final order of listed products, while the ads are prioritized differently for each user based on their behavior history, ensuring a personalized experience while optimizing visibility for entrepreneurs.
 
 **CAS (Context-Aware System) Features & Their Value Contribution**
 
