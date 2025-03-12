@@ -1,7 +1,12 @@
-Business questions (BQs)
+# Business questions (BQs)
+The business questions resolved for this sprint are:
+| Type |  Question | Explanation | 
+| - | - | - | 
 
-Analytics  pipeline(AP)
+# Analytics  pipeline(AP)
 
-Architectural  design  (AD)
+# Architectural  design  (AD) and Argument
 
-List of implementedfeatures (IF)
+# List of implemented features (IF)
+
+# Ethics Video
