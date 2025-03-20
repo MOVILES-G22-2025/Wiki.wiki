@@ -32,4 +32,8 @@ The features implemented in this sprint were:
 * Efficient product search based on product name and description.
 * Personalized notifications when a user's favorite product drops in price.
 
+**Kotlin Team**
+
+The features implemented in this sprint were:
+
 # Ethics Video
