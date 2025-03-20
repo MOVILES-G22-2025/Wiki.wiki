@@ -9,6 +9,8 @@ Below are the business questions (BQs) implemented in this Sprint along with the
 | 2 | Which filters should be suggested to the user based on their past searches and clicks? | This question enhances the individual user’s experience by providing personalized filter recommendations based on previous interactions. By dynamically suggesting relevant filters, the search process becomes more efficient and user-friendly, improving engagement and satisfaction. | 
 | 3 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | This helps identify which categories drive the most user activity, guiding improvements to navigation, recommendations and potential expansion of the marketplace. By analyzing user interest, the platform can prioritize high-performing categories and introduce new categories aligned with user demand. |
 
+The second business question (How many users create an account and log in per week?) was changed since the one defined in Sprint 1 was not convenient since we were not going to publish the application in the store.
+
 # Analytics  pipeline(AP)
 
 *Describe and deliver a diagram of your design of your analytics stack/pipeline.
