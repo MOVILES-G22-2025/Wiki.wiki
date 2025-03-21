@@ -63,8 +63,7 @@ The solution architecture is described below, along with the justification for t
 * 
 
 # List of implemented features (IF)
-
-**Flutter Team**
+**This are the implemented features for both apps, Flutter and Kotlin:**
 
 The features implemented in this sprint were:
 
@@ -75,8 +74,6 @@ The features implemented in this sprint were:
 * Efficient product search based on product name and description.
 * Personalized notifications when a user's favorite product drops in price.
 
-**Kotlin Team**
-
-The features implemented in this sprint were:
+:
 
 # Ethics Video
