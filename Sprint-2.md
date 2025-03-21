@@ -1,3 +1,5 @@
+After designing our user interface for the Senemarket app, we review the entire Design Thinking phase. Next, we begin work on the product backlog, developing features while applying the concepts of architecture, design, and design patterns discussed in class during this Sprint 2.
+
 # Business questions (BQs)
 
 Below are the business questions (BQs) implemented in this Sprint along with their respective types and rationale.
