@@ -55,10 +55,15 @@ The CSV output is imported into Power BI, where we visualize historical data usi
 # Architectural design (AD)
 
 The solution architecture is described below, along with the justification for the architectural design decisions:
+## Flutter
 
-**Justification of specific patterns implemented in Kotlin**
+* The Singleton design pattern was implemented in the `AuthService` class in the `auth_service.dart` file, which manages all user authentication logic with Firebase. The main objective of this pattern is to ensure that a single instance of the class exists throughout the application's lifecycle. This is especially important for services such as authentication, where maintaining a centralized and consistent user state is essential. The implementation is done using a private constructor (`_internal`) and a private static instance exposed through a `factory constructor`. This ensures that each time AuthService is accessed, the same shared instance is used, avoiding inconsistencies and improving performance. Some of the advantages and reasons why this pattern was chosen are the reduction in memory usage, the centralization of common logic, and better control of the app's global state.
 
-## MVVM whit clean architecture
+* In our application, the repository pattern is implemented in the `ProductSearchRepository` class. This class encapsulates all interactions with the external search service `Algolia`, by initializing the Algolia instance with the proper credentials and handling the search query requests. Using the repository pattern here is crucial because it separates the data access logic from the UI and business logic, making the codebase more modular, testable and maintainable. It allows us to easily swap out or update the underlying search service without affecting other parts of the application, thereby enhancing scalability and reducing potential bugs.
+
+## Kotlin
+
+### MVVM whit clean architecture
 
 Clean Architecture is a widely adopted architectural pattern in software engineering, designed to organize code in a way that separates different concerns into distinct layers. It aims to structure software systems with a strong focus on maintainability, flexibility, and independence from external factors like frameworks or databases.
 
@@ -69,18 +74,11 @@ At the core of Clean Architecture is the concept of organizing code into concent
 The SeneMarket app’s architecture is designed to be scalable, maintainable, and testable, with a clear separation of concerns. The MVVM pattern ensures that the UI logic is separated from business logic, while Clean Architecture guarantees modularity and ease of extension. The chosen technologies, such as Firebase , enable efficient real-time data handling and location services, providing a seamless user experience.
 
 
-
-**Justification of specific patterns implemented in Flutter**
-
-* The Singleton design pattern was implemented in the `AuthService` class in the `auth_service.dart` file, which manages all user authentication logic with Firebase. The main objective of this pattern is to ensure that a single instance of the class exists throughout the application's lifecycle. This is especially important for services such as authentication, where maintaining a centralized and consistent user state is essential. The implementation is done using a private constructor (`_internal`) and a private static instance exposed through a `factory constructor`. This ensures that each time AuthService is accessed, the same shared instance is used, avoiding inconsistencies and improving performance. Some of the advantages and reasons why this pattern was chosen are the reduction in memory usage, the centralization of common logic, and better control of the app's global state.
-
-* In our application, the repository pattern is implemented in the `ProductSearchRepository` class. This class encapsulates all interactions with the external search service `Algolia`, by initializing the Algolia instance with the proper credentials and handling the search query requests. Using the repository pattern here is crucial because it separates the data access logic from the UI and business logic, making the codebase more modular, testable and maintainable. It allows us to easily swap out or update the underlying search service without affecting other parts of the application, thereby enhancing scalability and reducing potential bugs.
-
 # Tools/technologies 
 
-**Tools/technologies used in Kotlin:**
+## Kotlin
 
-## Jetpack Compose
+### Jetpack Compose
 
 Jetpack Compose is a modern declarative UI framework for Android, developed by Google. It's based on Kotlin and allows you to build user interfaces more efficiently and concisely compared to the traditional XML-based approach.
 
