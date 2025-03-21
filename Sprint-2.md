@@ -19,27 +19,27 @@ The analytics pipeline in the application is designed to collect, store, process
 
 ### **1. Data source layer**
 
-At the application level (Flutter and Kotlin frontend), we track key events (collections) through user interaction.
+At the application level (Flutter and Kotlin frontend), we track key events by interacting with the Firebase backend. These events are captured automatically and saved to specific Firestore collections.
 
 ### **2. Storage layer**
 
-All event data and app information is stored in _Google Firebase_, which acts as our cloud database. Firestore ensures high availability, real-time updates and automatic scaling.
+All user events and relevant app data is stored in _Google Firebase_, which acts as our cloud database. Firestore ensures high availability, real-time data synchronization and automatic scaling.
 
 ### **3. Processing layer**
 
 A Python-based ETL (Extract, Transform, Load) script:
-- Connects securely to Firebase using Admin SDK and a service account key
+- Connects securely to Firebase using _Firebase Admin SDK_ and a service account key
 - Extract and queries data from Firestore using date filters
 - Aggregates metrics
 - Converts it into a Pandas DataFrame
 
 ### **4. Analyze layer**
 
-Save and export information in structured files (CSV). At this point, we have processed data ready to view.
+The aggregated data is saved and appended to a structured CSV file. This acts as our intermediate analytics repository and supports historical tracking. At this point, we have processed data ready to view.
 
 ### **5. Presentation layer**
 
-The CSV output is imported into Power BI, where we visualize historical data using various charts and filters. This provides a centralized dashboard for monitoring user engagement and app usage patterns.
+The CSV output is imported into Power BI, where we visualize historical data using various charts and filters. This layer provides actionable insights and a centralized view for stakeholders for monitoring user engagement and app usage patterns.
 
 ### **Benefits**
 - Low overhead and easy-to-maintain pipeline
@@ -53,8 +53,10 @@ The solution architecture is described below, along with the justification for t
 
 **Justification of patterns implemented in Flutter**
 
-* The Singleton design pattern was implemented in the `AuthService `class in the `auth_service.dart` file, which manages all user authentication logic with Firebase. The main objective of this pattern is to ensure that a single instance of the class exists throughout the application's lifecycle. This is especially important for services such as authentication, where maintaining a centralized and consistent user state is essential. The implementation is done using a private constructor (`_internal`) and a private static instance exposed through a `factory constructor`. This ensures that each time AuthService is accessed, the same shared instance is used, avoiding inconsistencies and improving performance. Some of the advantages and reasons why this pattern was chosen are the reduction in memory usage, the centralization of common logic, and better control of the app's global state.
-* 
+* The Singleton design pattern was implemented in the `AuthService` class in the `auth_service.dart` file, which manages all user authentication logic with Firebase. The main objective of this pattern is to ensure that a single instance of the class exists throughout the application's lifecycle. This is especially important for services such as authentication, where maintaining a centralized and consistent user state is essential. The implementation is done using a private constructor (`_internal`) and a private static instance exposed through a `factory constructor`. This ensures that each time AuthService is accessed, the same shared instance is used, avoiding inconsistencies and improving performance. Some of the advantages and reasons why this pattern was chosen are the reduction in memory usage, the centralization of common logic, and better control of the app's global state.
+
+* In our application, the repository pattern is implemented in the `ProductSearchRepository` class. This class encapsulates all interactions with the external search service `Algolia`, by initializing the Algolia instance with the proper credentials and handling the search query requests. Using the repository pattern here is crucial because it separates the data access logic from the UI and business logic, making the codebase more modular, testable and maintainable. It allows us to easily swap out or update the underlying search service without affecting other parts of the application, thereby enhancing scalability and reducing potential bugs.
+
 * 
 
 # List of implemented features (IF)
