@@ -16,7 +16,7 @@ The second business question (How many users create an account and log in per we
 The analytics pipeline in the application is designed to collect, store, processing and analyze user activity data to support business questions insights and decision-making.
 
 ![Arquitectura-AP drawio](https://github.com/user-attachments/assets/a3a73719-c8cb-4db9-91f8-24ef9094cccc)
-[SPRINT2-deliverable description.pdf](https://github.com/user-attachments/files/19391065/SPRINT2-deliverable.description.pdf)
+
 
 ### **1. Data source layer**
 
