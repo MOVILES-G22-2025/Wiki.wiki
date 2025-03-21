@@ -11,13 +11,51 @@ Below are the business questions (BQs) implemented in this Sprint along with the
 
 The second business question (How many users create an account and log in per week?) was changed since the one defined in Sprint 1 was not convenient since we were not going to publish the application in the store.
 
-# Analytics  pipeline(AP)
+# Analytics pipeline (AP)
 
-*Describe and deliver a diagram of your design of your analytics stack/pipeline.
+The analytics pipeline in the application is designed to collect, store, processing and analyze user activity data to support business questions insights and decision-making.
 
-# Architectural  design  (AD) and Argument
+![analytics-pipeline](https://github.com/user-attachments/assets/1c2afef9-5e7b-4e0a-8dd1-a2db8ed1c814)
 
-*Describe the architecture of your solution by using the necessary diagrams, patterns, and tactics. Provide a rationale for your architectural design choices.
+### **1. Data source layer**
+
+At the application level (Flutter and Kotlin frontend), we track key events (collections) through user interaction.
+
+### **2. Storage layer**
+
+All event data and app information is stored in _Google Firebase_, which acts as our cloud database. Firestore ensures high availability, real-time updates and automatic scaling.
+
+### **3. Processing layer**
+
+A Python-based ETL (Extract, Transform, Load) script:
+- Connects securely to Firebase using Admin SDK and a service account key
+- Extract and queries data from Firestore using date filters
+- Aggregates metrics
+- Converts it into a Pandas DataFrame
+
+### **4. Analyze layer**
+
+Save and export information in structured files (CSV). At this point, we have processed data ready to view.
+
+### **5. Presentation layer**
+
+The CSV output is imported into Power BI, where we visualize historical data using various charts and filters. This provides a centralized dashboard for monitoring user engagement and app usage patterns.
+
+### **Benefits**
+- Low overhead and easy-to-maintain pipeline
+- Allows historical data tracking via CSV
+- Fully integrated with Firebase’s real-time database
+- Flexible for future expansion
+
+# Architectural design (AD)
+
+The solution architecture is described below, along with the justification for the architectural design decisions.
+
+**Justification of patterns implemented in Flutter**
+
+* The Singleton design pattern was implemented in the `AuthService `class in the `auth_service.dart` file, which manages all user authentication logic with Firebase. The main objective of this pattern is to ensure that a single instance of the class exists throughout the application's lifecycle. This is especially important for services such as authentication, where maintaining a centralized and consistent user state is essential. The implementation is done using a private constructor (`_internal`) and a private static instance exposed through a `factory constructor`. This ensures that each time AuthService is accessed, the same shared instance is used, avoiding inconsistencies and improving performance. Some of the advantages and reasons why this pattern was chosen are the reduction in memory usage, the centralization of common logic, and better control of the app's global state.
+* 
+* 
 
 # List of implemented features (IF)
 
