@@ -64,6 +64,18 @@ At the core of Clean Architecture is the concept of organizing code into concent
 
 The SeneMarket app’s architecture is designed to be scalable, maintainable, and testable, with a clear separation of concerns. The MVVM pattern ensures that the UI logic is separated from business logic, while Clean Architecture guarantees modularity and ease of extension. The chosen technologies, such as Firebase , enable efficient real-time data handling and location services, providing a seamless user experience.
 
+## Jetpack Compose
+
+Jetpack Compose is a modern declarative UI framework for Android, developed by Google. It's based on Kotlin and allows you to build user interfaces more efficiently and concisely compared to the traditional XML-based approach.
+
+**Key Features of Jetpack Compose**
+* Declarative: Instead of directly manipulating views, you define how the UI should look based on the current state of the app.
+* Written in Kotlin: Uses Kotlin functions to define interface components.
+* Reactivity: Automatically updates when data changes.
+* Less Code: Reduces the amount of code required compared to XML and ViewBinding.
+* Jetpack Component Integration: Integrates with ViewModel, LiveData, Navigation, and other Android Jetpack components.
+* Traditional View Support: Can coexist with the XML-based system.
+
 
 
 **Justification of specific patterns implemented in Flutter**
