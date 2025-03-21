@@ -13,6 +13,8 @@ Below are the business questions (BQs) implemented in this Sprint along with the
 
 The second business question (How many users create an account and log in per week?) was changed since the one defined in Sprint 1 was not convenient since we were not going to publish the application in the store.
 
+
+
 # Analytics pipeline (AP)
 
 The analytics pipeline in the application is designed to collect, store, processing and analyze user activity data to support business questions insights and decision-making.
