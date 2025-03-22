@@ -94,12 +94,14 @@ The SeneMarket app’s architecture is designed to be scalable, maintainable, an
 <img src="https://github.com/user-attachments/assets/c83326d5-7694-490b-a1c6-5b5c58e02026" alt="Imagen de muestra" width="200" height="300">
 
 ### Patterns 
+Using design patterns in Kotlin helps us structure our applications more effectively, ensuring code reusability, maintainability, and scalability. Kotlin’s concise syntax and modern features make it easy for us to implement these patterns, leading to cleaner and more efficient applications.   
+
 * **Singleton for Authentication**
-The Singleton pattern ensures that a class has a single instance throughout the application. This is useful for handling authentication, since we want the authenticated user's data to be maintained in a single global instance.
+The Singleton pattern ensures that a class has only one instance throughout the application. This is especially useful for authentication, where maintaining a single instance of the authenticated user’s data prevents unnecessary reloads and ensures data consistency across the system. With Kotlin’s object declaration, we can create a Singleton effortlessly, eliminating the need for extra boilerplate code. By centralizing authentication data, we manage session states more efficiently without having to pass user information between components. 
 * **Repository**
-The Repository pattern abstracts the data access logic and allows the data source to be decoupled from the rest of the application.
+The Repository pattern allows us to separate data access logic from the rest of the application, making it easier to switch between different data sources, such as local databases and APIs. By implementing this pattern, we improve code organization through a dedicated layer that handles data transactions, reducing dependencies across the application. It also makes our code more testable, as we can use mock repositories to simulate data access in unit tests
 * **Facade**
-The Facade pattern is a structural design pattern that provides a simplified interface to a library, a framework, or any other complex set of classes.
+The Facade pattern simplifies how we interact with complex systems by providing a unified interface to a set of underlying classes. This is particularly useful when working with multiple services, APIs, or libraries, as it abstracts intricate implementation details and exposes only the necessary functionality. By using a Facade, we make our applications more modular and maintainable, allowing us to modify internal components without affecting the rest of the system. Thanks to Kotlin’s expressive syntax, implementing a Facade feels intuitive and helps us write cleaner, more organized code.  
 
 | Pattern |  Type| Use for | 
 | - | - | - | 
