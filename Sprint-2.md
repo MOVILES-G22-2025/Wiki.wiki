@@ -63,7 +63,7 @@ The solution architecture is described below, along with the justification for t
 
 ## Kotlin
 
-![Arquitectura-AD drawio](https://github.com/user-attachments/assets/2b54a40a-4d63-4263-8841-336fa0327444)
+![image](https://github.com/user-attachments/assets/f91681f2-4b15-4eed-9663-a4f682f5f65b)
 
 ### MVVM whit clean architecture
 ![image](https://github.com/user-attachments/assets/7c462a8c-56c4-476d-b794-4f1c5f42c153)
