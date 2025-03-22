@@ -54,6 +54,8 @@ The CSV output is imported into Power BI, where we visualize historical data usi
 
 # Architectural design (AD)
 
+![Arquitectura-AD drawio](https://github.com/user-attachments/assets/2b54a40a-4d63-4263-8841-336fa0327444)
+
 The solution architecture is described below, along with the justification for the architectural design decisions:
 ## Flutter
 
