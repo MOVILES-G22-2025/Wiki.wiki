@@ -81,6 +81,9 @@ You can see the organization of directories, the data directory, with subdirecto
 
 * We implemented the Observer pattern in our app mainly through the MVVM architecture, where ViewModels use Flutter's ChangeNotifier and Provider to manage and broadcast state changes. The Observer pattern ensures our user interface automatically updates when data or state changes occur in the ViewModel, such as product searches, user login states, or adding favorites. This design choice provides clear separation between business logic and UI, making our code easy to test, maintain, and scale. Using the Observer pattern improves user experience by making sure the UI always reflects the most recent data, responding smoothly to user interactions without manual intervention.
 
+![Arquitectura-Copia de AD drawio](https://github.com/user-attachments/assets/9be93490-1b97-4cae-9b8a-69eab01d16aa)
+
+
 ## Kotlin
 
 ![image](https://github.com/user-attachments/assets/7be05035-cad8-4596-a69e-f17a880e0031)
