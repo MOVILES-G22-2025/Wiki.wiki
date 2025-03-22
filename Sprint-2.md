@@ -122,3 +122,5 @@ The features implemented in this sprint were:
 
 
 # Ethics Video
+
+[Ethics Video S2 G22](https://github.com/MOVILES-G22-2025/Wiki/wiki/Sprint-2)
