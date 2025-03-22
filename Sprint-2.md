@@ -83,6 +83,7 @@ You can see the organization of directories, the data directory, with subdirecto
 
 ![Arquitectura-Copia de AD drawio](https://github.com/user-attachments/assets/9be93490-1b97-4cae-9b8a-69eab01d16aa)
 
+In this component diagram, you can see in more detail the implementation of the application's architecture with MVVM and the previously mentioned patterns. First, the view layer is shown, which includes the screens that the Flutter application comprises (login, home, addProduct, and detailProduct). Within the same view, the Observer pattern is applied, grouping all the view components that, as the name suggests, observe the ViewModels. Next, there is the ViewModels layer, which contains a component for each of the previously defined views (login, home, addProduct, detailProduct). Then, you can see that the components connect to the models component within that layer, except for the login, which connects to a singleton (whose functionalities were mentioned earlier) and then connects to Firebase Auth. On the other hand, the Models component that includes the search functionality connects with Argolia for that feature and with the repository that manages the data logic and communicates with FirebaseFirestore.
 
 ## Kotlin
 
