@@ -91,11 +91,8 @@ The Facade pattern is a structural design pattern that provides a simplified int
 | - | - | - | 
 | Singleton  | Creational pattern| Controls a single instance of a class | 
 | Repository  | Structural pattern | Abstracts persistence logic | 
+| Facade  | Structural pattern | Provides a simplified interface for a complex system |  
  
-
-
-
-
 # Tools/technologies 
 
 ## Kotlin
