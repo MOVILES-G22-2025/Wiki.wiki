@@ -140,6 +140,8 @@ The features implemented in this sprint were:
 
 <img src="https://github.com/user-attachments/assets/f1e6e34d-0b2a-4c4c-b216-aa88e7276663" alt="Imagen de muestra" width="200" height="450">
 
+<img src="https://github.com/user-attachments/assets/6894d0ab-fedb-423e-9e37-c732de3e767a" alt="Imagen de muestra" width="200" height="450">
+
 <img src="https://github.com/user-attachments/assets/a23f972b-6907-4a40-939a-d7ff8f90c3d3" alt="Imagen de muestra" width="200" height="450">
 
 <img src="https://github.com/user-attachments/assets/451a988e-2952-4e0b-b225-35c59f4364af" alt="Imagen de muestra" width="200" height="450">
