@@ -117,24 +117,6 @@ The Facade pattern simplifies how we interact with complex systems by providing 
  
 # Tools/technologies 
 
-## Flutter
-
-* Flutter: A framework that allows you to create native applications from a single codebase, facilitating development for multiple platforms.
-
-* Dart: The programming language used by Flutter, it allows you to write maintainable code.
-
-* Widgets: These are the basic building blocks in Flutter, used to compose the user interface declaratively (everything is a widget).
-
-* Declarative UI: This approach describes the interface based on the current state of the application, allowing changes to be automatically reflected without directly manipulating the components.
-
-* Hot Reload: This feature allows you to view code changes in real time without having to restart the application, speeding up the development process.
-
-* State Management: Used to organize and update the state of the application.
-
-* Material Design / Cupertino: These are libraries that provide styles and components adapted to the design guidelines of Android and iOS respectively, ensuring a consistent and professional appearance.
-
-* Navigation: Managed through the Navigator widget and the routing system, allowing for seamless transitions between the app's different screens.
-
 ## Kotlin
 
 ### Jetpack Compose
