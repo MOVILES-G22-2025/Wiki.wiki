@@ -84,6 +84,8 @@ The SeneMarket app’s architecture is designed to be scalable, maintainable, an
 The Singleton pattern ensures that a class has a single instance throughout the application. This is useful for handling authentication, since we want the authenticated user's data to be maintained in a single global instance.
 * **Repository**
 The Repository pattern abstracts the data access logic and allows the data source to be decoupled from the rest of the application.
+* **Facade**
+The Facade pattern is a structural design pattern that provides a simplified interface to a library, a framework, or any other complex set of classes.
 
 | Pattern |  Type| Use for | 
 | - | - | - | 
