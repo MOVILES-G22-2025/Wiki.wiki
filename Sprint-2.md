@@ -54,8 +54,6 @@ The CSV output is imported into Power BI, where we visualize historical data usi
 
 # Architectural design (AD)
 
-![Arquitectura-AD drawio](https://github.com/user-attachments/assets/2b54a40a-4d63-4263-8841-336fa0327444)
-
 The solution architecture is described below, along with the justification for the architectural design decisions:
 ## Flutter
 
@@ -64,6 +62,8 @@ The solution architecture is described below, along with the justification for t
 * In our application, the repository pattern is implemented in the `ProductSearchRepository` class. This class encapsulates all interactions with the external search service `Algolia`, by initializing the Algolia instance with the proper credentials and handling the search query requests. Using the repository pattern here is crucial because it separates the data access logic from the UI and business logic, making the codebase more modular, testable and maintainable. It allows us to easily swap out or update the underlying search service without affecting other parts of the application, thereby enhancing scalability and reducing potential bugs.
 
 ## Kotlin
+
+![Arquitectura-AD drawio](https://github.com/user-attachments/assets/2b54a40a-4d63-4263-8841-336fa0327444)
 
 ### MVVM whit clean architecture
 ![image](https://github.com/user-attachments/assets/7c462a8c-56c4-476d-b794-4f1c5f42c153)
