@@ -63,7 +63,7 @@ The solution architecture is described below, along with the justification for t
 
 ## Kotlin
 
-![image](https://github.com/user-attachments/assets/73b96979-3a98-42e4-84de-f470edae152a)
+![image](https://github.com/user-attachments/assets/7be05035-cad8-4596-a69e-f17a880e0031)
 
 ### MVVM whit clean architecture
 ![image](https://github.com/user-attachments/assets/7c462a8c-56c4-476d-b794-4f1c5f42c153)
