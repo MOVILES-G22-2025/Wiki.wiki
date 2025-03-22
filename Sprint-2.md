@@ -65,9 +65,11 @@ At the same time, this architecture allows the application to grow in the future
 
 This is the structure of a MVVM Architecture:
 
-<img src="https://github.com/user-attachments/assets/69b0d972-0a40-412b-a701-cf4b1ec060c8" width="300">
+<img src="https://github.com/user-attachments/assets/69b0d972-0a40-412b-a701-cf4b1ec060c8" width="400">
 
+This is the structuring of the application code
 
+<img src="https://github.com/user-attachments/assets/6308c9af-da33-4f13-acad-858c1ed6d4e0" width="400">
 
 * The Singleton design pattern was implemented in the `AuthService` class in the `auth_service.dart` file, which manages all user authentication logic with Firebase. The main objective of this pattern is to ensure that a single instance of the class exists throughout the application's lifecycle. This is especially important for services such as authentication, where maintaining a centralized and consistent user state is essential. The implementation is done using a private constructor (`_internal`) and a private static instance exposed through a `factory constructor`. This ensures that each time AuthService is accessed, the same shared instance is used, avoiding inconsistencies and improving performance. Some of the advantages and reasons why this pattern was chosen are the reduction in memory usage, the centralization of common logic, and better control of the app's global state.
 
