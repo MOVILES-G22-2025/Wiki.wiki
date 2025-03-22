@@ -76,6 +76,8 @@ At the core of Clean Architecture is the concept of organizing code into concent
 
 The SeneMarket app’s architecture is designed to be scalable, maintainable, and testable, with a clear separation of concerns. The MVVM pattern ensures that the UI logic is separated from business logic, while Clean Architecture guarantees modularity and ease of extension. The chosen technologies, such as Firebase , enable efficient real-time data handling and location services, providing a seamless user experience.
 
+![image](https://github.com/user-attachments/assets/c83326d5-7694-490b-a1c6-5b5c58e02026)
+
 ### Patterns 
 * **Singleton for Authentication**
 The Singleton pattern ensures that a class has a single instance throughout the application. This is useful for handling authentication, since we want the authenticated user's data to be maintained in a single global instance.
