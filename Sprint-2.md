@@ -122,7 +122,17 @@ The features implemented in this sprint were:
 * Efficient product search based on product name and description.
 * Personalized notifications when a user's favorite product drops in price.
 
+![Imagen de WhatsApp 2025-03-20 a las 20 57 28_0a66db37](https://github.com/user-attachments/assets/9e5db881-5a27-4024-bc11-44df1111b484)
 
+![Imagen de WhatsApp 2025-03-20 a las 20 57 21_9773c7cd](https://github.com/user-attachments/assets/c3c0aa79-fac1-42bd-ad5b-4a3d02556a29)
+
+![Imagen de WhatsApp 2025-03-20 a las 20 57 37_cdecdab2](https://github.com/user-attachments/assets/f1e6e34d-0b2a-4c4c-b216-aa88e7276663)
+
+![Imagen de WhatsApp 2025-03-20 a las 20 57 03_e5e81c49](https://github.com/user-attachments/assets/a23f972b-6907-4a40-939a-d7ff8f90c3d3)
+
+![Imagen de WhatsApp 2025-03-20 a las 20 59 36_91ece939](https://github.com/user-attachments/assets/451a988e-2952-4e0b-b225-35c59f4364af)
+
+![Imagen de WhatsApp 2025-03-20 a las 20 56 17_90e29748](https://github.com/user-attachments/assets/d3ec5b36-82a8-4aa3-b0b8-02297871c859)
 
 # Ethics Video
 
