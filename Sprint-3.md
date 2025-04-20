@@ -1,5 +1,18 @@
 # List of features and design details implemented
 
+### Sprint 2
+
+* User authentication (sign in and sign up) requesting Uniandes email and additional students data.
+* Add a product for sale with its respective information using the phone's camera sensor and accessing the photo gallery.
+* List of available products with their respective details (name, description, images and seller).
+* Personalized filter recommendations by category based on user searches and clicks.
+* Efficient product search based on product name and description.
+* Personalized notifications when a user's favorite product drops in price.
+
+### Sprint 3
+
+*
+
 # Design solutions
 
 # Business questions (BQs)
