@@ -38,7 +38,7 @@
 | No. |  Question | Implemented by |
 | - | - | - |
 | 1 | Which features are used less than twice a month on average? |  |
-| 2 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Already implemented in Sprint |
+| 2 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Already implemented in Sprint 2 |
 | 3 | What percentage of users enable push notifications, and do they interact with them? | Already implemented in Sprint 2 |
 | 4 | How frequently do users use the in-app messaging feature, and does it impact transaction completion rates? | Daniela Castrillón |
 
