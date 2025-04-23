@@ -29,7 +29,7 @@
 | No. |  Question | Implemented by |
 | - | - | - |
 | 1 | Which filters should be suggested to the user based on their past searches? | Already implemented in Sprint 2 |
-| 2 | Does this product have a high return rate, and should we warn the buyer before purchase? | Luisa Hernández |
+| 2 | Does this product have a high return rate, and should we warn the buyer before purchase? |  |
 | 3 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Already implemented in Sprint 2 |
 | 4 | Are there new messages or updates on an active listing? | Sara Benavides Mora |
 
@@ -37,7 +37,7 @@
 
 | No. |  Question | Implemented by |
 | - | - | - |
-| 1 | Which features are used less than twice a month on average? |  |
+| 1 | Which features are used less than twice a month on average? | Luisa Hernández |
 | 2 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Already implemented in Sprint 2 |
 | 3 | What percentage of users enable push notifications, and do they interact with them? | Already implemented in Sprint 2 |
 | 4 | How frequently do users use the in-app messaging feature, and does it impact transaction completion rates? | Daniela Castrillón |
