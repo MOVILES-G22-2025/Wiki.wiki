@@ -64,6 +64,69 @@
 
 # Multi-threading/concurrency strategy(ies)
 
+## Flutter
+
+Since Flutter is single-threaded, multithreading is not available. Asynchronous functions are used to avoid blocking the main thread.
+
+### Future with async/await
+
+The Future strategy with async/await allows you to execute asynchronous operations sequentially and in a non-blocking manner. It was implemented for tasks such as web service calls, database access, read/write operations, etc.
+
+**Features implemented with Multi-threading/concurrency Strategy**
+
+* User registration
+
+In the user registration feature, `async/await` is used to handle the creation of a new user in Firebase Authentication. This ensures that the app waits for a response from Firebase before continuing execution.
+
+  Future<String?> signUpWithEmailAndPassword(
+      String email,
+      String password,
+      String name,
+      String career,
+      String semester,
+      ) async {
+    final user = await _authDataSource.signUpWithEmail(email, password);
+    if (user == null) {
+      return 'Registration failed.';
+    }
+```
+
+* Add product
+
+### Stream with async*/await
+
+It represents a sequence of asynchronous events received over time. That is, data flows continuously and is listened to as it arrives, such as changes in network connectivity, without blocking application execution.
+
+The `ConnectivityService` class uses a `Stream<bool>` called `isOnline$` that emits the application's connectivity status. 
+
+```
+Stream<bool> get isOnline$ async* {
+  final result = await _connectivity.checkConnectivity();
+  yield result != ConnectivityResult.none;
+
+  yield* _connectivity.onConnectivityChanged.map(
+    (result) => result != ConnectivityResult.none,
+  ).distinct();
+}
+```
+
+**Code explanation**
+
+|||
+|-|-|
+| `async*` and `yield` | Emit the current connectivity state initially |
+| `await` | Asynchronously checks current connectivity status |
+| `yield*` with `onConnectivityChanged` | Listens for future connectivity changes and emits updates |
+| .map(...) | Maps `ConnectivityResult` to a boolean (true if connected) |
+| .distinct() | Prevents emitting duplicate values if connectivity state doesn't change |
+
+This strategy is especially useful for allowing the application to dynamically adapt to network availability, such as displaying messages or disabling certain features when there is no Internet access.
+
+**Benefits**
+- Reactivity: Allows the application to react in real time to changes in network connectivity.
+- Efficiency: Avoids unnecessary operations by issuing only when there is a change in the connectivity state.
+- Simplicity: Using `Stream` and `async/await` provides a clear and concise way to handle asynchronous operations and data flows.
+
 # Caching strategy(ies)
 
 ## Flutter
@@ -81,15 +144,15 @@ To enhance performance and reduce data usage, SeneMarket implements a robust ima
 
 **Modified and added files for Caching Strategy**
 
-| File Path | Type | Description |
+| File | Type | Description |
 |-|-|-|
-| `lib/core/services/custom_cache_manager.dart` | Added | Defines the custom cache manager with a 30 day stale period |
-| `lib/presentation/views/products/widgets/product_card.dart` | Edited | Uses `CachedNetworkImage` with custom cache manager for product thumbnails |
-| `lib/presentation/views/products/widgets/my_product_card.dart` | Edited | Applies caching to personal product cards |
-| `lib/presentation/views/products/widgets/product_image_carousel.dart` | Edited | Displays carousel images using `CachedNetworkImage` |
-| `lib/presentation/views/products/viewmodel/edit_product_viewmodel.dart` | Edited | Handles manual cache removal when images are updated |
-| `lib/presentation/views/products/edit_product_page.dart` | Edited | Applies `CachedNetworkImage` to show editable product image |
-| `lib/presentation/widgets/global/full_screen_image_page.dart` | Edited | Implements `CachedNetworkImage` for full screen viewing of cached images |
+| `custom_cache_manager.dart` | Added | Defines the custom cache manager with a 30 day stale period |
+| `product_card.dart` | Edited | Uses `CachedNetworkImage` with custom cache manager for product thumbnails |
+| `my_product_card.dart` | Edited | Applies caching to personal product cards |
+| `product_image_carousel.dart` | Edited | Displays carousel images using `CachedNetworkImage` |
+| `edit_product_viewmodel.dart` | Edited | Handles manual cache removal when images are updated |
+| `edit_product_page.dart` | Edited | Applies `CachedNetworkImage` to show editable product image |
+| `full_screen_image_page.dart` | Edited | Implements `CachedNetworkImage` for full screen viewing of cached images |
 
 > These changes implement a consistent and efficient caching strategy using `cached_network_image` and `flutter_cache_manager`.
 
