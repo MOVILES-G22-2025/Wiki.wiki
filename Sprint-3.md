@@ -64,4 +64,54 @@
 
 # Caching strategy(ies)
 
+## Flutter
+
+### Implementing Image Caching with `cached_network_image`
+
+It is a strategy that loads images from the Internet and automatically stores them in the device's memory for reuse without having to download them again.
+
+To enhance performance and reduce data usage, SeneMarket implements a robust image caching strategy using the `cached_network_image` package. This approach ensures faster load times and an improved user experience by storing images locally after their first download.
+
+**Libraries used**
+
+- `cached_network_image`: Loads and displays images from the network with automatic caching.
+- `flutter_cache_manager`: Provides advanced file caching management, used internally by `cached_network_image` and extended for custom logic.
+
+**Modified and added files for Caching Strategy**
+
+| File Path | Type | Description |
+|-|-|-|
+| `lib/core/services/custom_cache_manager.dart` | Added | Defines the custom cache manager with a 30 day stale period |
+| `lib/presentation/views/products/widgets/product_card.dart` | Edited | Uses `CachedNetworkImage` with custom cache manager for product thumbnails |
+| `lib/presentation/views/products/widgets/my_product_card.dart` | Edited | Applies caching to personal product cards |
+| `lib/presentation/views/products/widgets/product_image_carousel.dart` | Edited | Displays carousel images using `CachedNetworkImage` |
+| `lib/presentation/views/products/viewmodel/edit_product_viewmodel.dart` | Edited | Handles manual cache removal when images are updated |
+| `lib/presentation/views/products/edit_product_page.dart` | Edited | Applies `CachedNetworkImage` to show editable product image |
+| `lib/presentation/widgets/global/full_screen_image_page.dart` | Edited | Implements `CachedNetworkImage` for full screen viewing of cached images |
+
+> These changes implement a consistent and efficient caching strategy using `cached_network_image` and `flutter_cache_manager`.
+
+**Custom Cache Manager Configuration**
+
+Create a custom cache manager with the following configuration to control caching behavior more precisely:
+
+| Configuration | Value | Description |
+|-|-|-|
+| Cache key | customProductCache | Unique identifier for the image cache |
+| Stale Period | 30 days | Duration after which cached items are considered stale and will be re-fetched from the source |
+| Maximum number of cache objects | 100 | Maximum number of items to retain in the cache to save disk space |
+
+> This configuration ensures that cached images older than 30 days or exceeding 100 items are automatically removed.​
+
+**Handling image updates**
+
+When product images are updated or deleted (for example, during product edits), outdated images must be cleared from the cache to avoid displaying stale data.
+
+Implement a method `clearEditedImagesFromCache` to remove specific images from the cache when they are no longer valid. Call this method after updating images to ensure that the cache reflects the latest content.​
+
+**Benefits**
+- Faster load times: Cached images are loaded locally.
+- Lower data usage: Avoids redundant downloads.
+- Better UX: Users experience smooth scrolling and reduced loading spinners.
+
 # Ethics video
