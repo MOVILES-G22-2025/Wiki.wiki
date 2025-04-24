@@ -66,7 +66,12 @@
 
 ## Flutter
 
-Since Flutter is single-threaded, multithreading is not available. Asynchronous functions are used to avoid blocking the main thread.
+In Flutter, concurrency refers to the ability to perform multiple operations asynchronously without blocking the main UI thread. Although Flutter is single-threaded by default, it supports asynchronous programming using tools such as:
+
+* Future: Handles single asynchronous operations.
+* Stream: Handles continuous sequences of asynchronous events.
+
+These strategies ensure that time-consuming tasks like network calls, database operations or file access do not freeze or slow down the user interface, resulting in a smooth and responsive app experience.
 
 ### Future with async/await
 
@@ -78,6 +83,9 @@ The Future strategy with async/await allows you to execute asynchronous operatio
 
 In the user registration feature, `async/await` is used to handle the creation of a new user in Firebase Authentication. This ensures that the app waits for a response from Firebase before continuing execution.
 
+_File:_ `auth_repository_impl.dart`
+
+```
   Future<String?> signUpWithEmailAndPassword(
       String email,
       String password,
@@ -93,11 +101,57 @@ In the user registration feature, `async/await` is used to handle the creation o
 
 * Add product
 
+When publishing a product, several asynchronous operations are performed, such as uploading images and saving data to Firestore. Using `async/await` allows these operations to be performed sequentially and in a manageable manner.
+
+_File:_ `add_product_viewmodel.dart`
+
+```
+Future<void> addProduct({
+    required List<XFile?> images,
+    required String name,
+    required String description,
+    required String category,
+    required double price,
+  }) async {
+    isLoading = true;
+    errorMessage = null;
+    notifyListeners();
+
+    try {
+      final product = Product(
+        id: '',
+        name: name,
+        description: description,
+        category: category,
+        price: price,
+        imageUrls: [],
+        sellerName: '',
+        favoritedBy: [],
+        userId: '',
+      );
+
+      await _productRepository.addProduct(images: images, product: product);
+    } catch (e) {
+      errorMessage = e.toString();
+    }
+
+    isLoading = false;
+    notifyListeners();
+  }
+```
+
+**Benefits**
+- Readability: The code resembles sequential execution, making it easier to understand and maintain.
+- Error handling: Allows the use of `try/catch` blocks to effectively capture and handle exceptions.
+- Efficiency: Avoids blocking the main thread, keeping the application responsive during operations that may take time.
+
 ### Stream with async*/await
 
 It represents a sequence of asynchronous events received over time. That is, data flows continuously and is listened to as it arrives, such as changes in network connectivity, without blocking application execution.
 
 The `ConnectivityService` class uses a `Stream<bool>` called `isOnline$` that emits the application's connectivity status. 
+
+_File:_ `connectivity_service.dart`
 
 ```
 Stream<bool> get isOnline$ async* {
