@@ -29,9 +29,8 @@
 | No. |  Question | Implemented by |
 | - | - | - |
 | 1 | Which filters should be suggested to the user based on their past searches? | Already implemented in Sprint 2 |
-| 2 | Does this product have a high return rate, and should we warn the buyer before purchase? |  |
-| 3 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Already implemented in Sprint 2 |
-| 4 | Are there new messages or updates on an active listing? | Sara Benavides Mora |
+| 2 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Already implemented in Sprint 2 |
+| 3 | Are there new messages or updates on an active listing? | Sara Benavides Mora |
 
 ### Type 3 
 
