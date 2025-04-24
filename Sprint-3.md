@@ -1,4 +1,4 @@
-# List of features and design details implemented
+# List of features implemented
 
 ### Sprint 2
 
@@ -7,11 +7,14 @@
 * List of available products with their respective details (name, description, images and seller).
 * Personalized filter recommendations by category based on user searches and clicks.
 * Efficient product search based on product name and description.
+* List of the user's favorite products.
 * Personalized notifications when a user's favorite product drops in price.
+* Product recommendations during key periods of university.
+* Profile page with routes to favorite products and products published by the user with the option to edit or delete that product.
 
 ### Sprint 3
 
-*
+* Chat page for communication between seller and buyer of a product.
 
 # Design solutions
 
