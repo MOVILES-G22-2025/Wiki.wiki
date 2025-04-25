@@ -228,7 +228,7 @@ void _clearImagesWorker(Map<String, dynamic> args) async {
 ## **Kotlin**
 
 ### **Coroutines**
-In our kotlin app, coroutines are used as the primary multi-threading strategy to handle asynchronous operations such as network requests and database interactions efficiently. By leveraging suspend functions and coroutine scopes like viewModelScope, the app ensures that long-running task, such as fetching products from Firestore, are exectuted off the main thread, preventing UI freezes and improving responsiveness. The use of withContext(Dispatchers.IO) explicitly delegates these operations to the I/O thread pool, which is optimized for blocking tasks like reading from or writing to a database. This coroutine-based approach simplifies concurrency management, ensures lifecycle awareness, and maintains a smooth user experience.
+In our kotlin app, coroutines are used as the primary multi-threading strategy to handle asynchronous operations such as network requests and database interactions efficiently. By leveraging suspend functions and coroutine scopes like viewModelScope, the app ensures that long-running task, such as fetching products from Firestore, are exectuted off the main thread, preventing UI freezes and improving responsiveness. The use of withContext(Dispatchers.IO) explicitly delegates these operations to the I/O thread pool, which is optimized for blocking tasks like reading from or writing to a database. This coroutine-based approach simplifies concurrency management, ensures lifecycle awareness, and maintains a smooth user experience. The ProductRepository class makes extensive use of suspend functions and await() calls from kotlinx-coroutines-play-services to interact with Firebase Firestore and Firebase Auth. These operations are executed off the main thread, leveraging Dispatchers.IO under the hood. 
 
 This multi-threading strategy was used for the next features: 
 
@@ -263,7 +263,8 @@ This strategy is implemented in FavoritesScreenModel using coroutines and StateF
 
 Implemented by: Sara Benavides Mora
 
-
+**FavoritesScreenViewModel**
+![image](https://github.com/user-attachments/assets/e01c1050-ef36-4729-8867-0a615e3bed71)
 
 # Caching strategy(ies)
 
