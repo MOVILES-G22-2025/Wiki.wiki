@@ -227,20 +227,36 @@ void _clearImagesWorker(Map<String, dynamic> args) async {
 
 ## **Kotlin**
 
+### **Coroutines**
+In our kotlin app, coroutines are used as the primary multi-threading strategy to handle asynchronous operations such as network requests and database interactions efficiently. By leveraging suspend functions and coroutine scopes like viewModelScope, the app ensures that long-running task, such as fetching products from Firestore, are exectuted off the main thread, preventing UI freezes and improving responsiveness. The use of withContext(Dispatchers.IO) explicitly delegates these operations to the I/O thread pool, which is optimized for blocking tasks like reading from or writing to a database. This coroutine-based approach simplifies concurrency management, ensures lifecycle awareness, and maintains a smooth user experience.
+
+This multi-threading strategy was used for the next features: 
+
 ### **1. Product Retrieval and Searching Filtering Using Coroutines**
-This strategy uses Kotlin coroutines within a HomeScreenViewModel to asynchronously retrieve product data and perform search filtering. All network and data fetching operations are launched using viewModelScope to ensure proper lifecycle handling. Dispachers.IO is implicitly used in suspend functions from the DataLayerFacade, keeping the main thread free for UI interactions. A debounce strategy is applied to the search query using StateFlow, reducing unnecessary calls while typing. 
+This strategy uses Kotlin coroutines within a HomeScreenViewModel to asynchronously retrieve product data and perform search filtering. All network and data fetching operations are launched using viewModelScope to ensure proper lifecycle handling. Dispachers.IO is implicitly used in suspend functions from the ProductRepository, keeping the main thread free for UI interactions. A debounce strategy is applied to the search query using StateFlow, reducing unnecessary calls while typing. 
 
 Implemented by: Sara Benavides Mora
 
 **HomeScreenViewModel**
 ![image](https://github.com/user-attachments/assets/c3a01eae-4858-4929-b4fe-c6ac0bff1242)
 
-**DataLayerFacade*
+**DataLayerFacade**
 ![image](https://github.com/user-attachments/assets/5667bd2a-2186-4a31-b4c3-9c16657810a3)
 
 **ProductRepository**
 ![image](https://github.com/user-attachments/assets/96c62704-697b-4a9c-9968-0da21cd65051)
 ![image](https://github.com/user-attachments/assets/48cded88-b976-4ed0-96c5-46b267b1a772)
+
+### **2. Product Retrieval Based on Category Filters Using Coroutines** 
+Following the same logic explained for "Product Retrieval and Searching Filtering Using Coroutines" the list of product changes based on the filter aplied by the user. So the HomeScreenViewModel uses coroutines to asynchronously retrieve the product data. Dispachers.IO is implicitly used in suspend functions from the ProductRepository, keeping the main thread free for UI interactions.
+
+Implemented by: Sara Benavides Mora
+
+**HomeScreenViewModel**
+![image](https://github.com/user-attachments/assets/c08e86ac-f069-408e-afad-8f26c9210d57)
+
+**ProductRepository**
+![image](https://github.com/user-attachments/assets/b667ff54-afc9-46c6-94d3-bea30bd32965)
 
 # Caching strategy(ies)
 
