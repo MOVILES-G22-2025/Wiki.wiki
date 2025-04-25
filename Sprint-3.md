@@ -166,7 +166,7 @@ Stream<bool> get isOnline$ async* {
 
 **Code explanation**
 
-|||
+| Concept | Description |
 |-|-|
 | `async*` and `yield` | Emit the current connectivity state initially |
 | `await` | Asynchronously checks current connectivity status |
@@ -180,6 +180,49 @@ This strategy is especially useful for allowing the application to dynamically a
 - Reactivity: Allows the application to react in real time to changes in network connectivity.
 - Efficiency: Avoids unnecessary operations by issuing only when there is a change in the connectivity state.
 - Simplicity: Using `Stream` and `async/await` provides a clear and concise way to handle asynchronous operations and data flows.
+
+### Isolate
+
+Isolates in Flutter allow performing expensive computations or I/O operations in a separate thread, preventing the main UI thread from being blocked.
+
+In the image caching system, the app needs to delete outdated images from the local cache when a product is updated. If there are many images to remove, doing so on the main thread can cause UI jank.
+
+To avoid this, we apply the Isolate strategy using the `compute()` function, which offloads this task to a secondary isolate (thread).
+
+_File:_ `edit_product_viewmodel.dart`
+
+```
+Future<void> clearEditedImagesFromCache(List<String> oldUrls, List<String> updatedUrls) async {
+  await compute(_clearImagesWorker, {
+    'oldUrls': oldUrls,
+    'updatedUrls': updatedUrls,
+  });
+}
+
+void _clearImagesWorker(Map<String, dynamic> args) async {
+  final oldUrls = List<String>.from(args['oldUrls']);
+  final updatedUrls = List<String>.from(args['updatedUrls']);
+  final manager = CustomCacheManager.instance;
+
+  for (final url in oldUrls) {
+    if (!updatedUrls.contains(url)) {
+      await manager.removeFile(url);
+    }
+  }
+}
+```
+
+| Concept | Description |
+|-|-|
+| `compute()` | Flutter function that runs the given callback in a background isolate |
+| `clearEditedImagesFromCache()` | Triggers image cleanup without blocking the UI |
+| `_clearImagesWorker()` | Background function that deletes outdated image URLs |
+
+**Benefits**
+
+- Performance: Keeps UI responsive by running heavy logic off the main thread.
+- Efficiency: Allows concurrent cleanup of cached data.
+- Scalability: Suitable for larger apps with heavy I/O or processing.
 
 # Caching strategy(ies)
 
