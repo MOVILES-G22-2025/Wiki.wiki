@@ -71,7 +71,6 @@ In Flutter, concurrency refers to the ability to perform multiple operations asy
 
 * Future: Handles single asynchronous operations.
 * Stream: Handles continuous sequences of asynchronous events.
-* Isolate: Runs heavy tasks in separate threads, independent from the UI thread.
 
 These strategies ensure that time-consuming tasks like network calls, database operations or file access do not freeze or slow down the user interface, resulting in a smooth and responsive app experience.
 
@@ -140,48 +139,6 @@ Future<void> addProduct({
     isLoading = false;
     notifyListeners();
   }
-```
-
-* Favorite product
-
-In the feature for loading a user's favorite products, `async/await` is used to fetch the user's data and associated products from Firestore. This ensures that all necessary data is loaded asynchronously without blocking the application interface.
-
-_File:_ `favorites_viewmodel.dart`
-
-```
-Future<void> loadFavorites() async {
-  _isLoading = true;
-  notifyListeners();
-
-  final user = _auth.currentUser;
-  if (user == null) {
-    _favorites = [];
-    _isLoading = false;
-    notifyListeners();
-    return;
-  }
-
-  try {
-    final userDoc = await _firestore.collection('users').doc(user.uid).get();
-    final favoriteIds = List<String>.from(userDoc.data()?['favorites'] ?? []);
-    final orderedIds = _showRecentFirst ? favoriteIds.reversed.toList() : favoriteIds;
-
-    final favoriteDocs = await Future.wait(
-      orderedIds.map((id) => _firestore.collection('products').doc(id).get()),
-    );
-
-    _favorites = favoriteDocs
-        .where((doc) => doc.exists)
-        .map((doc) => ProductDTO.fromDocumentSnapshot(doc).toDomain())
-        .toList();
-  } catch (e) {
-    print('Error loading favorites: $e');
-    _favorites = [];
-  }
-
-  _isLoading = false;
-  notifyListeners();
-}
 ```
 
 **Benefits**
@@ -301,6 +258,13 @@ Implemented by: Sara Benavides Mora
 **ProductRepository**
 ![image](https://github.com/user-attachments/assets/b667ff54-afc9-46c6-94d3-bea30bd32965)
 
+### **3.Favorite Product Filtering with Coroutines and Debounce Mechanism**
+This strategy is implemented in FavoritesScreenModel using coroutines and StateFlow. It collects search input changes and filters favorited products accordingly. The debounce(300) operator is applied to delay execution while the user is typing, preventing excessive backend calls. This approach ensures a smooth user experience and optimal resource usage.
+
+Implemented by: Sara Benavides Mora
+
+
+
 # Caching strategy(ies)
 
 ## Flutter
@@ -314,13 +278,19 @@ To enhance performance and reduce data usage, SeneMarket implements a robust ima
 **Libraries used**
 
 - `cached_network_image`: Loads and displays images from the network with automatic caching.
-- `flutter_cache_manager`: Provides advanced file caching management, used internally by `cached_network_image` and extended for custom logic. Defines the custom cache manager with a 30 day stale period.
+- `flutter_cache_manager`: Provides advanced file caching management, used internally by `cached_network_image` and extended for custom logic.
 
-**Features**
+**Modified and added files for Caching Strategy**
 
-* Product images: Uses `CachedNetworkImage` with custom cache manager for product thumbnails and to show editable product image.
-* Profile image: Uses `CachedNetworkImage` for the profile photo.
-* Chat images: Uses `CachedNetworkImage` for images within chats.
+| File | Type | Description |
+|-|-|-|
+| `custom_cache_manager.dart` | Added | Defines the custom cache manager with a 30 day stale period |
+| `product_card.dart` | Edited | Uses `CachedNetworkImage` with custom cache manager for product thumbnails |
+| `my_product_card.dart` | Edited | Applies caching to personal product cards |
+| `product_image_carousel.dart` | Edited | Displays carousel images using `CachedNetworkImage` |
+| `edit_product_viewmodel.dart` | Edited | Handles manual cache removal when images are updated |
+| `edit_product_page.dart` | Edited | Applies `CachedNetworkImage` to show editable product image |
+| `full_screen_image_page.dart` | Edited | Implements `CachedNetworkImage` for full screen viewing of cached images |
 
 > These changes implement a consistent and efficient caching strategy using `cached_network_image` and `flutter_cache_manager`.
 
