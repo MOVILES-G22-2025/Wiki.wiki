@@ -49,7 +49,7 @@
 
 | No. |  Question | Implemented by |
 | - | - | - |
-| 1 | What product categories have the highest search-to-purchase drop-off rates? |  |
+| 1 | What types of products are most frequently favorited by students from specific academic programs? | Juan Jose Cediel |
 | 2 | At what times during the semester do students from a specific program create the most academic products | Mateo Calderón |
 
 The second Type 4 business question was changed since the one defined in Sprint 1 was not convenient since we have only one category per product.
