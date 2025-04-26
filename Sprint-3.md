@@ -63,14 +63,61 @@ The second Type 4 business question was changed since the one defined in Sprint 
 
 # Eventual connectivity strategy(ies)
 
-| ID connectivity scenario | 1  |
-| - | - | 
-| Event description | asdfghjkl |
-| System response | asdfghjkl |
-| Posible Antipatterns |  asdfghjk |
-| Catching + retrieving strategy | asdfghjk |
-| Storage type | asdfghjk |
-| Storage data type | asdfghjk |
+## Caching and Retrieving Strategy Options
+
+| # | Strategy |
+|:-|:---------|
+| 1 | **Cache, falling back to network** |
+| 2 | **Network only** |
+| 3 | **Network falling back to cache** |
+| 4 | **Cached on network response** |
+| 5 | **Cache then network** |
+| 6 | **Generic fallback** |
+
+| **Id connectivity scenario**       | 1 |
+|------------------------------------|---|
+| **Event description**              | The user attempts to mark a product as favorite while offline. The action is accepted locally, but no immediate sync is possible with the server. |
+| **System response**                | Store the product ID locally as a pending favorite action. When connectivity is restored, synchronize with Firestore and update both the product and user favorite lists. |
+| **Possible Antipatterns**          | 2, 5 |
+| **Caching + Retrieving strategy**  | Strategy 2 and 4 from the team's list |
+| **Storage Type**                   | 3.b – Local NoSQL (Hive) |
+| **Stored data type**               | Key-value `<userId, List<productId>>` |
+
+| **Id connectivity scenario**       | 2 |
+|------------------------------------|---|
+| **Event description**              | The user is filling out the product listing form (name, description, price, images) but the app closes unexpectedly due to a crash or forced closure. |
+| **System response**                | Automatically save the partial product data locally as a draft, including any images and entered fields, so the user can recover it later in the "My Drafts" section without losing progress. |
+| **Possible Antipatterns**          | 1, 6 |
+| **Caching + Retrieving strategy**  | Strategy 4 and 3 from the team's list |
+| **Storage Type**                   | 3.b – Local SQL database (SQLite with sqflite) |
+| **Stored data type**               | Object structure `<DraftProduct>` (fields: name, description, category, price, imagePaths) |
+
+| **Id connectivity scenario**       | 3 |
+|------------------------------------|---|
+| **Event description**              | The user completes the entire product listing form (including name, description, price, category, and images) while offline. |
+| **System response**                | The product is saved locally as a pending publication. Once an internet connection is detected, the app automatically uploads the product data and associated images to Firebase without requiring additional user action. |
+| **Possible Antipatterns**          | 1, 3, 6 |
+| **Caching + Retrieving strategy**  | Strategy 4 and 2 from the team's list |
+| **Storage Type**                   | 3.b – Local SQL database (SQLite with sqflite) for metadata + local storage for image files |
+| **Stored data type**               | Object structure `<PendingProduct>` (fields: name, description, category, price, imagePaths, syncStatus) |
+
+| **Id connectivity scenario**       | 4 |
+|------------------------------------|---|
+| **Event description**              | The user updates their profile information (e.g., name, major, semester) while offline. |
+| **System response**                | The app saves the updated user data locally. When connectivity is restored, the changes are automatically synchronized with Firestore, updating the user's document in the database. |
+| **Possible Antipatterns**          | 2, 5, 7 |
+| **Caching + Retrieving strategy**  | Strategy 3 from the team's list |
+| **Storage Type**                   | 3.b – Structured local database (SQLite for Flutter) |
+| **Stored data type**               | Updated user profile fields pending synchronization (`pendingProfileUpdates`) |
+
+| **Id connectivity scenario**       | 5 |
+|------------------------------------|---|
+| **Event description**              | The user attempts to delete a product they have uploaded while offline. |
+| **System response**                | The app marks the product for deletion locally. When the device reconnects to the internet, the pending deletion is synchronized with Firestore, and the product is removed from the database. |
+| **Possible Antipatterns**           | 2, 5, 8 |
+| **Caching + Retrieving strategy**   | Strategy 2 from the team's list |
+| **Storage Type**                    | 3.b – Structured local database (SQLite for Flutter) |
+| **Stored data type**                | Product IDs queued for deletion (`pendingDeletions`) |
 
 # Local storage strategy(ies)
 
