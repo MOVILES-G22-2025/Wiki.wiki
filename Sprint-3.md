@@ -264,12 +264,15 @@ This multi-threading strategy was used for the next features:
 This strategy uses Kotlin coroutines within a HomeScreenViewModel to asynchronously retrieve product data and perform search filtering. All network and data fetching operations are launched using viewModelScope to ensure proper lifecycle handling. Dispachers.IO is implicitly used in suspend functions from the ProductRepository, keeping the main thread free for UI interactions. A debounce strategy is applied to the search query using StateFlow, reducing unnecessary calls while typing. 
 
 **HomeScreenViewModel**
+
 ![image](https://github.com/user-attachments/assets/c3a01eae-4858-4929-b4fe-c6ac0bff1242)
 
 **DataLayerFacade**
+
 ![image](https://github.com/user-attachments/assets/5667bd2a-2186-4a31-b4c3-9c16657810a3)
 
 **ProductRepository**
+
 ![image](https://github.com/user-attachments/assets/96c62704-697b-4a9c-9968-0da21cd65051)
 ![image](https://github.com/user-attachments/assets/48cded88-b976-4ed0-96c5-46b267b1a772)
 
@@ -279,9 +282,11 @@ Following the same logic explained for "Product Retrieval and Searching Filterin
 Implemented by: Sara Benavides Mora
 
 **HomeScreenViewModel**
+
 ![image](https://github.com/user-attachments/assets/c08e86ac-f069-408e-afad-8f26c9210d57)
 
 **ProductRepository**
+
 ![image](https://github.com/user-attachments/assets/b667ff54-afc9-46c6-94d3-bea30bd32965)
 
 ### **3.Favorite Product Filtering with Coroutines and Debounce Mechanism**
@@ -290,6 +295,7 @@ This strategy is implemented in FavoritesScreenModel using coroutines and StateF
 Implemented by: Sara Benavides Mora
 
 **FavoritesScreenViewModel**
+
 ![image](https://github.com/user-attachments/assets/e01c1050-ef36-4729-8867-0a615e3bed71)
 
 # Caching strategy(ies)
