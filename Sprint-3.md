@@ -461,4 +461,4 @@ Based on our architecture, which separates responsibilities across the View, Vie
 
 
 # Ethics video
-[Ethics Video S3](https://youtu.be/663PK3g2GgQ)
+[Ethics Video S3 G22](https://youtu.be/Em-u9eoFitM)
