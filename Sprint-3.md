@@ -245,14 +245,14 @@ void _clearImagesWorker(Map<String, dynamic> args) async {
 ## **Kotlin**
 
 ### **Coroutines**
-In our kotlin app, coroutines are used as the primary multi-threading strategy to handle asynchronous operations such as network requests and database interactions efficiently. By leveraging suspend functions and coroutine scopes like viewModelScope, the app ensures that long-running task, such as fetching products from Firestore, are exectuted off the main thread, preventing UI freezes and improving responsiveness. The use of withContext(Dispatchers.IO) explicitly delegates these operations to the I/O thread pool, which is optimized for blocking tasks like reading from or writing to a database. This coroutine-based approach simplifies concurrency management, ensures lifecycle awareness, and maintains a smooth user experience. The ProductRepository class makes extensive use of suspend functions and await() calls from kotlinx-coroutines-play-services to interact with Firebase Firestore and Firebase Auth. These operations are executed off the main thread, leveraging Dispatchers.IO under the hood. 
+In our kotlin app, coroutines are used as the primary multi-threading strategy to handle asynchronous operations such as network requests and database interactions efficiently. By leveraging suspend functions and coroutine scopes like viewModelScope, the app ensures that long-running task, such as fetching products from Firestore, are exectuted off the main thread, preventing UI freezes and improving responsiveness. The use of withContext(Dispatchers.IO) explicitly delegates these operations to the I/O thread pool, which is optimized for blocking tasks like reading from or writing to a database. 
+
+This coroutine-based approach simplifies concurrency management, ensures lifecycle awareness, and maintains a smooth user experience. The ProductRepository class makes extensive use of suspend functions and await() calls from kotlinx-coroutines-play-services to interact with Firebase Firestore and Firebase Auth. These operations are executed off the main thread, leveraging Dispatchers.IO under the hood. 
 
 This multi-threading strategy was used for the next features: 
 
 ### **1. Product Retrieval and Searching Filtering Using Coroutines**
 This strategy uses Kotlin coroutines within a HomeScreenViewModel to asynchronously retrieve product data and perform search filtering. All network and data fetching operations are launched using viewModelScope to ensure proper lifecycle handling. Dispachers.IO is implicitly used in suspend functions from the ProductRepository, keeping the main thread free for UI interactions. A debounce strategy is applied to the search query using StateFlow, reducing unnecessary calls while typing. 
-
-Implemented by: Sara Benavides Mora
 
 **HomeScreenViewModel**
 ![image](https://github.com/user-attachments/assets/c3a01eae-4858-4929-b4fe-c6ac0bff1242)
