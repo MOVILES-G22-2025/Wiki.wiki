@@ -50,7 +50,7 @@
 | No. |  Question | Implemented by |
 | - | - | - |
 | 1 | What product categories have the highest search-to-purchase drop-off rates? |  |
-| 2 | Which times of the semester see the highest demand for second-hand academic materials? CAMBIARLA |  |
+| 2 | At what times during the semester do students from a specific program create the most academic products | Mateo Calderón |
 
 ### Type 5 
 
