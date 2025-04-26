@@ -165,4 +165,4 @@ The features implemented in this sprint were:
 
 # Ethics Video
 
-[Ethics Video S2 G22](https://youtu.be/2I8Y0C4WZuc)
+[Ethics Video S2 G22](https://youtu.be/Em-u9eoFitM)
