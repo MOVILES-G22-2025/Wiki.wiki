@@ -54,14 +54,28 @@
 
 ### Type 5 
 
-| No. |  Question | Implemented by |
+| What is saved? |  Why is it saved? | Where is it saved? |
 | - | - | - |
-| 1 | What app sections have the highest user engagement, and do these align with high-value ad placements? |  |
-| 2 | What are the top 3 points in the user journey where users drop-off, and what factors contribute to disengagement? |  |
+| User credentials | Saved to ensure the user remains authenticated and to manage their session. It helps provide a seamless experience without the need to log in repeatedly, improving security and usability | **local**: Flutter secure storage  
+ **remote**: Firebase auth |
+| Favorite products | Saved to allow users to keep track of products they like, making it easy to access them in future sessions. This provides a more personalized experience, allowing users to revisit their favorite items without reselecting them | **local**: Hive  
+ **remote**: Firestore |
+| User data | It is used to store important personal information, such as name, major, and semester, which helps the user to change this information and have it readily available. | **local**: SQL BD  
+ **remote**: Firestore |
+| Products | It is stored to retain product details, ensure they are displayed correctly, and allow interaction with them. | SQL DB  
+ **remote**: Firestore |
+| Draft products to be published | Saved to let users work on their products before publishing them, enabling them to save progress and continue later. It also allows for reviewing or editing drafts before finalizing the product. | SQL DB  
+  **remote**: Firestore (after confirmantion) |
+| featured categories per hour | Saved to dynamically show the most relevant categories based on hourly data or user interaction, helping provide up-to-date, personalized content.  | **local**: Hive  
+  **remote**: Firestore |
 
 # Eventual connectivity strategy(ies)
 
 # Local storage strategy(ies)
+
+| No. |  Question | Implemented by |
+| - | - | - |
+| 1 | Which features are used less than twice a month on average? | Luisa Hernández |
 
 # Multi-threading/concurrency strategy(ies)
 
