@@ -63,6 +63,14 @@ The second Type 4 business question was changed since the one defined in Sprint 
 
 # Eventual connectivity strategy(ies)
 
+# Storage Options for SeneMarket (Flutter - 3)
+
+| Option | Used | Purpose |
+|:--|:--|:--|
+| **a. SQLite** | ✅ | Save structured data such as products, drafts, and user information for offline availability. |
+| **b. Hive** | ✅ | Store lightweight data like favorite products and featured categories for fast local access. |
+| **c. Flutter Secure Storage** | ✅ | Securely store sensitive data such as user authentication credentials. |
+
 ## Caching and Retrieving Strategy Options
 
 | # | Strategy |
@@ -89,7 +97,7 @@ The second Type 4 business question was changed since the one defined in Sprint 
 | **System response**                | Automatically save the partial product data locally as a draft, including any images and entered fields, so the user can recover it later in the "My Drafts" section without losing progress. |
 | **Possible Antipatterns**          | 1, 6 |
 | **Caching + Retrieving strategy**  | Strategy 4 and 3 from the team's list |
-| **Storage Type**                   | 3.b – Local SQL database (SQLite with sqflite) |
+| **Storage Type**                   | 3.a – Local SQL database (SQLite with sqflite) |
 | **Stored data type**               | Object structure `<DraftProduct>` (fields: name, description, category, price, imagePaths) |
 
 | **Id connectivity scenario**       | 3 |
@@ -98,7 +106,7 @@ The second Type 4 business question was changed since the one defined in Sprint 
 | **System response**                | The product is saved locally as a pending publication. Once an internet connection is detected, the app automatically uploads the product data and associated images to Firebase without requiring additional user action. |
 | **Possible Antipatterns**          | 1, 3, 6 |
 | **Caching + Retrieving strategy**  | Strategy 4 and 2 from the team's list |
-| **Storage Type**                   | 3.b – Local SQL database (SQLite with sqflite) for metadata + local storage for image files |
+| **Storage Type**                   | 3.a – Local SQL database (SQLite with sqflite) for metadata + local storage for image files |
 | **Stored data type**               | Object structure `<PendingProduct>` (fields: name, description, category, price, imagePaths, syncStatus) |
 
 | **Id connectivity scenario**       | 4 |
@@ -107,7 +115,7 @@ The second Type 4 business question was changed since the one defined in Sprint 
 | **System response**                | The app saves the updated user data locally. When connectivity is restored, the changes are automatically synchronized with Firestore, updating the user's document in the database. |
 | **Possible Antipatterns**          | 2, 5, 7 |
 | **Caching + Retrieving strategy**  | Strategy 3 from the team's list |
-| **Storage Type**                   | 3.b – Structured local database (SQLite for Flutter) |
+| **Storage Type**                   | 3.a – Structured local database (SQLite for Flutter) |
 | **Stored data type**               | Updated user profile fields pending synchronization (`pendingProfileUpdates`) |
 
 | **Id connectivity scenario**       | 5 |
@@ -116,8 +124,53 @@ The second Type 4 business question was changed since the one defined in Sprint 
 | **System response**                | The app marks the product for deletion locally. When the device reconnects to the internet, the pending deletion is synchronized with Firestore, and the product is removed from the database. |
 | **Possible Antipatterns**           | 2, 5, 8 |
 | **Caching + Retrieving strategy**   | Strategy 2 from the team's list |
-| **Storage Type**                    | 3.b – Structured local database (SQLite for Flutter) |
+| **Storage Type**                    | 3.a – Structured local database (SQLite for Flutter) |
 | **Stored data type**                | Product IDs queued for deletion (`pendingDeletions`) |
+
+| **Id connectivity scenario**       | 6 |
+|------------------------------------|---|
+| **Event description**              | The app dynamically shows featured categories every hour based on user clicks. If the user is offline, the last synchronized featured categories must still be displayed. |
+| **System response**                | Retrieve the latest cached featured categories stored locally in Hive. When the connection is restored, fetch updated data from Firestore and refresh the local cache. |
+| **Possible Antipatterns**           | 1, 4 |
+| **Caching + Retrieving strategy**   | Strategy 5 and 3 from the team's list |
+| **Storage Type**                   | 3.b – Local NoSQL database (Hive) |
+| **Stored data type**                | Key-value `<hour, featuredCategory>` dictionary |
+
+| **Id connectivity scenario**       | 7 |
+|------------------------------------|---|
+| **Event description**              | The user edits the details of a product they have created (e.g., updates the name, description, or price) while offline. |
+| **System response**                | The app saves the edited product information locally as a pending update. When connectivity is restored, the pending changes are automatically synchronized with Firestore, updating the product document. |
+| **Possible Antipatterns**           | 2, 5, 6 |
+| **Caching + Retrieving strategy**   | Strategy 4 and 3 from the team's list |
+| **Storage Type**                   | 3.a – Structured local database (SQLite for Flutter) |
+| **Stored data type**                | Edited product object with fields and a `pendingUpdate` flag (`<PendingEditedProduct>`) |
+
+| **Id connectivity scenario**       | 8 |
+|------------------------------------|---|
+| **Event description**              | The user tries to log in while offline. |
+| **System response**                | The app retrieves the securely stored authentication credentials (token/session) using Flutter Secure Storage. If a valid token exists and is not expired, the user can access offline features; otherwise, login is denied until the connection is restored. |
+| **Possible Antipatterns**           | 1, 6 |
+| **Caching + Retrieving strategy**   | Strategy 1 and 5 from the team's list |
+| **Storage Type**                   | 3.c – Flutter Secure Storage |
+| **Stored data type**                | Secure token/session credentials (`accessToken`, `refreshToken`, expirationTime) |
+
+| **Id connectivity scenario**       | 9 |
+|------------------------------------|---|
+| **Event description**              | The user explores and applies filters on the marketplace (e.g., by category, price, or recency) while offline. |
+| **System response**                | The app uses the last successfully fetched products and applies the user's selected filters locally over the cached dataset, ensuring the user can still "search" and "filter" products without needing an active connection. |
+| **Possible Antipatterns**           | 1, 4, 5 |
+| **Caching + Retrieving strategy**   | Strategy 1 and 5 from the team's list |
+| **Storage Type**                   | 3.b – Local NoSQL (Hive) |
+| **Stored data type**                | Cached list of products (`cachedProducts`) and the selected filter criteria (`cachedFilters`) |
+
+| **Id connectivity scenario**       | 10 |
+|------------------------------------|---|
+| **Event description**              | The user sends a chat message to another user, but the device loses internet connection immediately after pressing "Send". |
+| **System response**                | The message is stored locally in a pending queue. When internet connectivity is restored, the app automatically attempts to send all queued messages to Firestore, ensuring the conversation flow remains intact without user intervention. |
+| **Possible Antipatterns**           | 1, 3, 5 |
+| **Caching + Retrieving strategy**   | Strategy 5 (Cache then network) and 4 (Cached on network response) |
+| **Storage Type**                   | 3.b – Local NoSQL (Hive) |
+| **Stored data type**                | List of pending chat messages (`pendingMessages`) with fields like: senderId, receiverId, timestamp, and content |
 
 # Local storage strategy(ies)
 
