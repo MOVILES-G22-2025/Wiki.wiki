@@ -63,6 +63,7 @@
 
 # Local storage strategy(ies)
 
+Considering the crucial role of local storage in managing data on the device, it ensures that, in the event of a loss of connectivity, the information necessary for the operation of the app is available and does not affect the user experience. This ensures the continuity of the functionality of the applications even under offline conditions. Storage strategies were also selected that were aligned with the types of data to be saved, which was crucial in choosing the most appropriate structure. This choice not only facilitated CRUD processes, but also allowed the stored information to be easily accessible and used within the application, maximizing efficiency and performance. The following are the local storage strategies implemented:
 
 | What is saved? |  Why is it saved? | Where is it saved? |
 | - | - | - |
