@@ -318,9 +318,9 @@ Implement a method `clearEditedImagesFromCache` to remove specific images from t
 - Lower data usage: Avoids redundant downloads.
 - Better UX: Users experience smooth scrolling and reduced loading spinners.
 
-## Kotlin
+## **Kotlin**
 
-###LRU
+### **LRU**
 In our Kotlin application, an LRU (Least Recently Used) caching strategy is employed for loading product images efficiently. This approach ensures that the most frequently accessed images are kept in memory, while older, less-used images are evicted when the cache reaches its capacity. By leveraging LRU caching, implemented by the library of Coil, the app minimizes redundant network requests and accelerates image loading times, especially when users scroll throug product lists or revisit previosly viewed items. This improves overall performance and provides a smoother, more responsive user experience, particularly in resource-constrained environments.
 
 Based on our architecture, which separates responsibilities across the View, ViewModel, DataLayerFacade, and Repository layers, the implementation of an LRU caching strategy is applied specifically at the View layer, where images are loaded for product display. The image caching is handled using the Coil library, which internally leverages an LRU cache mechanism to store and reuse image bitmaps efficiently. This ensures that frequently accessed product images, such as those shown on the Home screen, Favorites, or as search results, are quickly loaded from memory instead of being re-downloaded from the network, resulting in faster performance and reduced data usage. In the UI, product images are loaded using Coil’s AsyncImage composable. The next example applies for every section of the app where the product image is shown such as HomeScreen, ProductDetailScreen and FavoritesScreen.
