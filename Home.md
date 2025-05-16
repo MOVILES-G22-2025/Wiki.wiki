@@ -28,3 +28,6 @@ Welcome to the Wiki of our group!
 
 ## Sprint 3
 * [Sprint 3](https://github.com/MOVILES-G22-2025/Wiki/wiki/Sprint-3)
+
+## Sprint 4
+* [Sprint 4](https://github.com/MOVILES-G22-2025/Wiki/wiki/Sprint-4)
