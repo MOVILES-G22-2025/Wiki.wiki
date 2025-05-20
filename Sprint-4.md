@@ -1,1 +1,5 @@
-SP 4 page
+# Value proposition of Senemarket
+
+# Micro-optimization strategies
+
+# New Features
