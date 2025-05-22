@@ -1,4 +1,63 @@
+### Sprint 2
+
+* User authentication (sign in and sign up) requesting Uniandes email and additional students data.
+* Add a product for sale with its respective information using the phone's camera sensor and accessing the photo gallery.
+* List of available products with their respective details (name, description, images and seller).
+* Personalized filter recommendations by category based on user searches and clicks.
+* Efficient product search based on product name and description.
+* Personalized notifications when a user's favorite product drops in price.
+
+### Sprint 3
+
+* Product recommendations during key periods of university.
+* Profile page with routes to favorite products and products published by the user with the option to edit or delete that product.
+* List of the user's favorite products.
+* Chat page for communication between seller and buyer of a product.
+* Personalized notifications to inform the user about updates on active listings.
 # Value proposition of Senemarket
+
+### Sprint 4
+
+# Business questions (BQs)
+
+### Type 1
+
+| No. |  Question | Implemented by |
+| - | - | - |
+|  1| How many users create an account and log in per week? | Already implemented in Sprint 2 |
+|  2| What are the busy hours for the marketplace usage? | Already implemented in Sprint 2 |
+
+### Type 2 
+
+| No. |  Question | Implemented by |
+| - | - | - |
+| 1 | Which filters should be suggested to the user based on their past searches? | Already implemented in Sprint 2 |
+| 2 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Already implemented in Sprint 2 |
+| 3 | Are there new messages or updates on an active listing? | Already implemented in Sprint 3 |
+
+### Type 3 
+
+| No. |  Question | Implemented by |
+| - | - | - |
+| 1 | Which features are used less than twice a month on average? |Already implemented in Sprint 3 |
+| 2 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Already implemented in Sprint 2 |
+| 3 | What percentage of users enable push notifications, and do they interact with them? | Already implemented in Sprint 2 |
+| 4 | How frequently do users use the in-app messaging feature, and does it impact transaction completion rates? | Already implemented in Sprint 3 |
+
+### Type 4 
+
+| No. |  Question | Implemented by |
+| - | - | - |
+| 1 | What types of products are most frequently favorited by students from specific academic programs? | Already implemented in Sprint 3 |
+| 2 | At what times during the semester do students from a specific program create the most academic products | Already implemented in Sprint 3 |
+
+The second Type 4 business question was changed since the one defined in Sprint 1 was not convenient since we have only one category per product.
+
+### Type 5 
+
+| No. |  Question | Implemented by |
+| - | - | - |
+| 1 | Which features are used less than twice a month on average? | Already implemented in Sprint 3 |
 
 # Micro-optimization strategies
 
