@@ -52,7 +52,7 @@ No. 11 Type 4 business question was changed since the one defined in Sprint 1 wa
 | - | - | - | - |
 | 1 |  |  | Sara Benavides |
 | 2 |  |  | Luisa Hernández |
-| 3 |  |  | Daniela Castrillón |
+| 3 | 3 | How did the authentication success rate and weekly user retention change after implementing the verification code? | Daniela Castrillón |
 | 4 |  |  | Juan Jose Cediel |
 | 5 |  |  | Mateo Calderón |
 
