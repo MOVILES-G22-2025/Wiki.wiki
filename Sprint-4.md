@@ -14,9 +14,10 @@
 * List of the user's favorite products.
 * Chat page for communication between seller and buyer of a product.
 * Personalized notifications to inform the user about updates on active listings.
-# Value proposition of Senemarket
 
 ### Sprint 4
+
+# Value proposition of Senemarket
 
 # Business questions (BQs)
 
