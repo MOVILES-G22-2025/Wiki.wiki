@@ -19,9 +19,9 @@
 
 ### Sprint 4
 
-* Rate and view a user's profile.
+* View public profiles and rate others after a completed transaction.
 * Complete the purchase of a product.
-* Verification code via email (OTP).
+* Adds a second authentication step by sending a time-limited code to the user’s Uniandes email (OTP).
 
 # Value proposition of Senemarket
 
