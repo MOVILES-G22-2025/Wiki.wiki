@@ -19,6 +19,8 @@
 
 # Value proposition of Senemarket
 
+SeneMarket is a university-exclusive marketplace designed to support both students and certified campus vendors by providing a structured and reliable platform for buying and selling a wide variety of products, from academic materials to snacks, desserts, phone cases, and more. It promotes a circular economy and waste reduction. Leveraging its context-aware smart features, the platform adapts to the university calendar, prioritizing exam materials during exam weeks and academic supplies. Additionally, it optimizes product visibility based on time-of-day patterns, promoting food vendors during peak meal times and class transitions to maximize convenience for buyers and sellers. By ensuring a secure and trusted environment with verified university-affiliated sellers, SeneMarket enhances accessibility, boosts small student-led businesses, and fosters a dynamic, campus-focused economy tailored to the real-time needs of the community. So SeneMarket offers a trusted environment, cost-effective, sustinable and user-friendly solution tailored to the academic community's needs.
+
 # Business questions (BQs)
 
 ### Type 1
