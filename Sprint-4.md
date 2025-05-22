@@ -27,46 +27,26 @@ SeneMarket is a university-exclusive marketplace designed to support both studen
 
 # Business questions (BQs)
 
-### Type 1
+### Sprint 2 and 3
 
-| No. |  Question | Implemented by |
-| - | - | - |
-|  1| How many users create an account and log in per week? | Already implemented in Sprint 2 |
-|  2| What are the busy hours for the marketplace usage? | Already implemented in Sprint 2 |
+| No. |  Type | Question | Implemented in |
+| - | - | - | - |
+| 1 | 1 | How many users create an account and log in per week? | Sprint 2 |
+| 2 | 1 | What are the busy hours for the marketplace usage? | Sprint 2 |
+| 3 | 2 | Which filters should be suggested to the user based on their past searches? | Sprint 2 |
+| 4 | 2 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Sprint 2 |
+| 5 | 2 | Are there new messages or updates on an active listing? | Sprint 3 |
+| 6 | 3 | Which features are used less than twice a month on average? | Sprint 3 |
+| 7 | 3 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Sprint 2 |
+| 8 | 3 | What percentage of users enable push notifications, and do they interact with them? | Sprint 2 |
+| 9 | 3 | How frequently do users use the in-app messaging feature, and does it impact transaction completion rates? | Sprint 3 |
+| 10 | 4 | What types of products are most frequently favorited by students from specific academic programs? | Sprint 3 |
+| 11 | 4 | At what times during the semester do students from a specific program create the most academic products | Sprint 3 |
+| 12 | 5 | Which features are used less than twice a month on average? | Sprint 3 |
 
-### Type 2 
+No. 11 Type 4 business question was changed since the one defined in Sprint 1 was not convenient since we have only one category per product.
 
-| No. |  Question | Implemented by |
-| - | - | - |
-| 1 | Which filters should be suggested to the user based on their past searches? | Already implemented in Sprint 2 |
-| 2 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Already implemented in Sprint 2 |
-| 3 | Are there new messages or updates on an active listing? | Already implemented in Sprint 3 |
-
-### Type 3 
-
-| No. |  Question | Implemented by |
-| - | - | - |
-| 1 | Which features are used less than twice a month on average? |Already implemented in Sprint 3 |
-| 2 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Already implemented in Sprint 2 |
-| 3 | What percentage of users enable push notifications, and do they interact with them? | Already implemented in Sprint 2 |
-| 4 | How frequently do users use the in-app messaging feature, and does it impact transaction completion rates? | Already implemented in Sprint 3 |
-
-### Type 4 
-
-| No. |  Question | Implemented by |
-| - | - | - |
-| 1 | What types of products are most frequently favorited by students from specific academic programs? | Already implemented in Sprint 3 |
-| 2 | At what times during the semester do students from a specific program create the most academic products | Already implemented in Sprint 3 |
-
-The second Type 4 business question was changed since the one defined in Sprint 1 was not convenient since we have only one category per product.
-
-### Type 5 
-
-| No. |  Question | Implemented by |
-| - | - | - |
-| 1 | Which features are used less than twice a month on average? | Already implemented in Sprint 3 |
-
-### BQ Sprint 4
+### Sprint 4
 
 | No. |  Type | Question | Implemented by |
 | - | - | - | - |
@@ -85,3 +65,5 @@ The second Type 4 business question was changed since the one defined in Sprint 
 # Multi-threading strategy(ies)
 
 # Caching strategy(ies)
+
+# Ethics video
