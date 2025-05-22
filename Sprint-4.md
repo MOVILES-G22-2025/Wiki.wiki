@@ -1,3 +1,5 @@
+# List of features
+
 ### Sprint 2
 
 * User authentication (sign in and sign up) requesting Uniandes email and additional students data.
@@ -19,7 +21,7 @@
 
 * Rate and view a user's profile.
 * Complete the purchase of a product.
-* Verification code when the user logs in.
+* Verification code via email (OTP).
 
 # Value proposition of Senemarket
 
@@ -62,7 +64,41 @@ No. 11 Type 4 business question was changed since the one defined in Sprint 1 wa
 
 # Local storage strategy(ies)
 
-# Multi-threading strategy(ies)
+### Flutter
+
+Considering the essential role of local storage in managing on-device data, its implementation is key to ensuring that, in scenarios of network unavailability, the application can continue functioning without disrupting the user experience. By maintaining access to critical data offline, the app guarantees continuity of its core functionalities under varying connectivity conditions.
+
+The selection of local storage strategies was guided by the specific characteristics and persistence requirements of each data type. This alignment allowed for the adoption of the most suitable data structures (ranging from key-value stores to relational databases and secure storage) optimizing performance, reliability and scalability.
+
+This deliberate approach not only simplified CRUD operations, but also ensured that stored data remained easily accessible and seamlessly integrated within the app’s runtime logic. As a result, performance was enhanced, data integrity was preserved and the overall responsiveness of the application was maintained.
+
+The following table presents the local storage strategies implemented across different features, outlining what is stored, the rationale behind its storage and the corresponding storage mechanism used.
+
+Feature | What is saved? |  Why is it saved? | Where is it saved? |
+| - | - | - | - |
+| Verification code via email (OTP) | OTP code (6 digits) | The code is stored locally to allow the app to validate the user's input without needing to make another network request. This ensures that the verification step can be completed even when the device temporarily loses connectivity after the code is sent. It also supports retry mechanisms, avoids unnecessary code regenerations and allows the system to provide user feedback (for example, incorrect or expired code). | **local**: Hive (Flutter key-value DB) **remote**: Firebase auth |
+| Verification code via email (OTP) | Timestamp of generation | The timestamp is stored to control the validity window of the OTP (for example, 5 minutes). This ensures that the code cannot be reused indefinitely and prevents security risks such as code leakage or brute-force guessing. It also enables the app to provide a live countdown timer and automatically invalidate the OTP after expiration, enhancing both user experience and security. | **local**: Hive **remote**: Firebase |
+| Verification code via email (OTP) | Email sent flag | This flag is used to indicate whether the email was successfully sent. It prevents duplicate sends and allows the system to reattempt email delivery only when necessary (for example, when connectivity is restored). This reduces unnecessary API calls to the email service and ensures system resilience in cases of intermittent internet connectivity. | **local**: Hive **remote**: Firebase |
+
+# Multi-threading/concurrency strategy(ies)
+
+### Flutter
+
+In Flutter, concurrency plays a fundamental role in maintaining a responsive and performant user interface by allowing asynchronous operations to execute without blocking the main UI thread. Although Flutter apps run in a single-threaded environment by default, Dart provides several mechanisms for managing concurrent tasks effectively.
+
+The multi-threading/concurrency strategy chosen for each feature was based on:
+
+* The nature and duration of the task.
+* The need for real-time updates.
+* The potential impact on performance or responsiveness.
+* The ability to recover in the presence of delays, retries or background processing.
+
+Below are the main concurrency mechanisms used in the app.
+
+| Feature | Task | Strategy used | Why it was used? |
+| - | - | - | - |
+| Verification code via email (OTP) | Code generation and delivery | Future with handle + Future with async/await | Used to execute asynchronous tasks such as generating the OTP, storing it in local storage and sending it via HTTP to a Firebase Cloud Function. The handler structure is used in conjunction with a connectivity listener to defer the email-sending task when the device is offline. This ensures that the code delivery is retried automatically once connectivity is restored, without blocking the main thread. |
+| Verification code via email (OTP) | Countdown Timer | Stream | A stream is created using Timer.periodic to track the remaining validity time of the OTP in real time. This enables the UI to display a live countdown and automatically invalidate the code after 5 minutes. This approach avoids polling or blocking the main thread and provides reactive updates to the verification screen. |
 
 # Caching strategy(ies)
 
