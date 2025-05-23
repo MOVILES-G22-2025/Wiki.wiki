@@ -22,6 +22,7 @@
 * View the seller's profile and rate them after a completed transaction.
 * Complete the purchase of a product.
 * Adds a second authentication step by sending a time-limited code to the user’s Uniandes email (OTP) for verify login.
+* Personalized notifications to inform the user about new messages on a chat.
 
 # Value proposition of Senemarket
 
