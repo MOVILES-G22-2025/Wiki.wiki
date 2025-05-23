@@ -122,7 +122,7 @@ Below are the main concurrency mechanisms used in the app.
 | Feature | Task | Strategy used | Why it was used? |
 | - | - | - | - |
 | Verification code via email (OTP) | Code generation and delivery | Future with handle + Future with async/await | Used to execute asynchronous tasks such as generating the OTP, storing it in local storage and sending it via HTTP to a Firebase Cloud Function. The handler structure is used in conjunction with a connectivity listener to defer the email-sending task when the device is offline. This ensures that the code delivery is retried automatically once connectivity is restored, without blocking the main thread. |
-| Verification code via email (OTP) | Countdown Timer | Stream | A stream is created using Timer.periodic to track the remaining validity time of the OTP in real time. This enables the UI to display a live countdown and automatically invalidate the code after 5 minutes. This approach avoids polling or blocking the main thread and provides reactive updates to the verification screen. |
+| Verification code via email (OTP) | Countdown timer | Stream | A stream is created using Timer.periodic to track the remaining validity time of the OTP in real time. This enables the UI to display a live countdown and automatically invalidate the code after 5 minutes. This approach avoids polling or blocking the main thread and provides reactive updates to the verification screen. |
 
 # Caching strategy(ies)
 
