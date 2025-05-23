@@ -126,4 +126,29 @@ Below are the main concurrency mechanisms used in the app.
 
 # Caching strategy(ies)
 
+## Flutter
+
+### Seller Profile Image Caching with `cached_network_image`
+
+A caching approach that fetches the seller’s avatar from the network and stores it locally on the device to prevent redundant downloads and accelerate load times.
+
+To optimize performance and minimize data usage, SeneMarket applies this mechanism to seller profile pictures using the `cached_network_image` plugin backed by `flutter_cache_manager`. Once an avatar is downloaded, it’s instantly available on subsequent views.
+
+**Libraries used**
+
+- `cached_network_image`: Loads and displays images from the network with automatic caching.  
+- `flutter_cache_manager`: Provides advanced file caching management; used internally by `cached_network_image` and extended here for profile images.
+
+**Modified and added files for profile image caching**
+
+| File                         | Type    | Description                                                                                         |
+|------------------------------|---------|-----------------------------------------------------------------------------------------------------|
+| `custom_cache_manager.dart`  | Edited  | Extended to include a separate cache key and a 30-day stale period for profile images.              |
+| `seller_profile_image.dart`  | Added   | New widget that wraps `CachedNetworkImage` to display seller avatars using the custom cache manager. |
+| `seller_profile_page.dart`   | Edited  | Replaced `Image.network` with `SellerProfileImage` to enable caching on the profile screen.          |
+| `edit_profile_viewmodel.dart`| Edited  | Calls `cacheManager.removeFile(...)` when the user uploads a new profile picture.                    |
+| `edit_profile_page.dart`     | Edited  | Clears outdated cache and displays the updated avatar via `CachedNetworkImage`.                      |
+
+> With this setup, seller profile images load faster and consume less data, delivering a consistently improved user experience across the app.
+
 # Ethics video
