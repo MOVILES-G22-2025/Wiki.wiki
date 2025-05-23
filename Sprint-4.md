@@ -35,18 +35,18 @@ Moreover, SeneMarket suggests personalized filters for each user based on past s
 
 | No. |  Type | Question | Implemented in |
 | - | - | - | - |
-| 1 | 1 | How many users create an account and log in per week? | Sprint 2 |
-| 2 | 1 | What are the busy hours for the marketplace usage? | Sprint 2 |
-| 3 | 2 | Which filters should be suggested to the user based on their past searches? | Sprint 2 |
-| 4 | 2 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Sprint 2 |
-| 5 | 2 | Are there new messages or updates on an active listing? | Sprint 3 |
-| 6 | 3 | Which features are used less than twice a month on average? | Sprint 3 |
-| 7 | 3 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Sprint 2 |
-| 8 | 3 | What percentage of users enable push notifications, and do they interact with them? | Sprint 2 |
-| 9 | 3 | How frequently do users use the in-app messaging feature, and does it impact transaction completion rates? | Sprint 3 |
-| 10 | 4 | What types of products are most frequently favorited by students from specific academic programs? | Sprint 3 |
-| 11 | 4 | At what times during the semester do students from a specific program create the most academic products | Sprint 3 |
-| 12 | 5 | Which features are used less than twice a month on average? | Sprint 3 |
+| **1** | 1 | How many users create an account and log in per week? | Sprint 2 |
+| **2** | 1 | What are the busy hours for the marketplace usage? | Sprint 2 |
+| **3** | 2 | Which filters should be suggested to the user based on their past searches? | Sprint 2 |
+| **4** | 2 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Sprint 2 |
+| **5** | 2 | Are there new messages or updates on an active listing? | Sprint 3 |
+| **6** | 3 | Which features are used less than twice a month on average? | Sprint 3 |
+| **7** | 3 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Sprint 2 |
+| **8** | 3 | What percentage of users enable push notifications, and do they interact with them? | Sprint 2 |
+| **9** | 3 | How frequently do users use the in-app messaging feature, and does it impact transaction completion rates? | Sprint 3 |
+| **10** | 4 | What types of products are most frequently favorited by students from specific academic programs? | Sprint 3 |
+| **11** | 4 | At what times during the semester do students from a specific program create the most academic products | Sprint 3 |
+| **12** | 5 | Which features are used less than twice a month on average? | Sprint 3 |
 
 No. 11 Type 4 business question was changed since the one defined in Sprint 1 was not convenient since we have only one category per product.
 
@@ -54,15 +54,37 @@ No. 11 Type 4 business question was changed since the one defined in Sprint 1 wa
 
 | No. |  Type | Question | Implemented by |
 | - | - | - | - |
-| 1 |  |  | Sara Benavides |
-| 2 |  |  | Luisa Hernández |
-| 3 | 3 | How did the authentication success rate and weekly user retention change after implementing the verification code? | Daniela Castrillón |
-| 4 |  |  | Juan Jose Cediel |
-| 5 |  |  | Mateo Calderón |
+| **1** |  |  | Sara Benavides |
+| **2** |  |  | Luisa Hernández |
+| **3** | 3 | How did the authentication success rate and weekly user retention change after implementing the verification code? | Daniela Castrillón |
+| **4** |  |  | Juan Jose Cediel |
+| **5** |  |  | Mateo Calderón |
 
 # Micro-optimization strategies
 
 # Eventual connectivity strategy(ies)
+
+### Caching and retrieving strategy options
+
+| No. | Strategy |
+|:-|:---------|
+| 1 | Cache, falling back to network |
+| 2 | Network only |
+| 3 | Network falling back to cache |
+| 4 | Cached on network response |
+| 5 | Cache then network |
+| 6 | Generic fallback |
+
+### Eventual connectivity scenarios
+
+| **ID eventual connectivity scenario**       | 1 |
+| - | - |
+| **Event description** | The user successfully logs in or registers with their email and password, but loses internet connection before the OTP email can be sent. |
+| **System response** | The app generates and stores the OTP code and timestamp locally. A flag is also saved to indicate that the email has not been sent. A listener from connectivity_plus monitors the network status. Once internet is restored, the app automatically attempts to resend the OTP email via the Firebase Cloud Function, without requiring any user intervention. |
+| **Possible antipatterns** | 2 (forcing the user to manually retry), 5 (not verifying email status before resending) |
+| **Caching and retrieving strategy** | 1, 5 |
+| **Storage type** | Local NoSQL (Hive) |
+| **Stored data type** | Key-value pair with fields: `otpCode`, `timestamp`, `pendingSend: true` |
 
 # Local storage strategy(ies)
 
