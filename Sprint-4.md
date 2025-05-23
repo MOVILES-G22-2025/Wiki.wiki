@@ -91,7 +91,7 @@ No. 11 Type 4 business question was changed since the one defined in Sprint 1 wa
 | - | - |
 | **Event description** | The user wants to see a seller information (career or semester), but is not connected to the internet before clicking on the view seller option |
 | **System response** | The application consults the local database with the information of the users, there it brings the fields to load the information on the screen of the seller, so that the user is not affected at any time by his purchase or the fact that he wants information from the seller. |
-| **Possible antipatterns** | 4.5 (Lost text) |
+| **Possible antipatterns** | 4.3 (Lost Functionality), 4.5 (Lost text) |
 | **Caching and retrieving strategy** | 1, 5 |
 | **Storage type** | Local SQLite |
 | **Stored data type** | Table in the database with user data |
