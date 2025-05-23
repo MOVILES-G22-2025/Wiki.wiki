@@ -58,7 +58,7 @@ No. 11 Type 4 business question was changed since the one defined in Sprint 1 wa
 | **2** |  |  | Luisa Hernández |
 | **3** | 3 | How did the authentication success rate and weekly user retention change after implementing the verification code? | Daniela Castrillón |
 | **4** |  |  | Juan Jose Cediel |
-| **5** |  |  | Mateo Calderón |
+| **5** | 3 | What is the total number of searches performed in the search bar per day? and what is their effect on product purchases? | Mateo Calderón |
 
 # Micro-optimization strategies
 
