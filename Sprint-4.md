@@ -62,6 +62,161 @@ No. 11 Type 4 business question was changed since the one defined in Sprint 1 wa
 
 # Micro-optimization strategies
 
+### Flutter
+
+This section documents key micro-optimization strategies applied to improve performance in the Senemarket Flutter app. These include UI rebuild reduction, resource-efficient widget reuse and smarter data handling.
+
+Strategy | Objective | Affected component or class | Justification  |
+| - | - | - | - |
+| Memoization / caching for heavy logic | Reduce recomputation of expensive operations | `HomePage`, Firestore filters | Caching the results of expensive filters or queries when the inputs don't change with each render. This saves CPU and bandwidth. |
+| Debounce search inputs | Prevent excessive API/filter calls | `SearchBar`, `ProductSearchViewModel` | Reducing the number of searches triggered while the user types. Reduce unnecessary calls. |
+| Minimal and grouped `setState` calls | Reduce unnecessary UI rebuilds | `EditProfilePage`, `HomePage` | Grouped related state changes inside a single `setState` block. Avoid massive rebuilds. This has a direct impact on UI fluidity and frame rates. |
+| Use of `const` for static widgets | Avoid unnecessary rebuilds | `SearchBar`, `ProfilePage`, icons | Reusing widget instances instead of recreating them. This improves FPS and memory usage. |
+| Provider.of<T>(context, listen: false) | Avoid widget rebuilds when not needed | `NavigationBarApp`, `ChatPage` | Preventing rebuilds of widgets that do not depend on state changes. Improves widget tree efficiency.|
+| Replace `var` with `late final` | Reduce runtime memory allocation | `ProfilePage`, `EditProfilePage` | Preventing unnecessary lifecycles and reducing pressure on the garbage collector. |
+| Conditional loading in `_loadUserData` | Avoid redundant reads | `ProfilePage`, `EditProfilePage` | Fetching user data only when necessary to improve load performance. Reduces duplicate reads from Firestore or disk. Saves battery life and improves startup. |
+
+**Before / after code examples**
+
+Each example below shows how the code was improved through a specific micro-optimization strategy.
+
+1. _Memoization / caching for heavy logic_
+
+Before
+
+```dart
+final filtered = products.where((p) => matches(p, selectedFilters)).toList();
+```
+
+After
+
+```dart
+List<Product>? _cachedFiltered;
+List<Product> getFiltered(List<Product> products) {
+  if (_cachedFiltered != null) return _cachedFiltered!;
+  _cachedFiltered = products.where((p) => matches(p, selectedFilters)).toList();
+  return _cachedFiltered!;
+}
+```
+
+2. _Debounce search inputs_
+
+Before
+
+```dart
+onChanged: (text) => viewModel.updateSearchQuery(text),
+```
+
+After
+
+```dart
+Timer? _debounce;
+onChanged: (text) {
+  if (_debounce?.isActive ?? false) _debounce!.cancel();
+  _debounce = Timer(const Duration(milliseconds: 400), () {
+    viewModel.updateSearchQuery(text);
+  });
+},
+```
+
+3. _Minimal and grouped `setState` calls_
+
+Before
+
+```dart
+setState(() => _name = value);
+setState(() => _email = value);
+```
+
+After
+
+```dart
+setState(() {
+  _name = value;
+  _email = value;
+});
+```
+
+4. _Use of `const` for static widgets_
+
+Before
+
+```dart
+Text('Hello'),
+Icon(Icons.person),
+```
+
+After
+
+```dart
+const Text('Hello'),
+const Icon(Icons.person),
+```
+
+5. _Provider.of<T>(context, listen: false)_
+
+Before
+
+```dart
+final user = Provider.of<UserProvider>(context);
+```
+
+After
+
+```dart
+final user = Provider.of<UserProvider>(context, listen: false);
+```
+
+7. _Replace `var` with `late final`_
+
+Before
+
+```dart
+var userId = FirebaseAuth.instance.currentUser!.uid;
+```
+
+After
+
+```dart
+late final String userId = FirebaseAuth.instance.currentUser!.uid;
+```
+
+_Conditional loading in `_loadUserData`_
+
+Before
+
+```dart
+final data = await repo.getUserData();
+setState(() {
+  name = data['name'];
+  // ...
+});
+```
+
+After
+
+```dart
+if (shouldReloadUserData) {
+  final data = await repo.getUserData();
+  setState(() {
+    name = data['name'];
+    // ...
+  });
+}
+```
+
+**Performance before and after implementing micro-optimization strategies**
+
+This section visualizes the measurable impact of the applied micro-optimizations. All tests were run on a emulator and Flutter DevTools performance tab.
+
+Metric | Before optimizations | After optimizations | Change (%) |
+| - | - | - | - |
+| App launch time |  |  |  |
+| Average FPS |  |  |  |
+| Average memory usage |  |  |  |
+| Frame build time |  |  |  |
+| API calls per search |  |  |  |
+
 # Eventual connectivity strategy(ies)
 
 ### Caching and retrieving strategy options
@@ -139,7 +294,7 @@ Below are the main concurrency mechanisms used in the app.
 
 ### Flutter
 
-#### Seller Profile Image Caching with `cached_network_image`
+**Seller Profile Image Caching with `cached_network_image`**
 
 A caching approach that fetches the seller’s avatar from the network and stores it locally on the device to prevent redundant downloads and accelerate load times.
 
