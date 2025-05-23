@@ -252,6 +252,16 @@ Metric | Before optimizations | After optimizations | Change (%) |
 | **Storage type** | Local SQLite |
 | **Stored data type** | Table in the database with user data |
 
+
+| *ID eventual connectivity scenario*       | 3 |
+| - | - |
+| *Event description* | The user wants to know if there are new messages but the device was disconnected when a message was sent. |
+| *System response* | When a message is recieved it is cached locally with metadata (sender id, timestamp, read status). The app displays a local notification to indicate that there is a new/unread message. When the app reconnects, it syncs with firebase to retrieve any newer messages not yet cached and marked messages as "read" if the user has seen them. So, all unread messages are shown without requiring internet, and then updated/synced when online. |
+| *Possible antipatterns* |  |
+| *Caching and retrieving strategy* | 1, 5 |
+| *Storage type* | Room Database |
+| *Stored data type* | Table in the database with messages information |
+
 # Local storage strategy(ies)
 
 ### Flutter
