@@ -40,7 +40,7 @@ Moreover, SeneMarket suggests personalized filters for each user based on past s
 | **2** | 1 | What are the busy hours for the marketplace usage? | Sprint 2 |
 | **3** | 2 | Which filters should be suggested to the user based on their past searches? | Sprint 2 |
 | **4** | 2 | Has a saved item’s price dropped or has a new listing appeared for a saved search? | Sprint 2 |
-| **5** | 2 | Are there new messages or updates on an active listing? | Sprint 3 |
+| **5** | 2 | Are there updates on an active listing? | Sprint 3 |
 | **6** | 3 | Which features are used less than twice a month on average? | Sprint 3 |
 | **7** | 3 | Which product categories receive the highest user engagement in terms of searches, listings, and transactions? | Sprint 2 |
 | **8** | 3 | What percentage of users enable push notifications, and do they interact with them? | Sprint 2 |
@@ -55,7 +55,7 @@ No. 11 Type 4 business question was changed since the one defined in Sprint 1 wa
 
 | No. |  Type | Question | Implemented by |
 | - | - | - | - |
-| **1** |  |  | Sara Benavides |
+| **1** | 2 | Are there any unread messages for the user? | Sara Benavides |
 | **2** |  |  | Luisa Hernández |
 | **3** | 3 | How did the authentication success rate and weekly user retention change after implementing the verification code? | Daniela Castrillón |
 | **4** |  |  | Juan Jose Cediel |
