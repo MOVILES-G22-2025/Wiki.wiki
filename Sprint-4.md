@@ -137,9 +137,9 @@ Below are the main concurrency mechanisms used in the app.
 
 # Caching strategy(ies)
 
-## Flutter
+### Flutter
 
-### Seller Profile Image Caching with `cached_network_image`
+#### Seller Profile Image Caching with `cached_network_image`
 
 A caching approach that fetches the seller’s avatar from the network and stores it locally on the device to prevent redundant downloads and accelerate load times.
 
