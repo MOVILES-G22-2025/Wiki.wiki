@@ -21,7 +21,7 @@
 
 * View public profiles and rate others after a completed transaction.
 * Complete the purchase of a product.
-* Adds a second authentication step by sending a time-limited code to the user’s Uniandes email (OTP).
+* Adds a second authentication step by sending a time-limited code to the user’s Uniandes email (OTP) for verify login.
 
 # Value proposition of Senemarket
 
@@ -100,9 +100,9 @@ The following table presents the local storage strategies implemented across dif
 
 Feature | What is saved? |  Why is it saved? | Where is it saved? |
 | - | - | - | - |
-| Verification code via email (OTP) | OTP code (6 digits) | The code is stored locally to allow the app to validate the user's input without needing to make another network request. This ensures that the verification step can be completed even when the device temporarily loses connectivity after the code is sent. It also supports retry mechanisms, avoids unnecessary code regenerations and allows the system to provide user feedback (for example, incorrect or expired code). | **local**: Hive (Flutter key-value DB) **remote**: Firebase auth |
-| Verification code via email (OTP) | Timestamp of generation | The timestamp is stored to control the validity window of the OTP (for example, 5 minutes). This ensures that the code cannot be reused indefinitely and prevents security risks such as code leakage or brute-force guessing. It also enables the app to provide a live countdown timer and automatically invalidate the OTP after expiration, enhancing both user experience and security. | **local**: Hive **remote**: Firebase |
-| Verification code via email (OTP) | Email sent flag | This flag is used to indicate whether the email was successfully sent. It prevents duplicate sends and allows the system to reattempt email delivery only when necessary (for example, when connectivity is restored). This reduces unnecessary API calls to the email service and ensures system resilience in cases of intermittent internet connectivity. | **local**: Hive **remote**: Firebase |
+| Verify login with email-based OTP code | OTP code (6 digits) | The code is stored locally to allow the app to validate the user's input without needing to make another network request. This ensures that the verification step can be completed even when the device temporarily loses connectivity after the code is sent. It also supports retry mechanisms, avoids unnecessary code regenerations and allows the system to provide user feedback (for example, incorrect or expired code). | **local**: Hive (Flutter key-value DB) |
+| Verify login with email-based OTP code | Timestamp of generation | The timestamp is stored to control the validity window of the OTP (for example, 5 minutes). This ensures that the code cannot be reused indefinitely and prevents security risks such as code leakage or brute-force guessing. It also enables the app to provide a live countdown timer and automatically invalidate the OTP after expiration, enhancing both user experience and security. | **local**: Hive |
+| Verify login with email-based OTP code | Email sent flag | This flag is used to indicate whether the email was successfully sent. It prevents duplicate sends and allows the system to reattempt email delivery only when necessary (for example, when connectivity is restored). This reduces unnecessary API calls to the email service and ensures system resilience in cases of intermittent internet connectivity. | **local**: Hive |
 
 # Multi-threading/concurrency strategy(ies)
 
@@ -121,8 +121,8 @@ Below are the main concurrency mechanisms used in the app.
 
 | Feature | Task | Strategy used | Why it was used? |
 | - | - | - | - |
-| Verification code via email (OTP) | Code generation and delivery | Future with handle + Future with async/await | Used to execute asynchronous tasks such as generating the OTP, storing it in local storage and sending it via HTTP to a Firebase Cloud Function. The handler structure is used in conjunction with a connectivity listener to defer the email-sending task when the device is offline. This ensures that the code delivery is retried automatically once connectivity is restored, without blocking the main thread. |
-| Verification code via email (OTP) | Countdown timer | Stream | A stream is created using Timer.periodic to track the remaining validity time of the OTP in real time. This enables the UI to display a live countdown and automatically invalidate the code after 5 minutes. This approach avoids polling or blocking the main thread and provides reactive updates to the verification screen. |
+| Verify login with email-based OTP code | Code generation and delivery | Future with handle + Future with async/await | Used to execute asynchronous tasks such as generating the OTP, storing it in local storage and sending it via HTTP to a Firebase Cloud Function. The handler structure is used in conjunction with a connectivity listener to defer the email-sending task when the device is offline. This ensures that the code delivery is retried automatically once connectivity is restored, without blocking the main thread. |
+| Verify login with email-based OTP code | Countdown timer | Stream | A stream is created using Timer.periodic to track the remaining validity time of the OTP in real time. This enables the UI to display a live countdown and automatically invalidate the code after 5 minutes. This approach avoids polling or blocking the main thread and provides reactive updates to the verification screen. |
 
 # Caching strategy(ies)
 
