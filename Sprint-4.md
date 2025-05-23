@@ -19,7 +19,7 @@
 
 ### Sprint 4
 
-* View public profiles and rate others after a completed transaction.
+* View the seller's profile and rate them after a completed transaction.
 * Complete the purchase of a product.
 * Adds a second authentication step by sending a time-limited code to the user’s Uniandes email (OTP) for verify login.
 
