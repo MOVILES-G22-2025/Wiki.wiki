@@ -221,6 +221,24 @@ Metric | Before optimizations | After optimizations | Change (%) |
 | Frame build time (ms) | 22 | 14 | ⬇️ 36.36 |
 | API calls per search | 5 | 1 | ⬇️ 80 |
 
+
+### Kotlin
+
+A system trace profiling test was made. This was the results:
+
+![image](https://github.com/user-attachments/assets/3bd59f96-fb45-4ab3-92bf-ad7abef4f8e8)
+
+Based on these results we conclude:
+
+#### Asynchronous Thread Management
+By leveraging I/O dispatchers, the application effectively distributes computational tasks across multiple threads. This approach prevents blocking the main thread, thereby mitigating the risk of Application Not Responding (ANR) errors. The strategic use of threading ensures responsive user interactions and smooth background processing.
+
+#### Intelligent Caching Mechanisms
+The integration of Firebase and Glide caching libraries plays a crucial role in optimizing memory consumption. These technologies intelligently cache data and resources, significantly reducing redundant network requests and minimizing unnecessary object creation. This approach not only improves performance but also enhances the application's memory efficiency.
+
+#### Potential Areas for Future Optimization
+While the current implementation demonstrates strong performance characteristics, continuous monitoring and incremental improvements can further enhance the application's efficiency.
+
 # Eventual connectivity strategy(ies)
 
 ### Caching and retrieving strategy options
@@ -234,22 +252,6 @@ Metric | Before optimizations | After optimizations | Change (%) |
 | **5** | Cache then network |
 | **6** | Generic fallback |
 
-### Kotlin
-
-A system trace profiling test was made. This was the results:
-
-![image](https://github.com/user-attachments/assets/3bd59f96-fb45-4ab3-92bf-ad7abef4f8e8)
-
-Based on these results we say:
-
-#### Asynchronous Thread Management
-By leveraging I/O dispatchers, the application effectively distributes computational tasks across multiple threads. This approach prevents blocking the main thread, thereby mitigating the risk of Application Not Responding (ANR) errors. The strategic use of threading ensures responsive user interactions and smooth background processing.
-
-#### Intelligent Caching Mechanisms
-The integration of Firebase and Glide caching libraries plays a crucial role in optimizing memory consumption. These technologies intelligently cache data and resources, significantly reducing redundant network requests and minimizing unnecessary object creation. This approach not only improves performance but also enhances the application's memory efficiency.
-
-#### Potential Areas for Future Optimization
-While the current implementation demonstrates strong performance characteristics, continuous monitoring and incremental improvements can further enhance the application's efficiency.
 
 ### Eventual connectivity scenarios
 
