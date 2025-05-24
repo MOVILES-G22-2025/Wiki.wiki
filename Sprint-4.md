@@ -262,6 +262,15 @@ Metric | Before optimizations | After optimizations | Change (%) |
 | **Storage type** | Room Database |
 | **Stored data type** | Table in the database with messages information |
 
+| ID eventual connectivity scenario | 4 |
+| - | - |
+| Event description | A user marks a payment as completed while offline, and the app needs to sync this status with Firebase once internet connection is restored. |
+| System response | The app stores the payment status locally in Hive with a pending sync flag. A connectivity listener monitors network status. When internet is restored, the app automatically syncs the payment status to Firebase, updating the payment document with the new status and timestamp. The seller's app receives a real-time update through Firestore listeners. |
+| Possible antipatterns | 1 (requiring manual sync), 3 (not handling conflicts), 4 (losing payment data during sync) |
+| Caching and retrieving strategy | 1, 3, 5 |
+| Storage type | Local NoSQL (Hive) |
+| Stored data type | Document with fields: paymentId, status: "completed", timestamp, buyerId, sellerId, pendingSync: true, syncAttempts: 0 |
+
 # Local storage strategy(ies)
 
 ### Flutter
