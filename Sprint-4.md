@@ -292,6 +292,23 @@ Feature | What is saved? |  Why is it saved? | Where is it saved? |
 | Verify login with email-based OTP code | Email sent flag | This flag is used to indicate whether the email was successfully sent. It prevents duplicate sends and allows the system to reattempt email delivery only when necessary (for example, when connectivity is restored). This reduces unnecessary API calls to the email service and ensures system resilience in cases of intermittent internet connectivity. | **local**: Hive |
 | View the seller's profile and rate them after a completed transaction | Seller information such as first name, last name, career, semester, and previous grade | In order to have the information stored on the device and if the user loses the connection, they can continue to see this information to help them orient themselves in the purchase process | **local**: SQLite |
 
+### Kotlin
+
+In the Kotlin implementation of SeneMarket, Room serves as the primary local storage solution for structured and queryable data such as chat messages, return requests, and user-related information. Room abstracts the complexities of SQLite, providing type safety and compile-time query verification, which enhances both reliability and developer productivity.
+
+For lightweight and key-value storage, SharedPreferences and EncryptedSharedPreferences are used. SharedPreferences stores non-sensitive flags and timestamps (e.g., last sync time or submission status), while EncryptedSharedPreferences securely handles sensitive user data such as credentials or personal preferences.
+
+This hybrid local storage strategy enables the app to deliver a responsive, offline-first experience. Data like unread messages and product return requests can be stored and accessed locally, allowing users to continue interacting with key features even when internet connectivity is limited. Upon reconnection, the app synchronizes with Firebase, ensuring consistency and real-time updates across devices.
+
+The following table summarizes how local storage is leveraged to support critical features in the app:
+
+Feature | What is saved? |  Why is it saved? | Where is it saved? |
+| - | - | - | - |
+| Personalized notifications for new chat messages | Message metadata (ID, sender ID, timestamp, read status) | To allow the app to notify the user of new/unread messages even when offline. This ensures the user stays informed, supports quick local UI updates, and reduces unnecessary server calls. | **local:** Room (SQLite) |
+| Personalized notifications for new chat messages | Last sync timestamp | Used to determine when the last successful sync occurred. Helps avoid fetching redundant data and enables background syncing only when needed. | **local:** SharedPreferences | 
+| Return process for sold products that do not match specifications | Product return request (product ID, reason, timestamp, status) | Enables users to submit and view return requests even when offline. Ensures the request is queued and automatically submitted when connectivity is restored. | **local:** Room (SQLite) |
+| Return process for sold products that do not match specifications | Offline submission flag | Indicates whether the return request has been successfully sent to the server. Prevents duplicate submissions and allows automatic retry upon reconnection. | **local:** SharedPreferences |
+
 # Multi-threading/concurrency strategy(ies)
 
 ### Flutter
