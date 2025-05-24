@@ -377,4 +377,48 @@ To optimize performance and minimize data usage, SeneMarket applies this mechani
 
 > With this setup, seller profile images load faster and consume less data, delivering a consistently improved user experience across the app.
 
+
+### Kotlin
+
+Efficient caching is vital for optimizing performance and ensuring a smooth user experience, especially in apps with intermittent connectivity or frequent content updates. In SeneMarket’s Kotlin implementation, we leverage Room for structured local data caching and Glide for image caching. These tools reduce redundant network requests, accelerate UI load times, and support offline access to essential data.
+
+**Personalized Notifications for New Messages**
+
+**What is cached:**
+* Last read message ID
+* List of recent messages from active chats
+
+**Why it's cached:**
+To avoid re-fetching entire message histories when checking for new messages. Only unread messages are fetched from the server, reducing network load and speeding up notifications.
+
+**Caching strategy:**
+* Room Database stores chat metadata and message IDs locally.
+* Repository pattern checks local cache before querying the network.
+* Cache is updated when connectivity is available, with fallback to local data if offline.
+
+**Libraries used:**
+* Room: For structured caching of message and notification data.
+* Coroutines + ViewModelScope: To asynchronously manage cache refresh without blocking the UI.
+
+**Return Process for Sold Products**
+
+**What is cached:**
+* Return request data (reason, product ID, timestamp, image proof)
+* Submission status (pending/synced)
+
+**Why it's cached:**
+Allows users to initiate return requests while offline. The data is stored locally and synced when the network is available, ensuring reliability and user trust.
+
+**Caching strategy:**
+* Room Database stores return requests locally.
+* WorkManager retries syncing in the background.
+* The app shows locally cached request status to inform the user of progress.
+
+**Libraries used:**
+* Room: For persistent caching of structured return data.
+* WorkManager: For background syncing of cached requests.
+* EncryptedSharedPreferences: Used to store secure flags (e.g., user authentication tokens for syncing).
+
+With these caching strategies, SeneMarket ensures real-time responsiveness and seamless functionality—even in low-connectivity scenarios—while minimizing data usage and supporting a more sustainable mobile experience.
+
 # Ethics video
