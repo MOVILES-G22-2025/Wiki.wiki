@@ -441,3 +441,4 @@ Allows users to initiate return requests while offline. The data is stored local
 With these caching strategies, SeneMarket ensures real-time responsiveness and seamless functionality even in low connectivity scenarios while minimizing data usage and supporting a more sustainable mobile experience.
 
 # Ethics video
+https://drive.google.com/file/d/1fCfm15gpXR5k38QtBjpMTcGicm2s-jQi/view?usp=sharing
