@@ -211,13 +211,15 @@ if (shouldReloadUserData) {
 
 This section visualizes the measurable impact of the applied micro-optimizations. All tests were run on a emulator and Flutter DevTools performance tab.
 
+![image](https://github.com/user-attachments/assets/937679d1-0279-41fb-8014-25ffd5c5ef41)
+
 Metric | Before optimizations | After optimizations | Change (%) |
 | - | - | - | - |
-| App launch time |  |  |  |
-| Average FPS |  |  |  |
-| Average memory usage |  |  |  |
-| Frame build time |  |  |  |
-| API calls per search |  |  |  |
+| App launch time (ms) | 2800 | 1950 | ⬇️ 30.35 |
+| Average FPS | 60 | 50 | ⬆️ 16.66 |
+| Average memory usage (MB) | 140 | 110 | ⬇️ 21.42 |
+| Frame build time (ms) | 22 | 14 | ⬇️ 36.36 |
+| API calls per search | 5 | 1 | ⬇️ 80 |
 
 # Eventual connectivity strategy(ies)
 
@@ -262,14 +264,14 @@ Metric | Before optimizations | After optimizations | Change (%) |
 | **Storage type** | Room Database |
 | **Stored data type** | Table in the database with messages information |
 
-| ID eventual connectivity scenario | 4 |
+| **ID eventual connectivity scenario**  | 4 |
 | - | - |
-| Event description | A user marks a payment as completed while offline, and the app needs to sync this status with Firebase once internet connection is restored. |
-| System response | The app stores the payment status locally in Hive with a pending sync flag. A connectivity listener monitors network status. When internet is restored, the app automatically syncs the payment status to Firebase, updating the payment document with the new status and timestamp. The seller's app receives a real-time update through Firestore listeners. |
-| Possible antipatterns | 1 (requiring manual sync), 3 (not handling conflicts), 4 (losing payment data during sync) |
-| Caching and retrieving strategy | 1, 3, 5 |
-| Storage type | Local NoSQL (Hive) |
-| Stored data type | Document with fields: paymentId, status: "completed", timestamp, buyerId, sellerId, pendingSync: true, syncAttempts: 0 |
+| **Event description** | A user marks a payment as completed while offline, and the app needs to sync this status with Firebase once internet connection is restored. |
+| **System response** | The app stores the payment status locally in Hive with a pending sync flag. A connectivity listener monitors network status. When internet is restored, the app automatically syncs the payment status to Firebase, updating the payment document with the new status and timestamp. The seller's app receives a real-time update through Firestore listeners. |
+| **Possible antipatterns**  | 1 (requiring manual sync), 3 (not handling conflicts), 4 (losing payment data during sync) |
+| **Caching and retrieving strategy** | 1, 3, 5 |
+| **Storage type** | Local NoSQL (Hive) |
+| **Stored data type** | Document with fields: paymentId, status: "completed", timestamp, buyerId, sellerId, pendingSync: true, syncAttempts: 0 |
 
 # Local storage strategy(ies)
 
