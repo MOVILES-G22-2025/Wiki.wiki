@@ -330,6 +330,26 @@ Below are the main concurrency mechanisms used in the app.
 | Verify login with email-based OTP code | Code generation and delivery | Future with handle + Future with async/await | Used to execute asynchronous tasks such as generating the OTP, storing it in local storage and sending it via HTTP to a Firebase Cloud Function. The handler structure is used in conjunction with a connectivity listener to defer the email-sending task when the device is offline. This ensures that the code delivery is retried automatically once connectivity is restored, without blocking the main thread. |
 | Verify login with email-based OTP code | Countdown timer | Stream | A stream is created using Timer.periodic to track the remaining validity time of the OTP in real time. This enables the UI to display a live countdown and automatically invalidate the code after 5 minutes. This approach avoids polling or blocking the main thread and provides reactive updates to the verification screen. |
 
+### Kotlin
+
+In Kotlin, concurrency is essential for delivering a responsive user experience, especially in mobile environments where tasks like network requests, local storage operations, and UI updates must coexist efficiently. Kotlin provides several tools for managing concurrency, primarily through coroutines, which allow asynchronous tasks to run without blocking the main UI thread.
+
+The strategy for each feature was chosen based on:
+
+* The nature and expected duration of the task.
+* The need for responsiveness or real-time updates.
+* Whether the operation could continue or resume under intermittent connectivity.
+* The ability to handle background processing or retries safely.
+
+Below is a breakdown of the concurrency strategies used in the Kotlin implementation for key features:
+
+| Feature | Task | Strategy used | Why it was used? |
+| - | - | - | - |
+| Personalized notifications for new messages | Fetching new messages, storing read status, scheduling notifications | Kotlin coroutines with Dispatchers.IO and ViewModelScope | Coroutines are used to handle background fetching of messages and storage operations without blocking the UI. Dispatchers.IO ensures that database or network operations run on a thread pool optimized for I/O. This allows the app to display new message alerts efficiently, even during background syncs. | Personalized notifications for new messages | Monitoring connectivity to trigger background syncs | Coroutine + ConnectivityManager + Flow | A coroutine-based flow listens to connectivity changes. When connection is restored, it triggers a coroutine to fetch and process any missed messages. This ensures seamless updates without user intervention. |
+| Return process for sold products | Submitting return requests and queuing them offline | Coroutine + WorkManager | WorkManager is used for persistent background tasks. If a return request is submitted offline, it’s queued and retried automatically once the device regains connectivity. This ensures reliability and persistence even if the app is closed or the device is rebooted. | 
+| Return process for sold products | Reading/writing request data locally | Kotlin coroutines with Dispatchers.IO | Database operations such as saving the request locally or updating its sync status are handled using Dispatchers.IO to ensure the main thread remains free for UI updates. | 
+
+
 # Caching strategy(ies)
 
 ### Flutter
