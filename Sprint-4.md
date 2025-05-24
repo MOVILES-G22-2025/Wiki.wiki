@@ -419,6 +419,6 @@ Allows users to initiate return requests while offline. The data is stored local
 * WorkManager: For background syncing of cached requests.
 * EncryptedSharedPreferences: Used to store secure flags (e.g., user authentication tokens for syncing).
 
-With these caching strategies, SeneMarket ensures real-time responsiveness and seamless functionality—even in low-connectivity scenarios—while minimizing data usage and supporting a more sustainable mobile experience.
+With these caching strategies, SeneMarket ensures real-time responsiveness and seamless functionality even in low connectivity scenarios while minimizing data usage and supporting a more sustainable mobile experience.
 
 # Ethics video
