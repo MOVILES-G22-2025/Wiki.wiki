@@ -57,7 +57,7 @@ No. 11 Type 4 business question was changed since the one defined in Sprint 1 wa
 | No. |  Type | Question | Implemented by |
 | - | - | - | - |
 | **1** | 2 | Are there any unread messages for the user? | Sara Benavides |
-| **2** |  |  | Luisa Hernández |
+| **2** | 2 | Has the user finished completing their profile information? | Luisa Hernández |
 | **3** | 3 | How did the authentication success rate and weekly user retention change after implementing the verification code? | Daniela Castrillón |
 | **4** | 2 | Has the seller received an in-app notification when a buyer marks an item as paid? | Juan Jose Cediel |
 | **5** | 3 | What is the total number of searches performed in the search bar per day? and what is their effect on product purchases? | Mateo Calderón |
