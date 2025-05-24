@@ -234,6 +234,22 @@ Metric | Before optimizations | After optimizations | Change (%) |
 | **5** | Cache then network |
 | **6** | Generic fallback |
 
+### Kotlin
+
+Asynchronous Thread Management
+By leveraging I/O dispatchers, the application effectively distributes computational tasks across multiple threads. This approach prevents blocking the main thread, thereby mitigating the risk of Application Not Responding (ANR) errors. The strategic use of threading ensures responsive user interactions and smooth background processing.
+
+Intelligent Caching Mechanisms
+The integration of Firebase and Glide caching libraries plays a crucial role in optimizing memory consumption. These technologies intelligently cache data and resources, significantly reducing redundant network requests and minimizing unnecessary object creation. This approach not only improves performance but also enhances the application's memory efficiency.
+
+Technical Implications for Virtual Queue Management
+In the context of a virtual queue application, these performance optimizations are particularly critical. They ensure that:
+
+User authentication and queue management processes remain swift and responsive Resource-intensive operations like real-time queue updates and user synchronization occur seamlessly The application can handle concurrent user interactions without compromising system stability
+
+Potential Areas for Future Optimization
+While the current implementation demonstrates strong performance characteristics, continuous monitoring and incremental improvements can further enhance the application's efficiency.
+
 ### Eventual connectivity scenarios
 
 | **ID eventual connectivity scenario**       | 1 |
