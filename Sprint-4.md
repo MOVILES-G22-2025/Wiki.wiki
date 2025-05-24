@@ -240,7 +240,7 @@ A system trace profiling test was made. This was the results:
 
 ![image](https://github.com/user-attachments/assets/3bd59f96-fb45-4ab3-92bf-ad7abef4f8e8)
 
-Based on these results we decided:
+Based on these results we say:
 
 #### Asynchronous Thread Management
 By leveraging I/O dispatchers, the application effectively distributes computational tasks across multiple threads. This approach prevents blocking the main thread, thereby mitigating the risk of Application Not Responding (ANR) errors. The strategic use of threading ensures responsive user interactions and smooth background processing.
